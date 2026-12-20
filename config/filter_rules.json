@@ -1,0 +1,44 @@
+{
+  "min_transactions_6m": 3,
+  "median_window_days": 30,
+  "reseller_dedup_window_days": 7,
+  "exclude_broken_keywords": [
+    "고장",
+    "파손",
+    "수리필요",
+    "수리요망",
+    "부품용",
+    "전원안켜짐",
+    "전원불가",
+    "곰팡이",
+    "핀나감",
+    "액정깨짐",
+    "액정파손",
+    "침수",
+    "정크"
+  ],
+  "condition_codes": {
+    "FULL_BOX": "풀박스 (구성품 완비)",
+    "CAP_NONE": "앞/뒤캡 없음",
+    "FILTER_NONE": "필터 없음",
+    "BOX_NONE": "박스 없음",
+    "ETC": "기타 특이사항 (원문 태그 병기)"
+  },
+  "overseas_sites": [
+    "Amazon US",
+    "Amazon JP",
+    "eBay",
+    "MapCamera"
+  ],
+  "fraud_sources": [
+    "중고나라 사기신고",
+    "SLR클럽 사기주의",
+    "번개장터 피해사례"
+  ],
+  "platform_price_order_hint": [
+    "SLR클럽",
+    "중고나라",
+    "당근",
+    "번개장터"
+  ]
+}

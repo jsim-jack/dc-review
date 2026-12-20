@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dc-review | 마스터 기획서 뷰어 (PLAN v1.0)</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Malgun Gothic", sans-serif; background: #f8fafc; color: #0f172a; margin: 0; line-height: 1.65; }
+    header { background: #0f172a; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    header a { color: #93c5fd; text-decoration: none; font-size: 13px; font-weight: 700; margin-left: 14px; }
+    main { max-width: 1040px; margin: 28px auto; padding: 0 20px 60px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(15,23,42,0.05); }
+    h2 { font-size: 18px; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-bottom: 14px; color: #1e3a8a; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+    th, td { border: 1px solid #e2e8f0; padding: 9px 11px; text-align: left; }
+    th { background: #f1f5f9; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 12.5px; }
+    .pill { display: inline-block; background: #eff6ff; color: #2563eb; font-weight: 700; font-size: 12px; padding: 3px 9px; border-radius: 999px; margin-right: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>dc-review 마스터 기획서 (PLAN.md v1.0.0)</strong></div>
+    <div>
+      <a href="./index.html">← 대시보드 보기</a>
+      <a href="https://github.com/jsim-jack/dc-review/blob/main/PLAN.md" target="_blank">GitHub 원본(PLAN.md) ↗</a>
+    </div>
+  </header>
+  <main>
+    <div class="card">
+      <span class="pill">Public + GitHub Pages</span>
+      <span class="pill">Event-Driven Actions Relay</span>
+      <span class="pill">Phase 1: 피클·닷츠·듀엣</span>
+      <h2 style="margin-top:12px;">1. 확정된 핵심 규칙 및 지표</h2>
+      <table>
+        <tr><th style="width:200px;">항목</th><th>확정 기준</th></tr>
+        <tr><td>수집 채널</td><td>중고 7개(중고나라·당근·SLR클럽·번개장터·다나와·네이버쇼핑·해외직구[아마존US/JP·이베이·맵카메라]) / 신품 4개</td></tr>
+        <tr><td>모수 &amp; 시세 산출</td><td>최근 6개월 정상동작 3건 이상 · 시세는 <strong>최근 1개월 중앙값</strong> + <strong>신품/중고 최저·최고가</strong> + 채널별 가격대(<code>SLR &lt; 중고나라 &lt; 당근</code>)</td></tr>
+        <tr><td>리셀러 &amp; 사기 필터</td><td>동일 판매자·모델 <strong>7일 이내</strong> 반복 게시물 병합 / 커뮤니티 사기신고 게시판 모델명 언급 건수 집계</td></tr>
+        <tr><td>UI 스펙 제어</td><td>다나와 전체 스펙 수집 후 <code>config/ui_fields.json</code>으로 노출 항목 사용자 직접 관리</td></tr>
+        <tr><td>인기 리뷰 연동</td><td>유튜브·페이스북·인스타그램·블로그 인기 리뷰 요약 및 약식 링크 (국내/해외 구분)</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>2. 이벤트 기반 GitHub Actions 릴레이 Flow</h2>
+      <table>
+        <tr><th>단계</th><th>트리거</th><th>담당 에이전트</th><th>산출물 및 다음 액션</th></tr>
+        <tr><td>1단계</td><td>매일 07:00 KST (<code>schedule</code>)</td><td><strong>피클 (Pickle)</strong></td><td><code>data/raw/YYYY-MM-DD/pickle.json</code> Push → Actions 검증 후 즉시 닷츠 호출</td></tr>
+        <tr><td>2단계</td><td><code>data/raw/**</code> Push</td><td><strong>오픈AI 닷츠 (Dots)</strong></td><td>리셀러 제거·시세/TOP 5 산출 → <code>data/rankings/</code> Push → 즉시 듀엣 호출</td></tr>
+        <tr><td>3단계</td><td><code>data/rankings/**</code> Push</td><td><strong>클로드 듀엣 (팀장)</strong></td><td>정합성 검수, <code>SESSION_LOG.md</code> 기억 갱신, <code>docs/index.html</code> 배포 및 사용자 보고</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>3. 로그 및 장기 기억 관리</h2>
+      <ul>
+        <li><code>logs/daily/YYYY-MM-DD.md</code> — 매일 신규 생성. 참여 에이전트별 실행 시간, 처리/제외 건수, 커밋 해시, 핸드오프 이력 상세 기록.</li>
+        <li><code>logs/requirements/REQ_CHANGES.md</code> — 사용자의 중간 수정/추가 요구사항 별도 추적.</li>
+        <li><code>logs/SESSION_LOG.md</code> — 팀장이 압축 유지하는 장기 기억 파일 (어느 세션에서나 대화 재개 가능).</li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>

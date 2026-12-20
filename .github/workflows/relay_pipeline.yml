@@ -1,0 +1,82 @@
+name: dc-review Agent Event Relay Pipeline
+
+on:
+  schedule:
+    # 매일 07:00 KST (22:00 UTC 전일)
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'data/raw/**'
+      - 'data/rankings/**'
+      - 'logs/SESSION_LOG.md'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  # 0) 정시 트리거 -> 피클(수집) 시작
+  trigger-pickle:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wake up Pickle (Webhook or Issue Fallback)
+        env:
+          WEBHOOK_URL: ${{ secrets.PICKLE_WEBHOOK_URL }}
+          API_KEY: ${{ secrets.PICKLE_API_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "$WEBHOOK_URL" ]; then
+            curl -sf -X POST "$WEBHOOK_URL"               -H "Authorization: Bearer $API_KEY"               -H "Content-Type: application/json"               -d '{"event":"start_crawl","repo":"jsim-jack/dc-review"}'
+          else
+            gh issue create --title "[RELAY] Start Pickle Crawl ($(date +%F))"               --body "정시 수집을 시작해 주세요. 완료 후 data/raw/YYYY-MM-DD/pickle.json을 Push해 주세요."               --label "relay:pickle" || true
+          fi
+
+  # 1) 피클 수집 완료 -> 검증 후 즉시 닷츠(집계) 호출
+  trigger-dots:
+    if: github.event_name == 'push' && contains(toJSON(github.event.commits), 'data/raw/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate Raw JSON
+        run: python scripts/validate_raw.py data/raw
+      - name: Wake up Dots (Webhook or Issue Fallback)
+        env:
+          WEBHOOK_URL: ${{ secrets.DOTS_WEBHOOK_URL }}
+          API_KEY: ${{ secrets.DOTS_API_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "$WEBHOOK_URL" ]; then
+            curl -sf -X POST "$WEBHOOK_URL"               -H "Authorization: Bearer $API_KEY"               -H "Content-Type: application/json"               -d '{"event":"raw_ready","commit":"${{ github.sha }}"}'
+          else
+            gh issue create --title "[RELAY] Raw Ready -> Start Dots ($(date +%F))"               --body "Raw 데이터 검증 완료(commit: ${{ github.sha }}). 집계 및 TOP 5 생성을 시작해 주세요."               --label "relay:dots" || true
+          fi
+
+  # 2) 닷츠 집계 완료 -> 검증 후 즉시 듀엣(팀장 검수/기억/UI) 호출
+  trigger-duet:
+    if: github.event_name == 'push' && contains(toJSON(github.event.commits), 'data/rankings/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate Rankings JSON
+        run: python scripts/validate_raw.py data/rankings
+      - name: Wake up Duet Team Lead (Webhook or Issue Fallback)
+        env:
+          WEBHOOK_URL: ${{ secrets.DUET_WEBHOOK_URL }}
+          API_KEY: ${{ secrets.DUET_API_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "$WEBHOOK_URL" ]; then
+            curl -sf -X POST "$WEBHOOK_URL"               -H "Authorization: Bearer $API_KEY"               -H "Content-Type: application/json"               -d '{"event":"rankings_ready","commit":"${{ github.sha }}"}'
+          else
+            gh issue create --title "[RELAY] Rankings Ready -> Start Duet Review ($(date +%F))"               --body "TOP 5 랭킹 생성 완료(commit: ${{ github.sha }}). 검수, SESSION_LOG 갱신, 요약 보고를 진행해 주세요."               --label "relay:duet" || true
+          fi

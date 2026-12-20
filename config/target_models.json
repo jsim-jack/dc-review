@@ -1,0 +1,68 @@
+{
+  "_description": "표준 모델명 정규화 키 및 명기이력(classic_history) 마스터 리스트",
+  "models": [
+    {
+      "model_key": "FUJIFILM_X100VI_KR",
+      "display_name": "후지필름 X100VI 정품",
+      "category": "mirrorless",
+      "classic_history": false,
+      "danawa_pcode": "34812011"
+    },
+    {
+      "model_key": "RICOH_GR3X_HDF_KR",
+      "display_name": "리코 GR IIIx HDF 정품",
+      "category": "mirrorless",
+      "classic_history": false,
+      "danawa_pcode": "35102944"
+    },
+    {
+      "model_key": "FUJIFILM_XE4_KR",
+      "display_name": "후지필름 X-E4 정품",
+      "category": "mirrorless",
+      "classic_history": true,
+      "danawa_pcode": "13382912"
+    },
+    {
+      "model_key": "SONY_A7M4_KR",
+      "display_name": "소니 알파 A7M4 정품",
+      "category": "mirrorless",
+      "classic_history": false,
+      "danawa_pcode": "15928311"
+    },
+    {
+      "model_key": "SONY_A7M3_KR",
+      "display_name": "소니 알파 A7M3 정품",
+      "category": "mirrorless",
+      "classic_history": true,
+      "danawa_pcode": "5974811"
+    },
+    {
+      "model_key": "CANON_5D_MK4_KR",
+      "display_name": "캐논 EOS 5D Mark IV 정품",
+      "category": "dslr",
+      "classic_history": true,
+      "danawa_pcode": "4398121"
+    },
+    {
+      "model_key": "CONTAX_T2",
+      "display_name": "콘탁스 T2 (티타늄 실버)",
+      "category": "film",
+      "classic_history": true,
+      "danawa_pcode": ""
+    },
+    {
+      "model_key": "DJI_OSMO_POCKET3_CREATOR_KR",
+      "display_name": "DJI 오즈모 포켓 3 크리에이터 콤보 정품",
+      "category": "action",
+      "classic_history": false,
+      "danawa_pcode": "29310244"
+    },
+    {
+      "model_key": "SONY_FE_24_70_GM2_KR",
+      "display_name": "SONY 알파 FE 24-70mm F2.8 GM II 정품",
+      "category": "lens",
+      "classic_history": false,
+      "danawa_pcode": "17182931"
+    }
+  ]
+}

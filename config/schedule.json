@@ -1,0 +1,21 @@
+{
+  "mode": "daily",
+  "available_modes": [
+    "daily",
+    "weekly"
+  ],
+  "daily_trigger_kst": "07:00",
+  "weekly_trigger_day": "MON",
+  "active_phase": "phase1_mvp",
+  "active_agents": [
+    "pickle",
+    "dots",
+    "duet"
+  ],
+  "phase2_agents": [
+    "bird",
+    "muse",
+    "gemini",
+    "toktok"
+  ]
+}
