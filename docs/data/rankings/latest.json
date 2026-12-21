@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-21T16:35:33.641347+09:00",
+  "source_date": "2026-12-21",
+  "loaded_files": [
+    "muse.json"
+  ],
+  "summary": {
+    "raw_total": 0,
+    "broken_excluded": 0,
+    "reseller_excluded": 0,
+    "clean_total": 0,
+    "qualified_models": 0
+  },
+  "categories": {
+    "mirrorless": {
+      "hot": [],
+      "rare": [],
+      "popular": [],
+      "classic": []
+    },
+    "dslr": {
+      "hot": [],
+      "rare": [],
+      "popular": [],
+      "classic": []
+    },
+    "film": {
+      "hot": [],
+      "rare": [],
+      "popular": [],
+      "classic": []
+    },
+    "action": {
+      "hot": [],
+      "rare": [],
+      "popular": [],
+      "classic": []
+    },
+    "lens": {
+      "hot": [],
+      "rare": [],
+      "popular": [],
+      "classic": []
+    }
+  }
+}
