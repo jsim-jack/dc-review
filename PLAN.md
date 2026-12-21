@@ -38,7 +38,7 @@
 ### Phase 1 (추가 결제 없이 바로 가동)
 1. **피클 (Pickle):** 중고 7개·신품 4개 채널 실매물·최저/최고가·사기신고 수집 → `data/raw/YYYY-MM-DD/pickle.json`
 2. **메타 뮤즈 (Muse):** 페이스북·인스타그램 시장 트렌드 조사 및 국내/해외 인기 리뷰 수집 → `data/raw/YYYY-MM-DD/muse.json`
-3. **GitHub Actions + Python (`scripts/build_rankings.py`):** *(기존 닷츠 역할 무료 대체)* Raw Push 즉시 7일 리셀러 중복 제거, 중앙값/최저·최고가, 5×4 TOP 5 자동 생성 → `data/rankings/latest.json` 및 일간 로그 자동 커밋
+3. **GitHub Actions + Python (`scripts/build_rankings.py`):** *(기존 닷츠 역할 무료 대체)* Raw Push 즉시 7일 리셀러 중복 제거, 중앙값/최저·최고가, 5×4 TOP 5 자동 생성 → `data/rankings/latest.json` 및 일간 로그 자동 커밋. GitHub Pages 배포를 위해 `docs/data/rankings/latest.json`과 `docs/config/ui_fields.json`에도 동기화
 4. **제미나이 에이전트 (웹 Gem · 총괄 팀장):** 사용자 단일 소통 창구, 이상치 2차 검증, 유튜브 국내/해외 리뷰 요약, `PLAN.md`·`REQ_CHANGES.md`·`SESSION_LOG.md` 관리
 
 ### Phase 2 (채널 확장)

@@ -8,3 +8,4 @@
 | `REQ-004` | 2026-12-20 | 제품별 인기 리뷰 및 약식 링크 추가 (유튜브·페북·인스타·블로그 / 국내·해외 구분) | 초기 기획 | `PLAN.md`, `INSTRUCTIONS.md`, `docs/index.html` | Muse, Gemini, Bird |
 | `REQ-005` | 2026-12-20 | 일간 신규 로그 파일에 에이전트별 상세 작업·핸드오프 이력 기록 및 GitHub Actions 이벤트 기반 릴레이 채택 | 초기 기획 | `PLAN.md`, `.github/workflows/relay_pipeline.yml`, `logs/daily/` | 전체 에이전트 |
 | `REQ-006` | 2026-12-21 | 닷츠 역할 무료 Python(GitHub Actions) 전환, 메타 뮤즈 1단계 시장조사 합류, 제미나이 웹 Gem을 1단계 총괄 팀장 소통 창구로 확정 | v1.1 업데이트 | `PLAN.md`, `scripts/build_rankings.py`, `.github/workflows/relay_pipeline.yml`, `agents/roles/gemini_team_lead.md`, `agents/roles/muse_researcher.md`, `agents/GEMINI_GEM_PROMPT.md`, `docs/index.html` | Pickle, Muse, Python, Gemini |
+| `REQ-007` | 2026-12-21 | GitHub Pages가 `/docs`만 배포하는 경우에도 UI 설정과 최신 랭킹을 불러오도록 빌드 산출물을 `docs/` 아래로 동기화 | 팀장 작업 | `PLAN.md`, `scripts/build_rankings.py`, `.github/workflows/relay_pipeline.yml`, `docs/index.html` | Python, Gemini |

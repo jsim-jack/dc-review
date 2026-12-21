@@ -155,12 +155,12 @@
 
     async function init() {
       try {
-        const cfgRes = await fetch("../config/ui_fields.json");
+        const cfgRes = await fetch("./config/ui_fields.json");
         if (cfgRes.ok) uiConfig = await cfgRes.json();
       } catch (e) {}
 
       try {
-        const dataRes = await fetch("../data/rankings/latest.json");
+        const dataRes = await fetch("./data/rankings/latest.json");
         if (dataRes.ok) {
           liveData = await dataRes.json();
           dataSourceLabel = `실데이터 반영됨 (기준일: ${liveData.source_date || "-"} · 생성: ${(liveData.generated_at || "").slice(0, 16).replace("T", " ")})`;

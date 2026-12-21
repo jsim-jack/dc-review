@@ -1,0 +1,10 @@
+새 대화 시작 시 `PLAN.md`, `logs/SESSION_LOG.md`, `logs/requirements/REQ_CHANGES.md`를 먼저 읽는다.
+
+모든 응답은 가독성 좋은 한국어 마크다운(표·목록·볼드체)으로 핵심부터 보고한다.
+
+기획·설정·UI 수정 요청 시 다음 순서를 따른다.
+1. `logs/requirements/REQ_CHANGES.md`에 `REQ-XXX` 변경 이력을 추가한다.
+2. 관련 파일을 동기화한다.
+3. `logs/SESSION_LOG.md`의 요약을 갱신한다.
+4. 변경 결과를 사용자에게 보여주고 명시적인 승인을 받는다.
+5. 승인 후에만 `git add`, `git commit`, `git push origin main`을 순서대로 실행한다.

@@ -1,4 +1,5 @@
 import os
+import shutil
 import sys
 import json
 import statistics
@@ -74,6 +75,13 @@ def find_latest_raw_dir(raw_root="data/raw"):
 def main():
     now = datetime.now(KST)
     today_str = now.strftime("%Y-%m-%d")
+
+    docs_config_dir = os.path.join("docs", "config")
+    os.makedirs(docs_config_dir, exist_ok=True)
+    shutil.copyfile(
+        os.path.join("config", "ui_fields.json"),
+        os.path.join(docs_config_dir, "ui_fields.json")
+    )
 
     filter_rules = load_json("config/filter_rules.json", {})
     target_models_cfg = load_json("config/target_models.json", {"models": []})
@@ -283,6 +291,11 @@ def main():
     with open(latest_path, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
+    docs_rankings_dir = os.path.join("docs", "data", "rankings")
+    os.makedirs(docs_rankings_dir, exist_ok=True)
+    docs_latest_path = os.path.join(docs_rankings_dir, "latest.json")
+    shutil.copyfile(latest_path, docs_latest_path)
+
     # Append execution log to logs/daily/YYYY-MM-DD.md
     log_dir = os.path.join("logs", "daily")
     os.makedirs(log_dir, exist_ok=True)
@@ -292,7 +305,7 @@ def main():
         f"- **입력 파일:** `{', '.join(loaded_files)}` (`data/raw/{date_folder}/`)\n"
         f"- **정제 결과:** 원본 {len(raw_listings)}건 → 고장/파손 제외 {broken_excluded}건, 리셀러(7일) 중복 제외 {reseller_excluded}건 → 유효 {len(clean_listings)}건\n"
         f"- **산출 모델:** 6개월 3건 이상 통과 {processed_models}개 모델\n"
-        f"- **산출물:** `{dated_path}`, `{latest_path}`\n"
+        f"- **산출물:** `{dated_path}`, `{latest_path}`, `{docs_latest_path}`\n"
         f"- **핸드오프:** GitHub Issue 자동 생성 → **제미나이 팀장(웹 Gem)** 검수 및 요약 보고 대기\n"
     )
     if not os.path.exists(log_path):
@@ -303,7 +316,7 @@ def main():
         with open(log_path, "a", encoding="utf-8") as f:
             f.write(log_entry)
 
-    print(f"[OK] Built rankings -> {dated_path} & {latest_path} (models={processed_models})")
+    print(f"[OK] Built rankings -> {dated_path}, {latest_path} & {docs_latest_path} (models={processed_models})")
     return 0
 
 if __name__ == "__main__":

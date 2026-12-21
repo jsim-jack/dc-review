@@ -1,0 +1,54 @@
+{
+  "_description": "사용자가 GitHub에서 직접 true/false를 수정하여 대시보드 UI에 노출할 스펙 및 메타데이터 항목을 제어합니다.",
+  "common_market_fields": {
+    "new_msrp": true,
+    "new_min_max": true,
+    "used_median": true,
+    "used_min_max": true,
+    "platform_price_breakdown": true,
+    "stats_6m_3m_1m_1w": true,
+    "condition_distribution": true,
+    "fraud_report_count": true,
+    "reviews_kr_global": true
+  },
+  "category_danawa_specs": {
+    "mirrorless": {
+      "sensor_size": true,
+      "effective_pixels": true,
+      "ibis": true,
+      "video_resolution": true,
+      "weight_g": true,
+      "mount": false,
+      "release_year": false
+    },
+    "dslr": {
+      "sensor_size": true,
+      "effective_pixels": true,
+      "af_points": true,
+      "weight_g": true,
+      "release_year": true
+    },
+    "film": {
+      "film_format": true,
+      "lens_spec": true,
+      "focus_type": true,
+      "weight_g": true,
+      "release_year": true
+    },
+    "action": {
+      "sensor_size": true,
+      "max_video_fps": true,
+      "stabilization": true,
+      "waterproof": true,
+      "weight_g": true
+    },
+    "lens": {
+      "mount": true,
+      "focal_length": true,
+      "max_aperture": true,
+      "ois": true,
+      "filter_diameter_mm": true,
+      "weight_g": true
+    }
+  }
+}
