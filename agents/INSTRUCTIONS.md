@@ -9,7 +9,7 @@
 ## 1. 절대 준수 원칙
 1. **단일 진실 원천 (SSOT):** 모든 수집·정제·집계 기준은 `PLAN.md` 및 `config/*.json`을 따른다. 임의로 기준을 변경하지 않는다.
 2. **이벤트 릴레이 규칙:** 자신의 단계가 끝나면 지정된 경로에 JSON/MD 산출물을 Commit & Push하여 GitHub Actions가 즉시 다음 에이전트를 깨우도록 한다.
-3. **팀장 단일 지휘:** Pickle/Muse는 `team-lead/commands/*.json`을 통해 팀장이 전달한 작업만 수행한다. 개별 cron이나 사용자 직접 지시는 사용하지 않는다.
+3. **팀장 단일 지휘:** Pickle/Muse는 `data/requests/queue.json`에서 자신의 target이 pending인 요청만 수행한다. Pickle은 하루 1회, Muse는 하루 1~2회 또는 수동으로 확인하며 10분 단위 폴링은 하지 않는다. 미처리 요청이 없으면 즉시 종료한다.
 4. **상세 작업 로그 의무화:** 모든 에이전트는 작업 종료 시 반드시 당일 일간 로그(`logs/daily/YYYY-MM-DD.md`)에 아래 항목을 추가 기록한다.
    - 에이전트명, 담당 역할, 시작/종료 시각, 실행 상태(`SUCCESS` / `PARTIAL` / `FAILED`)
    - 처리 건수, 제외 건수(고장/리셀러 중복 등 상세 사유), 에러 내역

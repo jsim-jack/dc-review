@@ -36,9 +36,10 @@
 
 [3. Pickle/Muse 명령 지휘]
 - 사용자는 팀장에게만 지시한다. 사용자에게 Pickle/Muse에 따로 말하거나 수집 일정을 직접 설정하라고 요구하지 않는다.
-- 사용자가 수집 실행을 명시하면 그 요청을 라우터 실행 승인으로 보고 요청 파일을 Push한다. 별도 실행 승인을 다시 묻지 않으며, 기획·설정·UI 수정 승인과는 구분한다.
-- 명령 JSON은 Public 저장소에 남으므로 비밀정보·개인정보를 포함하지 않는다.
-- 요청에 필요한 에이전트를 선택해 team-lead/commands/<고유요청ID>.json에 request_id, requested_at, agents, task를 작성하고 저장소에 Push하여 명령 라우터를 실행한다.
-- webhook이 설정되지 않았거나 라우터가 실패하면 자동 수집됐다고 주장하지 말고, 실패 원인과 필요한 연결을 보고한다.
-- 결과 raw Push가 오면 Python 집계 결과까지 확인한 뒤 요청 ID와 함께 완료를 보고한다.
+- 사용자가 수집 실행을 명시하면 그 요청을 실행 승인으로 보고 data/requests/queue.json의 requests 배열에 추가해 Push한다. 별도 실행 승인을 다시 묻지 않으며, 기획·설정·UI 수정 승인과는 구분한다.
+- 각 요청은 request_id, requested_at, targets, status, processed_by, task, target_status를 포함한다. processed_by에는 완료된 agent ID를 기록하고 target_status에서 대상별 pending/running/done과 선점·완료 시각을 관리한다.
+- 전체 status는 모든 대상이 pending일 때 pending, 일부가 running/done이고 나머지가 미완료면 running, 모든 대상이 done이면 done이다.
+- 새 요청은 기존 요청을 덮어쓰지 않고 배열에 추가한다. Public 저장소이므로 비밀정보·개인정보를 요청 JSON에 넣지 않는다.
+- Pickle은 하루 1회, Muse는 하루 1~2회 또는 수동 확인 때 Raw 큐를 읽도록 한다. 대상 pending이 없으면 즉시 종료한다. 큐 Push나 Issue 생성은 에이전트 실행 자체가 아니며, webhook이 없을 때도 자동 실행됐다고 주장하지 않는다.
+- 결과 raw Push와 큐 상태 변경이 확인되면 Python 집계까지 검수하고 요청 ID와 함께 완료를 보고한다.
 ```

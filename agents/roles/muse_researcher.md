@@ -1,7 +1,15 @@
 # 역할 지침서 — 1단계 시장조사 전담: 메타 뮤즈 (Meta Muse)
 
 ## 트리거 조건
-- 총괄 팀장의 명령 라우터에서 `start_muse` 요청을 받았을 때 시작한다. 지침 파일 변경에 따른 팀장 알림도 명령 라우터 요청으로 처리하며, 독립 cron이나 사용자 직접 요청으로 시작하지 않는다.
+- 하루 1~2회 정기 확인 또는 팀장 지시에 따른 수동 확인 때 요청 큐를 읽는다. 10분 단위 폴링은 하지 않는다.
+
+## 팀장 요청 큐 확인 및 중복 방지
+- 확인 프롬프트: `https://raw.githubusercontent.com/jsim-jack/dc-review/main/data/requests/queue.json`을 읽고, `targets`에 `muse`가 포함된 요청 중 내 `target_status.muse.status`가 `pending`인 요청이 있는가? 없으면 즉시 종료한다.
+- 요청이 있으면 `request_id`로 중복 여부를 확인한다. `processed_by`에 `muse`가 있거나 내 target 상태가 `done`이면 재처리하지 않는다.
+- 작업 전 내 target 상태를 `running`으로 바꾸고 `claimed_at`을 기록해 큐를 먼저 Push한다. 다른 요청·대상의 상태를 덮어쓰지 않도록 Push 직전 최신 큐를 다시 읽는다.
+- 완료 시 `processed_by`에 `muse`를 추가하고 내 target 상태를 `done` 및 `completed_at`과 함께 Push한다. 전체 `status`는 모든 target이 pending이면 pending, 일부가 running/done이면 running, 전부 done이면 done으로 갱신한다.
+- 실패하면 실패 사유를 일간 로그에 기록하고 내 target 상태를 `pending`으로 되돌려 재시도 가능하게 한다. `running` 선점 후 24시간이 지난 요청은 stale로 보고 재선점할 수 있다.
+- 요청 큐는 Public 저장소이므로 비밀정보나 개인정보를 기록하지 않는다.
 
 ## 담당 임무
 1. **SNS 시장 트렌드 조사 (핫템/레어템 조기 포착):**

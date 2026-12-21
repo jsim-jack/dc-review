@@ -1,83 +1,46 @@
-name: Team Lead Command Relay
+name: Validate Team Lead Request Queue
 
 on:
   push:
     branches:
       - main
     paths:
-      - 'team-lead/commands/*.json'
+      - 'data/requests/queue.json'
 
 permissions:
   contents: read
   issues: write
 
 jobs:
-  dispatch-team-lead-command:
+  validate-request-queue:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Validate and dispatch requested agents
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate queue and notify pending requests
         env:
-          PICKLE_WEBHOOK_URL: ${{ secrets.PICKLE_WEBHOOK_URL }}
-          PICKLE_API_KEY: ${{ secrets.PICKLE_API_KEY }}
-          MUSE_WEBHOOK_URL: ${{ secrets.MUSE_WEBHOOK_URL }}
-          MUSE_API_KEY: ${{ secrets.MUSE_API_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          request_files=$(git diff-tree --no-commit-id --name-only -r "$GITHUB_SHA" -- 'team-lead/commands/*.json')
-          if [ -z "$request_files" ]; then
-            echo "No team lead command files found in this push."
-            exit 0
-          fi
+          queue_file="data/requests/queue.json"
+          python scripts/validate_request_queue.py "$queue_file"
 
-          while IFS= read -r request_file; do
-            jq -e '
-              (.request_id | type == "string" and length > 0) and
-              (.task | type == "string" and length > 0) and
-              (.agents | type == "array" and length > 0) and
-              all(.agents[]; . == "pickle" or . == "muse")
-            ' "$request_file" > /dev/null
+          while IFS= read -r request_id; do
+            [ -n "$request_id" ] || continue
+            existing=$(gh issue list --state all --search "$request_id in:title" --json title --jq 'length' || echo "")
+            if [ "$existing" = "0" ]; then
+              gh issue create \
+                --title "[TEAM LEAD] Pending request $request_id" \
+                --body "요청이 Pull 큐에 등록됐습니다. Pickle/Muse는 정해진 저빈도 확인 시 Raw 큐를 읽고 자기 대상의 pending 작업만 처리합니다.
 
-            request_id=$(jq -r '.request_id' "$request_file")
-            task=$(jq -r '.task' "$request_file")
+          큐: https://raw.githubusercontent.com/jsim-jack/dc-review/main/data/requests/queue.json
+          요청 ID: $request_id" \
+                || echo "::warning::Issue 알림 생성에 실패했습니다. 요청은 Raw 큐에 유지됩니다."
+            fi
+          done < <(python scripts/validate_request_queue.py "$queue_file" --pending-ids)
 
-            while IFS= read -r agent; do
-              case "$agent" in
-                pickle)
-                  webhook_url="$PICKLE_WEBHOOK_URL"
-                  api_key="$PICKLE_API_KEY"
-                  instructions_path="agents/roles/pickle_crawler.md"
-                  ;;
-                muse)
-                  webhook_url="$MUSE_WEBHOOK_URL"
-                  api_key="$MUSE_API_KEY"
-                  instructions_path="agents/roles/muse_researcher.md"
-                  ;;
-              esac
-
-              payload=$(jq -n \
-                --arg repo "jsim-jack/dc-review" \
-                --arg agent "$agent" \
-                --arg request_id "$request_id" \
-                --arg task "$task" \
-                --arg instructions_path "$instructions_path" \
-                '{event:("start_" + $agent), repo:$repo, request_id:$request_id, task:$task, instructions_path:$instructions_path, requested_by:"team-lead"}')
-
-              if [ -n "$webhook_url" ]; then
-                curl -fsS -X POST "$webhook_url" \
-                  -H "Authorization: Bearer $api_key" \
-                  -H "Content-Type: application/json" \
-                  -d "$payload"
-              else
-                gh issue create \
-                  --title "[TEAM LEAD] $agent request $request_id" \
-                  --body "자동 webhook이 설정되지 않아 요청을 자동 전달하지 못했습니다. 수동 인계 내용:\n\n$payload"
-                echo "::error::$agent webhook is not configured; issue was created for manual handoff."
-                exit 1
-              fi
-            done < <(jq -r '.agents[]' "$request_file")
-          done <<< "$request_files"
+          echo "Request queue validated. No webhook secrets are required."
