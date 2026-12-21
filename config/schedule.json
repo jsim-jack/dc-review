@@ -6,16 +6,16 @@
   ],
   "daily_trigger_kst": "07:00",
   "weekly_trigger_day": "MON",
-  "active_phase": "phase1_mvp",
+  "active_phase": "phase1_mvp_v1.1",
   "active_agents": [
     "pickle",
-    "dots",
-    "duet"
+    "muse",
+    "python_actions",
+    "gemini_web_gem"
   ],
   "phase2_agents": [
     "bird",
-    "muse",
-    "gemini",
-    "toktok"
+    "toktok",
+    "claude_duet_optional"
   ]
 }

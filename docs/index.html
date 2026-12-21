@@ -55,7 +55,7 @@
     <div class="head-in">
       <div>
         <h1>dc-review · 카메라 중고거래 가격동향 TOP 5</h1>
-        <div style="font-size:11.5px; color:#94a3b8;">UI 노출 스펙은 GitHub <code>config/ui_fields.json</code>과 자동 연동됩니다.</div>
+        <div style="font-size:11.5px; color:#94a3b8;"><code>data/rankings/latest.json</code> 및 <code>config/ui_fields.json</code> 자동 연동</div>
       </div>
       <div class="head-links">
         <a href="./plan_viewer.html">기획서 보기</a>
@@ -84,7 +84,6 @@
     </div>
 
     <div class="info-strip" id="infoStrip"></div>
-
     <div id="publicView" class="card-grid"></div>
 
     <div id="adminView" class="table-wrap hidden">
@@ -92,7 +91,7 @@
         <thead>
           <tr>
             <th>순위</th>
-            <th>모델명 / 다나와 스펙 (ui_fields.json 연동)</th>
+            <th>모델명 / 다나와 스펙 (ui_fields.json)</th>
             <th>신품 정식가 / 최저~최고</th>
             <th>중고 중앙값 / 최저~최고 / 플랫폼별</th>
             <th>등록·완료 (6M·3M·1M·1W)</th>
@@ -107,15 +106,9 @@
   </main>
 
   <script>
-    let uiConfig = {
-      category_danawa_specs: {
-        mirrorless: { sensor_size: true, effective_pixels: true, ibis: true, video_resolution: true, weight_g: true },
-        dslr: { sensor_size: true, effective_pixels: true, af_points: true, weight_g: true, release_year: true },
-        film: { film_format: true, lens_spec: true, focus_type: true, weight_g: true },
-        action: { sensor_size: true, max_video_fps: true, stabilization: true, weight_g: true },
-        lens: { mount: true, focal_length: true, max_aperture: true, ois: true, weight_g: true }
-      }
-    };
+    let uiConfig = { category_danawa_specs: {} };
+    let liveData = null;
+    let dataSourceLabel = "샘플 데이터 (에이전트 1차 수집 대기 중)";
 
     const specLabels = {
       sensor_size: "센서", effective_pixels: "화소", ibis: "손떨방", video_resolution: "영상",
@@ -125,74 +118,71 @@
       ois: "손떨방", filter_diameter_mm: "필터구경"
     };
 
-    const sampleDB = {
-      mirrorless: {
-        hot: [
-          {
-            rank: 1, name: "후지필름 X100VI 정품",
-            specs: { sensor_size: "APS-C", effective_pixels: "4020만화소", ibis: "5축 손떨방", video_resolution: "6.2K 30p", weight_g: "521g", release_year: "2024" },
-            newP: { msrp: "209.9만", min: "238만", max: "259만", status: "판매중" },
-            usedP: { median: "255만", min: "242만", max: "272만", diff: "+21.4%", up: true, platforms: "SLR 242~250만 · 중고나라 245~255만 · 당근 248~262만" },
-            stats: { listed: "120 / 65 / 22 / 5", sold: "98 / 54 / 19 / 4" },
-            cond: ["풀박스 75%", "박스없음 15%", "필터없음 10%"], fraud: 3,
-            reviews: {
-              kr: [{ ch: "유튜브", t: "X100VI 6개월 실사용 장단점" }, { ch: "블로그", t: "필름시뮬레이션 색감 비교" }],
-              global: [{ ch: "YouTube", t: "DPReview: X100VI Full Review" }, { ch: "Instagram", t: "#X100VI Street Shots" }]
+    const statusKo = { ON_SALE: "판매중", OUT_OF_STOCK: "품절", DISCONTINUED: "단종" };
+    const condKo = { FULL_BOX: "풀박스", CAP_NONE: "캡없음", FILTER_NONE: "필터없음", BOX_NONE: "박스없음", ETC: "기타" };
+
+    function fmtWon(n) {
+      if (!n || isNaN(n)) return "-";
+      const man = n / 10000;
+      return (Number.isInteger(man) ? man : man.toFixed(1)) + "만";
+    }
+
+    const fallbackSample = {
+      categories: {
+        mirrorless: {
+          hot: [{
+            rank: 1, display_name: "후지필름 X100VI 정품",
+            danawa_specs: { sensor_size: "APS-C", effective_pixels: "4020만화소", ibis: "5축 손떨방", video_resolution: "6.2K 30p", weight_g: "521g" },
+            new_price: { msrp: 2099000, min: 2380000, max: 2590000, status: "ON_SALE" },
+            used_price: {
+              median: 2550000, min: 2420000, max: 2720000, premium_pct: 21.5,
+              by_platform: { "SLR클럽": { min: 2420000, max: 2520000 }, "중고나라": { min: 2450000, max: 2580000 }, "당근": { min: 2480000, max: 2650000 } }
             },
-            links: [{ s: "SLR클럽", p: "242만" }, { s: "중고나라", p: "245만" }, { s: "당근", p: "248만" }, { s: "다나와(신품)", p: "238만" }]
-          }
-        ],
-        popular: [
-          {
-            rank: 1, name: "소니 알파 A7M4 정품",
-            specs: { sensor_size: "풀프레임", effective_pixels: "3300만화소", ibis: "5축 5.5스톱", video_resolution: "4K 60p", weight_g: "658g" },
-            newP: { msrp: "309.0만", min: "274만", max: "309만", status: "판매중" },
-            usedP: { median: "225만", min: "205만", max: "245만", diff: "-27.2%", up: false, platforms: "SLR 205~220만 · 중고나라 212~228만 · 당근 218~235만" },
-            stats: { listed: "310 / 162 / 58 / 14", sold: "265 / 140 / 49 / 11" },
-            cond: ["풀박스 68%", "박스없음 22%", "기타(컷수다수) 10%"], fraud: 4,
+            stats: { listed: { "6m": 120, "3m": 65, "1m": 22, "1w": 5 }, sold: { "6m": 98, "3m": 54, "1m": 19, "1w": 4 } },
+            condition_dist: { FULL_BOX: 75, BOX_NONE: 15, FILTER_NONE: 10 },
+            fraud_reports: 3,
             reviews: {
-              kr: [{ ch: "유튜브", t: "2026년에도 A7M4가 답인 이유" }],
-              global: [{ ch: "YouTube", t: "Gerald Undone: A7 IV Review" }]
+              kr: [{ channel: "유튜브", title: "X100VI 6개월 실사용 장단점", url: "#" }],
+              global: [{ channel: "YouTube", title: "DPReview: X100VI Full Review", url: "#" }]
             },
-            links: [{ s: "SLR클럽", p: "205만" }, { s: "중고나라", p: "212만" }, { s: "당근", p: "218만" }]
-          }
-        ]
-      },
-      lens: {
-        hot: [
-          {
-            rank: 1, name: "SONY 알파 FE 24-70mm F2.8 GM II 정품",
-            specs: { mount: "소니 E", focal_length: "24-70mm", max_aperture: "F2.8", ois: "없음", filter_diameter_mm: "82mm", weight_g: "695g" },
-            newP: { msrp: "289.0만", min: "284만", max: "298만", status: "판매중" },
-            usedP: { median: "290만", min: "275만", max: "299만", diff: "+0.3%", up: true, platforms: "SLR 275~286만 · 중고나라 280~290만 · 당근 285~295만" },
-            stats: { listed: "95 / 48 / 16 / 4", sold: "88 / 44 / 15 / 4" },
-            cond: ["풀박스 78%", "필터없음 14%", "박스없음 8%"], fraud: 2,
-            reviews: {
-              kr: [{ ch: "유튜브", t: "GM2 vs 시그마 아트2 실전 비교" }],
-              global: [{ ch: "YouTube", t: "Christopher Frost: 24-70 GM II" }]
-            },
-            links: [{ s: "SLR클럽", p: "275만" }, { s: "중고나라", p: "280만" }, { s: "공식몰(신품)", p: "289만" }]
-          }
-        ]
+            lowest_links: [{ site: "SLR클럽", price: 2420000, url: "#" }, { site: "중고나라", price: 2450000, url: "#" }, { site: "당근", price: 2480000, url: "#" }]
+          }]
+        }
       }
     };
 
     let curCat = "mirrorless", curTheme = "hot", curMode = "public";
 
-    async function loadConfig() {
+    async function init() {
       try {
-        const res = await fetch("../config/ui_fields.json");
-        if (res.ok) uiConfig = await res.json();
+        const cfgRes = await fetch("../config/ui_fields.json");
+        if (cfgRes.ok) uiConfig = await cfgRes.json();
       } catch (e) {}
+
+      try {
+        const dataRes = await fetch("../data/rankings/latest.json");
+        if (dataRes.ok) {
+          liveData = await dataRes.json();
+          dataSourceLabel = `실데이터 반영됨 (기준일: ${liveData.source_date || "-"} · 생성: ${(liveData.generated_at || "").slice(0, 16).replace("T", " ")})`;
+        }
+      } catch (e) {}
+
+      if (!liveData) liveData = fallbackSample;
       render();
     }
 
     function formatSpecs(cat, specs) {
       const cfg = (uiConfig.category_danawa_specs && uiConfig.category_danawa_specs[cat]) || {};
-      return Object.entries(specs)
+      return Object.entries(specs || {})
         .filter(([k]) => cfg[k] !== false)
         .map(([k, v]) => `<span class="chip">${specLabels[k] || k}: ${v}</span>`)
         .join("");
+    }
+
+    function fmtPlatforms(byPlat) {
+      const entries = Object.entries(byPlat || {});
+      if (!entries.length) return "채널별 데이터 수집 중";
+      return entries.map(([p, v]) => `${p} ${fmtWon(v.min)}~${fmtWon(v.max || v.median)}`).join(" · ");
     }
 
     function setCat(c, el) {
@@ -216,90 +206,103 @@
     }
 
     function render() {
-      const catObj = sampleDB[curCat] || {};
-      const list = catObj[curTheme] || Object.values(catObj)[0] || [];
+      const catObj = (liveData.categories && liveData.categories[curCat]) || {};
+      const list = catObj[curTheme] || [];
       document.getElementById("infoStrip").innerHTML = `
         <span><strong>기준:</strong> 최근 6개월 정상동작 3건 이상 · 리셀러 7일 중복 제외 · 시세(최근 1개월 중앙값 + 최저/최고가)</span>
-        <span class="badge b-green">운영모드: Daily (샘플 데이터 표시 중 — 에이전트 수집 후 자동 갱신)</span>
+        <span class="badge b-green">${dataSourceLabel}</span>
       `;
 
       const pub = document.getElementById("publicView");
       const adm = document.getElementById("adminBody");
 
       if (!list.length) {
-        pub.innerHTML = `<div class="card">해당 카테고리의 초기 샘플 데이터가 없습니다. 에이전트 1차 수집 후 자동 표시됩니다.</div>`;
+        pub.innerHTML = `<div class="card">해당 카테고리·테마의 데이터가 아직 없습니다. 피클/뮤즈 수집 후 자동 반영됩니다.</div>`;
         adm.innerHTML = `<tr><td colspan="8" style="text-align:center; padding:24px;">데이터 수집 대기 중</td></tr>`;
         return;
       }
 
-      pub.innerHTML = list.map(it => `
+      pub.innerHTML = list.map(it => {
+        const up = (it.used_price.premium_pct || 0) > 0;
+        const pctStr = `${up ? "+" : ""}${it.used_price.premium_pct || 0}%`;
+        const l = it.stats.listed, s = it.stats.sold;
+        const condChips = Object.entries(it.condition_dist || {}).map(([k, v]) => `<span class="chip">${condKo[k] || k} ${v}%</span>`).join("");
+        const krRev = (it.reviews && it.reviews.kr || []).map(r => `<a href="${r.url || '#'}" target="_blank" class="rev-chip">${r.channel}: ${r.title} ↗</a>`).join("") || `<span class="muted">수집 대기</span>`;
+        const glRev = (it.reviews && it.reviews.global || []).map(r => `<a href="${r.url || '#'}" target="_blank" class="rev-chip">${r.channel}: ${r.title} ↗</a>`).join("") || `<span class="muted">수집 대기</span>`;
+        const links = (it.lowest_links || []).map(lk => `<a href="${lk.url || '#'}" target="_blank" class="link-chip">${lk.site} ${fmtWon(lk.price)} ↗</a>`).join("");
+
+        return `
         <div class="card">
           <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
             <div>
               <span class="badge b-blue">TOP ${it.rank}</span>
-              <strong style="font-size:15.5px; margin-left:6px;">${it.name}</strong>
-              <div style="margin-top:5px;">${formatSpecs(curCat, it.specs)}</div>
+              <strong style="font-size:15.5px; margin-left:6px;">${it.display_name}</strong>
+              <div style="margin-top:5px;">${formatSpecs(curCat, it.danawa_specs)}</div>
             </div>
-            <span class="badge ${it.fraud >= 3 ? "b-red" : "b-amber"}">사기접수 ${it.fraud}건</span>
+            <span class="badge ${it.fraud_reports >= 3 ? "b-red" : "b-amber"}">사기접수 ${it.fraud_reports || 0}건</span>
           </div>
 
           <div class="price-grid">
             <div>
-              <div class="muted">신품 정식가 / 최저~최고 (${it.newP.status})</div>
-              <div style="font-weight:800; font-size:14.5px;">${it.newP.msrp}</div>
-              <div class="muted">최저 ${it.newP.min} ~ 최고 ${it.newP.max}</div>
+              <div class="muted">신품 정식가 / 최저~최고 (${statusKo[it.new_price.status] || it.new_price.status})</div>
+              <div style="font-weight:800; font-size:14.5px;">${fmtWon(it.new_price.msrp)}</div>
+              <div class="muted">최저 ${fmtWon(it.new_price.min)} ~ 최고 ${fmtWon(it.new_price.max)}</div>
             </div>
             <div>
               <div class="muted">중고 시세 (중앙값 / 최저~최고)</div>
-              <div style="font-weight:800; font-size:14.5px;">${it.usedP.median} <span class="${it.usedP.up ? "up" : "down"}">${it.usedP.diff}</span></div>
-              <div class="muted">최저 ${it.usedP.min} ~ 최고 ${it.usedP.max}</div>
+              <div style="font-weight:800; font-size:14.5px;">${fmtWon(it.used_price.median)} <span class="${up ? "up" : "down"}">${pctStr}</span></div>
+              <div class="muted">최저 ${fmtWon(it.used_price.min)} ~ 최고 ${fmtWon(it.used_price.max)}</div>
             </div>
           </div>
 
           <div class="muted" style="background:#f8fafc; padding:7px 10px; border-radius:6px; border:1px solid var(--border);">
-            <strong>채널별 가격대:</strong> ${it.usedP.platforms}
+            <strong>채널별 가격대:</strong> ${fmtPlatforms(it.used_price.by_platform)}
           </div>
 
           <div style="font-size:12px; color:var(--muted);">
-            <strong>등록 / 완료 (6M·3M·1M·1W):</strong> 등록 ${it.stats.listed} | 완료 ${it.stats.sold}
+            <strong>등록 / 완료 (6M·3M·1M·1W):</strong> 등록 ${l["6m"]}/${l["3m"]}/${l["1m"]}/${l["1w"]} | 완료 ${s["6m"]}/${s["3m"]}/${s["1m"]}/${s["1w"]}
           </div>
 
-          <div>
-            <div class="muted">상태 분포:</div>
-            ${it.cond.map(c => `<span class="chip">${c}</span>`).join("")}
-          </div>
+          <div><div class="muted">상태 분포:</div>${condChips}</div>
 
           <div>
             <div class="muted">인기 리뷰 (국내 / 해외):</div>
-            <div><strong style="font-size:11px;">[국내]</strong> ${it.reviews.kr.map(r => `<a href="javascript:void(0)" class="rev-chip">${r.ch}: ${r.t} ↗</a>`).join("")}</div>
-            <div style="margin-top:3px;"><strong style="font-size:11px;">[해외]</strong> ${it.reviews.global.map(r => `<a href="javascript:void(0)" class="rev-chip">${r.ch}: ${r.t} ↗</a>`).join("")}</div>
+            <div><strong style="font-size:11px;">[국내]</strong> ${krRev}</div>
+            <div style="margin-top:3px;"><strong style="font-size:11px;">[해외]</strong> ${glRev}</div>
           </div>
 
           <div style="margin-top:auto; padding-top:8px; border-top:1px dashed var(--border);">
             <div style="font-size:12px; font-weight:700; margin-bottom:4px;">5단계 바로가기 (사이트별 최저가 약식링크)</div>
-            ${it.links.map(l => `<a href="javascript:void(0)" class="link-chip">${l.s} ${l.p} ↗</a>`).join("")}
+            ${links}
           </div>
-        </div>
-      `).join("");
+        </div>`;
+      }).join("");
 
-      adm.innerHTML = list.map(it => `
+      adm.innerHTML = list.map(it => {
+        const up = (it.used_price.premium_pct || 0) > 0;
+        const pctStr = `${up ? "+" : ""}${it.used_price.premium_pct || 0}%`;
+        const l = it.stats.listed, s = it.stats.sold;
+        const condChips = Object.entries(it.condition_dist || {}).map(([k, v]) => `<span class="chip">${condKo[k] || k} ${v}%</span>`).join("");
+        const links = (it.lowest_links || []).map(lk => `<a href="${lk.url || '#'}" target="_blank" class="link-chip">${lk.site} ${fmtWon(lk.price)} ↗</a>`).join("");
+
+        return `
         <tr>
           <td style="font-weight:800; text-align:center;">${it.rank}</td>
-          <td><strong>${it.name}</strong><div style="margin-top:4px;">${formatSpecs(curCat, it.specs)}</div></td>
-          <td>정식 <strong>${it.newP.msrp}</strong><div class="muted">${it.newP.min}~${it.newP.max} (${it.newP.status})</div></td>
-          <td><strong>${it.usedP.median}</strong> <span class="${it.usedP.up ? "up" : "down"}">${it.usedP.diff}</span><div class="muted">${it.usedP.min}~${it.usedP.max}</div><div class="muted">${it.usedP.platforms}</div></td>
-          <td>등록: ${it.stats.listed}<div class="muted">완료: ${it.stats.sold}</div></td>
-          <td>${it.cond.map(c => `<span class="chip">${c}</span>`).join("")}<div style="margin-top:5px;"><span class="badge ${it.fraud >= 3 ? "b-red" : "b-amber"}">사기 ${it.fraud}건</span></div></td>
+          <td><strong>${it.display_name}</strong><div style="margin-top:4px;">${formatSpecs(curCat, it.danawa_specs)}</div></td>
+          <td>정식 <strong>${fmtWon(it.new_price.msrp)}</strong><div class="muted">${fmtWon(it.new_price.min)}~${fmtWon(it.new_price.max)} (${statusKo[it.new_price.status] || ""})</div></td>
+          <td><strong>${fmtWon(it.used_price.median)}</strong> <span class="${up ? "up" : "down"}">${pctStr}</span><div class="muted">${fmtWon(it.used_price.min)}~${fmtWon(it.used_price.max)}</div><div class="muted">${fmtPlatforms(it.used_price.by_platform)}</div></td>
+          <td>등록: ${l["6m"]}/${l["3m"]}/${l["1m"]}/${l["1w"]}<div class="muted">완료: ${s["6m"]}/${s["3m"]}/${s["1m"]}/${s["1w"]}</div></td>
+          <td>${condChips}<div style="margin-top:5px;"><span class="badge ${it.fraud_reports >= 3 ? "b-red" : "b-amber"}">사기 ${it.fraud_reports || 0}건</span></div></td>
           <td>
-            <div><strong>KR:</strong> ${it.reviews.kr.map(r => `<a href="javascript:void(0)" class="rev-chip">${r.ch} ↗</a>`).join("")}</div>
-            <div><strong>GL:</strong> ${it.reviews.global.map(r => `<a href="javascript:void(0)" class="rev-chip">${r.ch} ↗</a>`).join("")}</div>
+            <div><strong>KR:</strong> ${(it.reviews && it.reviews.kr || []).length}건</div>
+            <div><strong>GL:</strong> ${(it.reviews && it.reviews.global || []).length}건</div>
           </td>
-          <td>${it.links.map(l => `<a href="javascript:void(0)" class="link-chip">${l.s} ${l.p} ↗</a>`).join("")}</td>
-        </tr>
-      `).join("");
+          <td>${links}</td>
+        </tr>`;
+      }).join("");
     }
 
-    loadConfig();
+    init();
   </script>
 </body>
 </html>

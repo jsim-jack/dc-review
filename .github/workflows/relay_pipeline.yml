@@ -1,4 +1,4 @@
-name: dc-review Agent Event Relay Pipeline
+name: dc-review Phase 1 Event Relay Pipeline
 
 on:
   schedule:
@@ -8,75 +8,89 @@ on:
   push:
     paths:
       - 'data/raw/**'
-      - 'data/rankings/**'
-      - 'logs/SESSION_LOG.md'
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 jobs:
-  # 0) 정시 트리거 -> 피클(수집) 시작
-  trigger-pickle:
+  # 1) 매일 07:00 KST -> 피클(실매물) + 뮤즈(SNS 시장조사) 수집 트리거
+  trigger-collectors:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
-      - name: Wake up Pickle (Webhook or Issue Fallback)
+      - name: Trigger Pickle (Real Listings)
         env:
           WEBHOOK_URL: ${{ secrets.PICKLE_WEBHOOK_URL }}
           API_KEY: ${{ secrets.PICKLE_API_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -n "$WEBHOOK_URL" ]; then
-            curl -sf -X POST "$WEBHOOK_URL"               -H "Authorization: Bearer $API_KEY"               -H "Content-Type: application/json"               -d '{"event":"start_crawl","repo":"jsim-jack/dc-review"}'
+            curl -sf -X POST "$WEBHOOK_URL" \
+              -H "Authorization: Bearer $API_KEY" \
+              -H "Content-Type: application/json" \
+              -d '{"event":"start_pickle","repo":"jsim-jack/dc-review"}'
           else
-            gh issue create --title "[RELAY] Start Pickle Crawl ($(date +%F))"               --body "정시 수집을 시작해 주세요. 완료 후 data/raw/YYYY-MM-DD/pickle.json을 Push해 주세요."               --label "relay:pickle" || true
+            gh issue create --title "[RELAY] Start Pickle Crawl ($(date +%F))" \
+              --body "정시 수집을 시작해 주세요. 완료 후 data/raw/$(date +%F)/pickle.json 을 Push해 주세요." || true
           fi
 
-  # 1) 피클 수집 완료 -> 검증 후 즉시 닷츠(집계) 호출
-  trigger-dots:
-    if: github.event_name == 'push' && contains(toJSON(github.event.commits), 'data/raw/')
+      - name: Trigger Muse (SNS Market Research)
+        env:
+          WEBHOOK_URL: ${{ secrets.MUSE_WEBHOOK_URL }}
+          API_KEY: ${{ secrets.MUSE_API_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "$WEBHOOK_URL" ]; then
+            curl -sf -X POST "$WEBHOOK_URL" \
+              -H "Authorization: Bearer $API_KEY" \
+              -H "Content-Type: application/json" \
+              -d '{"event":"start_muse","repo":"jsim-jack/dc-review"}'
+          else
+            gh issue create --title "[RELAY] Start Muse Market Research ($(date +%F))" \
+              --body "페이스북·인스타그램 시장조사 및 인기 리뷰 수집을 시작해 주세요. 완료 후 data/raw/$(date +%F)/muse.json 을 Push해 주세요." || true
+          fi
+
+  # 2) data/raw/** Push 감지 -> 검증 -> 무료 Python 집계/TOP 5 빌드 -> 자동 커밋 -> 제미나이 팀장 검수 알림
+  build-rankings-and-notify:
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
       - name: Validate Raw JSON
         run: python scripts/validate_raw.py data/raw
-      - name: Wake up Dots (Webhook or Issue Fallback)
-        env:
-          WEBHOOK_URL: ${{ secrets.DOTS_WEBHOOK_URL }}
-          API_KEY: ${{ secrets.DOTS_API_KEY }}
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Run Free Python Ranking Engine (Replaces Dots)
+        run: python scripts/build_rankings.py
+
+      - name: Commit Rankings & Daily Log
         run: |
-          if [ -n "$WEBHOOK_URL" ]; then
-            curl -sf -X POST "$WEBHOOK_URL"               -H "Authorization: Bearer $API_KEY"               -H "Content-Type: application/json"               -d '{"event":"raw_ready","commit":"${{ github.sha }}"}'
-          else
-            gh issue create --title "[RELAY] Raw Ready -> Start Dots ($(date +%F))"               --body "Raw 데이터 검증 완료(commit: ${{ github.sha }}). 집계 및 TOP 5 생성을 시작해 주세요."               --label "relay:dots" || true
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/rankings/ logs/daily/
+          if ! git diff --cached --quiet; then
+            git commit -m "auto: build rankings & update daily log ($(date +%F))"
+            git push
           fi
 
-  # 2) 닷츠 집계 완료 -> 검증 후 즉시 듀엣(팀장 검수/기억/UI) 호출
-  trigger-duet:
-    if: github.event_name == 'push' && contains(toJSON(github.event.commits), 'data/rankings/')
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Validate Rankings JSON
-        run: python scripts/validate_raw.py data/rankings
-      - name: Wake up Duet Team Lead (Webhook or Issue Fallback)
+      - name: Notify Gemini Team Lead (GitHub Issue for Web Gem Review)
         env:
-          WEBHOOK_URL: ${{ secrets.DUET_WEBHOOK_URL }}
-          API_KEY: ${{ secrets.DUET_API_KEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ -n "$WEBHOOK_URL" ]; then
-            curl -sf -X POST "$WEBHOOK_URL"               -H "Authorization: Bearer $API_KEY"               -H "Content-Type: application/json"               -d '{"event":"rankings_ready","commit":"${{ github.sha }}"}'
-          else
-            gh issue create --title "[RELAY] Rankings Ready -> Start Duet Review ($(date +%F))"               --body "TOP 5 랭킹 생성 완료(commit: ${{ github.sha }}). 검수, SESSION_LOG 갱신, 요약 보고를 진행해 주세요."               --label "relay:duet" || true
-          fi
+          gh issue create \
+            --title "[REVIEW] $(date +%F) TOP 5 랭킹 빌드 완료 — 제미나이 팀장(Gem) 검수 요청" \
+            --body "Python 집계 엔진이 data/rankings/latest.json 및 logs/daily/$(date +%F).md 업데이트를 완료했습니다.
+
+          - 대시보드 확인: https://jsim-jack.github.io/dc-review/
+          - 최신 랭킹 JSON: https://github.com/jsim-jack/dc-review/blob/main/data/rankings/latest.json
+          - 당일 상세 로그: https://github.com/jsim-jack/dc-review/blob/main/logs/daily/$(date +%F).md
+
+          웹 Gem(dc-review 팀장)에서 검수 및 SESSION_LOG.md 요약을 진행해 주세요." || true
