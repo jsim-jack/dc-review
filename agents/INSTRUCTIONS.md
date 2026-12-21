@@ -58,10 +58,24 @@
           ],
           "reviews": {
             "kr": [
-              { "channel": "유튜브", "title": "X100VI 3개월 실사용 리뷰", "url": "https://youtu.be/..." }
+              {
+                "channel": "유튜브",
+                "title": "X100VI 3개월 실사용 리뷰",
+                "url": "https://youtu.be/...",
+                "summary": "작성자의 사용 경험 핵심 요약",
+                "pros": ["휴대성이 좋다고 평가"],
+                "cons": ["배터리가 빨리 소모된다고 언급"]
+              }
             ],
             "global": [
-              { "channel": "YouTube", "title": "Fujifilm X100VI In-Depth Review", "url": "https://youtu.be/..." }
+              {
+                "channel": "YouTube",
+                "title": "Fujifilm X100VI In-Depth Review",
+                "url": "https://youtu.be/...",
+                "summary": "작성자의 사용 경험 핵심 요약",
+                "pros": ["Autofocus is responsive"],
+                "cons": ["Battery life is limited"]
+              }
             ]
           }
         }

@@ -1,0 +1,32 @@
+name: Notify Muse on Instruction Update
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - agents/roles/muse_researcher.md
+
+permissions:
+  issues: write
+
+jobs:
+  notify-muse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Muse with the latest instructions
+        env:
+          WEBHOOK_URL: ${{ secrets.MUSE_WEBHOOK_URL }}
+          API_KEY: ${{ secrets.MUSE_API_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "$WEBHOOK_URL" ]; then
+            curl -sf -X POST "$WEBHOOK_URL" \
+              -H "Authorization: Bearer $API_KEY" \
+              -H "Content-Type: application/json" \
+              -d '{"event":"start_muse","repo":"jsim-jack/dc-review","instructions_path":"agents/roles/muse_researcher.md","instructions_url":"https://raw.githubusercontent.com/jsim-jack/dc-review/main/agents/roles/muse_researcher.md","reason":"instructions_updated"}'
+          else
+            gh issue create \
+              --title "[RELAY] Muse instructions updated — review and recollect" \
+              --body "Muse 지침이 변경되었습니다. 최신 지침(agents/roles/muse_researcher.md)을 읽고 게시물별 summary/pros/cons를 포함해 현재 수집분을 다시 작성해 주세요. 완료 후 data/raw/YYYY-MM-DD/muse.json 을 Push해 주세요." || true
+          fi

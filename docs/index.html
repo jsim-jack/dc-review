@@ -37,6 +37,11 @@
     .chip { display: inline-block; font-size: 11px; padding: 2px 6px; border-radius: 4px; background: var(--surface-alt); border: 1px solid var(--border); color: var(--muted); margin: 2px 2px 0 0; }
     .link-chip { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 3px 7px; border-radius: 5px; background: var(--primary-soft); color: #1d4ed8; border: 1px solid #bfdbfe; text-decoration: none; margin: 2px 2px 0 0; }
     .rev-chip { display: inline-block; font-size: 11px; padding: 2px 7px; border-radius: 5px; background: #f8fafc; border: 1px solid #cbd5e1; color: #334155; text-decoration: none; margin: 2px 2px 0 0; }
+    .review-list { display: grid; gap: 7px; margin-top: 4px; }
+    .review-entry { border-left: 2px solid #94a3b8; padding-left: 8px; }
+    .review-summary, .review-point { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+    .review-pros strong { color: var(--success); }
+    .review-cons strong { color: var(--danger); }
     .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--border); border-radius: 12px; }
     table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
     th { background: #f8fafc; color: var(--muted); font-weight: 700; text-align: left; padding: 11px 10px; border-bottom: 1px solid var(--border); white-space: nowrap; }
@@ -227,8 +232,17 @@
         const pctStr = `${up ? "+" : ""}${it.used_price.premium_pct || 0}%`;
         const l = it.stats.listed, s = it.stats.sold;
         const condChips = Object.entries(it.condition_dist || {}).map(([k, v]) => `<span class="chip">${condKo[k] || k} ${v}%</span>`).join("");
-        const krRev = (it.reviews && it.reviews.kr || []).map(r => `<a href="${r.url || '#'}" target="_blank" class="rev-chip">${r.channel}: ${r.title} ↗</a>`).join("") || `<span class="muted">수집 대기</span>`;
-        const glRev = (it.reviews && it.reviews.global || []).map(r => `<a href="${r.url || '#'}" target="_blank" class="rev-chip">${r.channel}: ${r.title} ↗</a>`).join("") || `<span class="muted">수집 대기</span>`;
+        const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" })[char]);
+        const renderReviews = reviews => reviews && reviews.length ? `<div class="review-list">${reviews.map(review => {
+          const reviewUrl = /^https?:\/\//i.test(review.url || "") ? escapeHtml(review.url) : "#";
+          const renderPoints = (label, points, tone) => {
+            const items = Array.isArray(points) ? points.filter(Boolean) : [];
+            return `<div class="review-point ${tone}"><strong>${label}:</strong> ${items.length ? items.map(escapeHtml).join(" · ") : "언급 없음"}</div>`;
+          };
+          return `<div class="review-entry"><a href="${reviewUrl}" target="_blank" rel="noopener noreferrer" class="rev-chip">${escapeHtml(review.channel || "리뷰")}: ${escapeHtml(review.title || "제목 없음")} ↗</a>${review.summary ? `<div class="review-summary">${escapeHtml(review.summary)}</div>` : ""}${renderPoints("장점", review.pros, "review-pros")}${renderPoints("단점", review.cons, "review-cons")}</div>`;
+        }).join("")}</div>` : `<span class="muted">수집 대기</span>`;
+        const krRev = renderReviews(it.reviews && it.reviews.kr);
+        const glRev = renderReviews(it.reviews && it.reviews.global);
         const links = (it.lowest_links || []).map(lk => `<a href="${lk.url || '#'}" target="_blank" class="link-chip">${lk.site} ${fmtWon(lk.price)} ↗</a>`).join("");
 
         return `
