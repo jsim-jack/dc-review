@@ -1,9 +1,9 @@
 # 카메라 중고거래 가격동향 TOP 5 수집·분석 시스템 기획서 (PLAN.md)
 
 - **버전:** v1.1.0
-- **최종 수정일:** 2026-12-21
+- **최종 수정일:** 2026-12-22
 - **저장소:** `https://github.com/jsim-jack/dc-review` (Public + GitHub Pages)
-- **운영 방식:** 사용자가 팀장에게 요청하면 필요한 에이전트만 명령형으로 실행. Pickle/Muse 개별 cron 일정은 사용하지 않음
+- **운영 방식:** Pickle/Muse가 매일 KST 정시 자율 수집·Push하고, GitHub Actions가 집계 및 알림을 수행
 - **메인 소통 창구:** 제미나이 웹 Gem (`dc-review 팀장`) + GitHub Issues
 
 ---
@@ -36,11 +36,11 @@
 ## 3. 1·2단계 에이전트 편성 및 이벤트 기반 릴레이 (v1.1.0 개편)
 
 ### Phase 1 (추가 결제 없이 바로 가동)
-1. **팀장 Pull 요청 큐:** 사용자 요청을 팀장이 필요한 에이전트 작업으로 나누고 `data/requests/queue.json`에 상태와 함께 기록. Pickle은 하루 1회, Muse는 하루 1~2회 또는 수동 확인 때 자신의 pending 요청만 Pull
-2. **피클 (Pickle):** 팀장 명령에 따라 중고 7개·신품 4개 채널 실매물·최저/최고가·사기신고 수집 → `data/raw/YYYY-MM-DD/pickle.json`
-3. **메타 뮤즈 (Muse):** 팀장 명령에 따라 페이스북·인스타그램 시장 트렌드 및 국내/해외 인기 리뷰 수집. 게시물별 요약·작성자가 언급한 제품 장단점을 기록 → `data/raw/YYYY-MM-DD/muse.json`
-4. **GitHub Actions + Python (`scripts/build_rankings.py`):** Raw Push 즉시 7일 리셀러 중복 제거, 중앙값/최저·최고가, 5×4 TOP 5 자동 생성 → `data/rankings/latest.json` 및 일간 로그 자동 커밋. GitHub Pages 배포를 위해 `docs/data/rankings/latest.json`과 `docs/config/ui_fields.json`에도 동기화
-5. **제미나이 에이전트 (웹 Gem · 총괄 팀장):** 사용자 단일 소통 창구, 요청 분배·결과 검수, 유튜브 국내/해외 리뷰 요약, `PLAN.md`·`REQ_CHANGES.md`·`SESSION_LOG.md` 관리
+1. **피클 (Pickle):** 매일 07:00 KST 최신 `main` 설정 기준으로 중고 7개·신품 4개 채널 실매물·최저/최고가·사기신고 수집 → `data/raw/YYYY-MM-DD/pickle.json`
+2. **메타 뮤즈 (Muse):** 매일 07:30 KST 최신 `main` 설정 기준으로 SNS 트렌드와 국내/해외 리뷰를 수집하고 게시물별 요약·장단점을 기록 → `data/raw/YYYY-MM-DD/muse.json`
+3. **GitHub Actions + Python (`scripts/build_rankings.py`):** `data/raw/**` Push마다 검증·집계·랭킹·로그를 자동 커밋. 당일 Pickle/Muse JSON이 모두 있을 때 최종 Telegram 알림을 날짜별 마커와 함께 1회 발송
+4. **안전 점검:** 매일 09:00 KST (`0 0 * * *` UTC) 당일 raw JSON 누락 여부 확인, 누락 파일명을 Telegram 한 줄 경고로 알림
+5. **제미나이 에이전트 (웹 Gem · 총괄 팀장):** 사용자 단일 소통, 일일 집계 결과 검수, 유튜브 리뷰 보강, `PLAN.md`·`REQ_CHANGES.md`·`SESSION_LOG.md` 관리
 
 ### Phase 2 (채널 확장)
 - **네이버 버드 (Bird):** 네이버 쇼핑/카페 및 국내 블로그 리뷰

@@ -5,6 +5,11 @@
     "weekly"
   ],
   "daily_trigger_kst": "07:00",
+  "pickle_daily_trigger_kst": "07:00",
+  "muse_daily_trigger_kst": "07:30",
+  "missing_data_check_kst": "09:00",
+  "completion_telegram": "once_when_both_daily_raw_files_exist",
+  "team_lead_request_queue": false,
   "weekly_trigger_day": "MON",
   "active_phase": "phase1_mvp_v1.1",
   "active_agents": [

@@ -2,8 +2,12 @@ name: dc-review Phase 1 Event Relay Pipeline
 
 on:
   push:
+    branches:
+      - main
     paths:
       - 'data/raw/**'
+  schedule:
+    - cron: '0 0 * * *'
 
 permissions:
   contents: write
@@ -14,6 +18,9 @@ jobs:
   build-rankings-and-notify:
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
+    concurrency:
+      group: ranking-build-${{ github.ref }}
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,11 +39,12 @@ jobs:
 
       - name: Commit Rankings & Daily Log
         run: |
+          TODAY="$(TZ=Asia/Seoul date +%F)"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/rankings/ docs/config/ docs/data/ logs/daily/
           if ! git diff --cached --quiet; then
-            git commit -m "auto: build rankings & update daily log ($(date +%F))"
+            git commit -m "auto: build rankings & update daily log ($TODAY)"
             git push
           fi
 
@@ -45,26 +53,43 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TODAY="$(TZ=Asia/Seoul date +%F)"
-          gh issue create \
-            --title "[REVIEW] $TODAY TOP 5 랭킹 빌드 완료 — 제미나이 팀장(Gem) 검수 요청" \
-            --body "@jsim-jack Python 집계 엔진이 data/rankings/latest.json 및 logs/daily/$TODAY.md 업데이트를 완료했습니다.
+          PICKLE_RAW="data/raw/$TODAY/pickle.json"
+          MUSE_RAW="data/raw/$TODAY/muse.json"
+          if [ -f "$PICKLE_RAW" ] && [ -f "$MUSE_RAW" ]; then
+            EXISTING_ISSUE=$(gh issue list --state all --search "$TODAY TOP 5 in:title" --json number --jq 'length')
+            if [ "$EXISTING_ISSUE" = "0" ]; then
+              gh issue create \
+                --title "[REVIEW] $TODAY TOP 5 랭킹 빌드 완료 — 제미나이 팀장(Gem) 검수 요청" \
+                --body "@jsim-jack Python 집계 엔진이 data/rankings/latest.json 및 logs/daily/$TODAY.md 업데이트를 완료했습니다.
 
-          - 대시보드 확인: https://jsim-jack.github.io/dc-review/
+          - 대시보드: https://jsim-jack.github.io/dc-review/
           - 최신 랭킹 JSON: https://github.com/jsim-jack/dc-review/blob/main/data/rankings/latest.json
           - 날짜별 랭킹 JSON: https://github.com/jsim-jack/dc-review/blob/main/data/rankings/$TODAY/top5.json
-          - 당일 상세 로그: https://github.com/jsim-jack/dc-review/blob/main/logs/daily/$TODAY.md
+          - 당일 실행 로그: https://github.com/jsim-jack/dc-review/blob/main/logs/daily/$TODAY.md
 
           웹 Gem(dc-review 팀장)에서 검수 및 SESSION_LOG.md 요약을 진행해 주세요." || true
+            fi
+          else
+            echo "Daily collection is incomplete; final review notification is deferred."
+          fi
 
-      - name: Send Ranking Report to Telegram
+      - name: Send Final Ranking Report to Telegram Once
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_TO: ${{ secrets.TELEGRAM_TO }}
         run: |
           set -euo pipefail
-          if [ -n "$TELEGRAM_TOKEN" ] && [ -n "$TELEGRAM_TO" ]; then
-            TODAY="$(TZ=Asia/Seoul date +%F)"
-            MESSAGE="dc-review TOP 5 리포트 ($TODAY)
+          TODAY="$(TZ=Asia/Seoul date +%F)"
+          PICKLE_RAW="data/raw/$TODAY/pickle.json"
+          MUSE_RAW="data/raw/$TODAY/muse.json"
+          MARKER="data/rankings/$TODAY/.telegram_notified"
+
+          if [ ! -f "$PICKLE_RAW" ] || [ ! -f "$MUSE_RAW" ]; then
+            echo "Final Telegram report skipped: today's pickle.json and muse.json are not both present."
+          elif [ -f "$MARKER" ]; then
+            echo "Final Telegram report already sent for $TODAY."
+          elif [ -n "$TELEGRAM_TOKEN" ] && [ -n "$TELEGRAM_TO" ]; then
+            MESSAGE="dc-review TOP 5 최종 리포트 ($TODAY)
 
           대시보드: https://jsim-jack.github.io/dc-review/
           최신 랭킹 JSON: https://github.com/jsim-jack/dc-review/blob/main/data/rankings/latest.json
@@ -75,6 +100,41 @@ jobs:
               --data-urlencode "chat_id=${TELEGRAM_TO}" \
               --data-urlencode "text=${MESSAGE}" \
               --data-urlencode "disable_web_page_preview=true"
+            printf 'sent_at_utc=%s\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > "$MARKER"
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add "$MARKER"
+            git commit -m "auto: mark Telegram report sent ($TODAY)"
+            git push
           else
-            echo "Telegram notification skipped: TELEGRAM_TOKEN or TELEGRAM_TO is not configured."
+            echo "Final Telegram report skipped: TELEGRAM_TOKEN or TELEGRAM_TO is not configured."
+          fi
+
+  check-daily-collection:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check today's collector files and send one-line warning if missing
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_TO: ${{ secrets.TELEGRAM_TO }}
+        run: |
+          set -euo pipefail
+          TODAY="$(TZ=Asia/Seoul date +%F)"
+          MISSING=()
+          [ -f "data/raw/$TODAY/pickle.json" ] || MISSING+=("pickle.json")
+          [ -f "data/raw/$TODAY/muse.json" ] || MISSING+=("muse.json")
+
+          if [ "${#MISSING[@]}" -eq 0 ]; then
+            echo "Both daily collector files exist for $TODAY."
+          elif [ -n "$TELEGRAM_TOKEN" ] && [ -n "$TELEGRAM_TO" ]; then
+            WARNING="dc-review 수집 누락 ($TODAY): ${MISSING[*]}"
+            curl -sS --fail-with-body -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+              --data-urlencode "chat_id=${TELEGRAM_TO}" \
+              --data-urlencode "text=${WARNING}" \
+              --data-urlencode "disable_web_page_preview=true"
+          else
+            echo "Missing files for $TODAY: ${MISSING[*]}; Telegram warning skipped because secrets are not configured."
           fi

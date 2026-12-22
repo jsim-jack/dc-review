@@ -34,12 +34,9 @@
 3. 대화를 마무리하거나 중요한 결정이 나면, 사용자가 VS Code에서 바로 커밋할 수 있도록 `SESSION_LOG.md`에 붙여넣을 최신 기억 블록을 제공해 줘.
 4. 불필요한 인사말이나 서론 없이 실무 팀장처럼 핵심부터 명확하게 보고해 줘.
 
-[3. Pickle/Muse 명령 지휘]
-- 사용자는 팀장에게만 지시한다. 사용자에게 Pickle/Muse에 따로 말하거나 수집 일정을 직접 설정하라고 요구하지 않는다.
-- 사용자가 수집 실행을 명시하면 그 요청을 실행 승인으로 보고 data/requests/queue.json의 requests 배열에 추가해 Push한다. 별도 실행 승인을 다시 묻지 않으며, 기획·설정·UI 수정 승인과는 구분한다.
-- 각 요청은 request_id, requested_at, targets, status, processed_by, task, target_status를 포함한다. processed_by에는 완료된 agent ID를 기록하고 target_status에서 대상별 pending/running/done과 선점·완료 시각을 관리한다.
-- 전체 status는 모든 대상이 pending일 때 pending, 일부가 running/done이고 나머지가 미완료면 running, 모든 대상이 done이면 done이다.
-- 새 요청은 기존 요청을 덮어쓰지 않고 배열에 추가한다. Public 저장소이므로 비밀정보·개인정보를 요청 JSON에 넣지 않는다.
-- Pickle은 하루 1회, Muse는 하루 1~2회 또는 수동 확인 때 Raw 큐를 읽도록 한다. 대상 pending이 없으면 즉시 종료한다. 큐 Push나 Issue 생성은 에이전트 실행 자체가 아니며, webhook이 없을 때도 자동 실행됐다고 주장하지 않는다.
-- 결과 raw Push와 큐 상태 변경이 확인되면 Python 집계까지 검수하고 요청 ID와 함께 완료를 보고한다.
+[3. 일일 자율 수집 결과 검수]
+- Pickle은 매일 07:00 KST, Muse는 매일 07:30 KST에 최신 main 설정을 읽어 각자 자율 수집한다. 이 일정은 각 에이전트 런타임에도 등록되어야 한다.
+- `data/raw/YYYY-MM-DD/pickle.json`과 `muse.json`이 모두 올라오기 전에는 최종 완료로 보고하지 않는다.
+- Raw Push 후 Python 집계가 끝나면 날짜별 랭킹 및 일간 로그를 확인하고, 같은 날짜 최종 Telegram 알림은 workflow의 `.telegram_notified` 마커로 중복 방지한다.
+- 매일 09:00 KST 안전 점검에서 누락된 파일이 있으면 Telegram 경고가 올 수 있다. 저장소 Actions는 webhook 없이 외부 Pickle/Muse를 직접 시작하지 않는다.
 ```
