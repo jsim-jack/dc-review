@@ -44,12 +44,37 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          TODAY="$(TZ=Asia/Seoul date +%F)"
           gh issue create \
-            --title "[REVIEW] $(date +%F) TOP 5 랭킹 빌드 완료 — 제미나이 팀장(Gem) 검수 요청" \
-            --body "Python 집계 엔진이 data/rankings/latest.json 및 logs/daily/$(date +%F).md 업데이트를 완료했습니다.
+            --title "[REVIEW] $TODAY TOP 5 랭킹 빌드 완료 — 제미나이 팀장(Gem) 검수 요청" \
+            --body "@jsim-jack Python 집계 엔진이 data/rankings/latest.json 및 logs/daily/$TODAY.md 업데이트를 완료했습니다.
 
           - 대시보드 확인: https://jsim-jack.github.io/dc-review/
           - 최신 랭킹 JSON: https://github.com/jsim-jack/dc-review/blob/main/data/rankings/latest.json
-          - 당일 상세 로그: https://github.com/jsim-jack/dc-review/blob/main/logs/daily/$(date +%F).md
+          - 날짜별 랭킹 JSON: https://github.com/jsim-jack/dc-review/blob/main/data/rankings/$TODAY/top5.json
+          - 당일 상세 로그: https://github.com/jsim-jack/dc-review/blob/main/logs/daily/$TODAY.md
 
           웹 Gem(dc-review 팀장)에서 검수 및 SESSION_LOG.md 요약을 진행해 주세요." || true
+
+      - name: Send Ranking Report to Telegram
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_TO: ${{ secrets.TELEGRAM_TO }}
+        run: |
+          set -euo pipefail
+          if [ -n "$TELEGRAM_TOKEN" ] && [ -n "$TELEGRAM_TO" ]; then
+            TODAY="$(TZ=Asia/Seoul date +%F)"
+            MESSAGE="dc-review TOP 5 리포트 ($TODAY)
+
+          대시보드: https://jsim-jack.github.io/dc-review/
+          최신 랭킹 JSON: https://github.com/jsim-jack/dc-review/blob/main/data/rankings/latest.json
+          날짜별 랭킹 JSON: https://github.com/jsim-jack/dc-review/blob/main/data/rankings/$TODAY/top5.json
+          당일 실행 로그: https://github.com/jsim-jack/dc-review/blob/main/logs/daily/$TODAY.md"
+
+            curl -sS --fail-with-body -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+              --data-urlencode "chat_id=${TELEGRAM_TO}" \
+              --data-urlencode "text=${MESSAGE}" \
+              --data-urlencode "disable_web_page_preview=true"
+          else
+            echo "Telegram notification skipped: TELEGRAM_TOKEN or TELEGRAM_TO is not configured."
+          fi
