@@ -1,0 +1,706 @@
+{
+  "agent": "muse_researcher",
+  "collection_notes": {
+    "channels": "Instagram 34건, Facebook 2건",
+    "emerging_models_total": 5,
+    "missing": "X-E4·5D Mark IV·A7M4 국내 리뷰는 반응 수치가 낮은 게시물만 확인됨. 장점·단점은 게시물에서 확인된 내용만 기록하고 나머지는 빈 배열로 둠.",
+    "reviews_per_model": "kr 2건 + global 2건 (9개 모델)",
+    "reviews_total": 36
+  },
+  "date": "2026-12-22",
+  "emerging_models": [
+    {
+      "category": "compact",
+      "evidence": [
+        {
+          "channel": "Instagram",
+          "likes": 1600,
+          "posted_at": "2026-12-17",
+          "summary": "GR IV HDF와 X100VI로 같은 장면을 찍어 비교한 작례 캐러셀.",
+          "url": "https://www.instagram.com/p/DhDEVlvGOja/"
+        },
+        {
+          "channel": "Instagram",
+          "likes": 170,
+          "posted_at": "2026-12-11",
+          "summary": "국내 크리에이터의 GR IV HDF 언박싱 릴스.",
+          "url": "https://www.instagram.com/reel/Dgz3IZ4z_FX/"
+        },
+        {
+          "channel": "Instagram",
+          "likes": 130,
+          "posted_at": "2026-11-24",
+          "summary": "GR IV와 GR IV HDF의 차이를 소개한 비교 캐러셀.",
+          "url": "https://www.instagram.com/p/DgHeDg2D8Fd/"
+        }
+      ],
+      "model_name": "Ricoh GR IV HDF",
+      "reason": "기존 대상 GR IIIx HDF의 후속 축으로, 국내 언박싱과 X100VI와의 작례 비교 게시물이 최근 한 달 사이 이어지며 관심이 확인됨."
+    },
+    {
+      "category": "mirrorless",
+      "evidence": [
+        {
+          "channel": "Facebook",
+          "likes": null,
+          "posted_at": "2026-12-19",
+          "summary": "출시 직후 R6 Mark III를 테스트한 해외 리뷰 영상.",
+          "url": "https://www.facebook.com/reel/1748663160155716/"
+        },
+        {
+          "channel": "Instagram",
+          "likes": 4,
+          "posted_at": "2026-12-11",
+          "summary": "국내 사용자의 R6 Mark III 구매 언박싱 릴스.",
+          "url": "https://www.instagram.com/reel/DgzV0MuNb2F/"
+        },
+        {
+          "channel": "Instagram",
+          "likes": 52,
+          "posted_at": "2026-11-26",
+          "summary": "캐논 폴란드가 R6 Mark III와 EOS R6 V를 비교한 영상.",
+          "url": "https://www.instagram.com/reel/DgNbFGvD_O_/"
+        }
+      ],
+      "model_name": "Canon EOS R6 Mark III",
+      "reason": "신규 풀프레임 바디로 국내 구매 언박싱과 해외 리뷰·비교 게시물이 최근 한 달 사이 집중됨."
+    },
+    {
+      "category": "mirrorless",
+      "evidence": [
+        {
+          "channel": "Instagram",
+          "likes": 2500,
+          "posted_at": "2026-12-03",
+          "summary": "커스텀 리그를 갖춘 Nikon ZR 셋업을 시연한 영상.",
+          "url": "https://www.instagram.com/reel/DgfQdLVsd7X/"
+        },
+        {
+          "channel": "Instagram",
+          "likes": 1300,
+          "posted_at": "2026-11-22",
+          "summary": "Nikon ZR 시네마 카메라의 리그·렌즈 마운트·메뉴를 다룬 리뷰.",
+          "url": "https://www.instagram.com/reel/DgBkb1Apwmp/"
+        },
+        {
+          "channel": "Instagram",
+          "likes": 420,
+          "posted_at": "2026-11-30",
+          "summary": "4인치 1,000니트 디스플레이 등을 이유로 ZR로 기변했다는 게시물.",
+          "url": "https://www.instagram.com/reel/DgYTAGSIlV_/"
+        }
+      ],
+      "model_name": "Nikon ZR",
+      "reason": "니콘 시네마 카메라로 해외 리뷰 릴스에서 수천 단위 좋아요와 기변 이유를 다룬 게시물이 이어짐."
+    },
+    {
+      "category": "action",
+      "evidence": [
+        {
+          "channel": "Facebook",
+          "likes": 1100,
+          "posted_at": "2026-12-03",
+          "summary": "CNET의 Insta360 X6 해리포터 에디션 언박싱·핸즈온 리뷰.",
+          "url": "https://www.facebook.com/reel/2069108610429499/"
+        },
+        {
+          "channel": "Instagram",
+          "likes": 640,
+          "posted_at": "2026-11-24",
+          "summary": "Insta360 X6 8K 360 카메라를 소개한 해외 리뷰 릴스.",
+          "url": "https://www.instagram.com/reel/DgIIy4vNPEY/"
+        },
+        {
+          "channel": "Instagram",
+          "likes": 170,
+          "posted_at": "2026-12-04",
+          "summary": "국내 매체의 Insta360 X6 해리포터 에디션 언박싱 영상.",
+          "url": "https://www.instagram.com/reel/DghVRZJR5MX/"
+        }
+      ],
+      "model_name": "Insta360 X6",
+      "reason": "8K 360 카메라로 해리포터 에디션 언박싱을 포함해 국내외 리뷰가 최근 한 달 사이 다수 확인됨."
+    },
+    {
+      "category": "action",
+      "evidence": [
+        {
+          "channel": "Instagram",
+          "likes": 4900,
+          "posted_at": "2026-12-20",
+          "summary": "15일 에베레스트 베이스캠프 트레킹으로 Osmo Pocket 4P를 테스트한 캐러셀.",
+          "url": "https://www.instagram.com/p/DhKfdnGkijJ/"
+        },
+        {
+          "channel": "Instagram",
+          "likes": 1400,
+          "posted_at": "2026-12-07",
+          "summary": "국내 크리에이터의 Osmo Pocket 4P 언박싱 및 구성품 소개 릴스.",
+          "url": "https://www.instagram.com/reel/DgosFSfoXp2/"
+        }
+      ],
+      "model_name": "DJI Osmo Pocket 4P",
+      "reason": "어제 제안과 겹치지만, 에베레스트 베이스캠프 15일 테스트 캐러셀이 좋아요 4,900개로 새 근거가 확인돼 다시 포함함."
+    }
+  ],
+  "generated_at": "2026-12-22T12:04:33+09:00",
+  "reviews": {
+    "CANON_5D_MK4_KR": {
+      "global": [
+        {
+          "author": "O.Javier.Tv (@o.javier.tv)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 45,
+          "posted_at": "2026-08-18",
+          "pros": [
+            "10년 사용에도 검증된 신뢰성",
+            "스틸 촬영용 주력 바디로 적합",
+            "구매 대비 만족도가 높음"
+          ],
+          "summary": "2016년 출시 이후 약 10년간 개인·클라이언트 작업에 계속 사용해 온 신뢰성 높은 바디라고 평가한 해외 리뷰다.",
+          "title": "MY TRUSTY COMPANION: Canon 5D Mark IV",
+          "url": "https://www.instagram.com/reel/DcMih6zvF7f/"
+        },
+        {
+          "author": "Manny Garcia (@magnus547)",
+          "channel": "Instagram",
+          "cons": [
+            "영상 기능은 최신 미러리스보다 부족함"
+          ],
+          "likes": 26,
+          "posted_at": "2026-03-23",
+          "pros": [
+            "사진 촬영에서 신뢰성 높음",
+            "전문가들이 여전히 사용하는 바디",
+            "중고 가격이 좋으면 가성비 있음"
+          ],
+          "summary": "영상용으로는 최신 미러리스에 밀리지만 사진용으로는 좋은 가격에 구매할 가치가 있다고 평가한 해외 리뷰다.",
+          "title": "5D Mark IV: Still worth it for photos?",
+          "url": "https://www.instagram.com/reel/DWOl8maketf/"
+        }
+      ],
+      "kr": [
+        {
+          "author": "Jun Hwan KIM (@second_half_of_me)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 3,
+          "posted_at": "2026-11-22",
+          "pros": [],
+          "summary": "국내 사용자가 EOS 5D와 5D Mark IV 바디를 나란히 놓고 촬영한 캐러셀 게시물이다.",
+          "title": "Canon EOS 5D와 5D Mark IV 쇼케이스",
+          "url": "https://www.instagram.com/p/DgC2ZZeD3nU/"
+        },
+        {
+          "author": "Kyoung-wook Joo",
+          "channel": "Facebook",
+          "cons": [],
+          "likes": null,
+          "posted_at": "2026-11-25",
+          "pros": [],
+          "summary": "국내 사용자가 5D Mark IV 바디의 모드 다이얼과 그립 등 외관을 가까이서 보여준 게시물이다.",
+          "title": "Canon EOS 5D Mark IV 클로즈업",
+          "url": "https://www.facebook.com/kyoungwook.joo/posts/pfbid0jgFVUfnNAVKFn9z2msbkdLvJV7k9tKQ555DTb1DvHJmzqZ2rfJxB7BCzBcTbFmUdl"
+        }
+      ]
+    },
+    "CONTAX_T2": {
+      "global": [
+        {
+          "author": "Justin Hackworth (@justinhackworth)",
+          "channel": "Instagram",
+          "cons": [
+            "800달러대 가격 부담"
+          ],
+          "likes": 5600,
+          "posted_at": "2026-08-11",
+          "pros": [
+            "휴가용 카메라로 실제 사용해 비교함"
+          ],
+          "summary": "가족 휴가에 가져간 두 대의 포인트앤슛 필름카메라를 비교하며 콘탁스 T2의 가격 대비 가치를 따져본 영상이다.",
+          "title": "800달러 포인트앤슛 필름카메라 비교",
+          "url": "https://www.instagram.com/reel/Db6lNuXSGKM/"
+        },
+        {
+          "author": "Emille Rosa (@emille)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 140,
+          "posted_at": "2026-05-07",
+          "pros": [
+            "셀럽 사용으로 대중적 인지도가 높음"
+          ],
+          "summary": "실버 콘탁스 T2를 들고 셀럽들이 즐겨 쓰는 필름카메라라는 관점에서 사용 소감을 전하는 리뷰 영상이다.",
+          "title": "셀럽들이 놓지 못하는 필름카메라, 콘탁스 T2 리뷰",
+          "url": "https://www.instagram.com/reel/DYCJVeXtnR1/"
+        }
+      ],
+      "kr": [
+        {
+          "author": "김작가의 오중생활 (@kim.jakka5)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 3,
+          "posted_at": "2025-03-19",
+          "pros": [
+            "사진가의 소장 장비로 꼽힐 만큼 소유 만족도가 높음"
+          ],
+          "summary": "서울 기반 프리랜서 사진가가 아끼는 아날로그 장비의 중심에 실버 콘탁스 T2를 배치해 소개한 게시물이다.",
+          "title": "서울 사진가의 아날로그 장비 플랫레이 속 콘탁스 T2",
+          "url": "https://www.instagram.com/p/DHX3u_IRjR4/"
+        },
+        {
+          "author": "𝐓𝐚𝐭𝐬𝐮𝐤𝐢 (@havenotats)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 8500,
+          "posted_at": "2026-07-30",
+          "pros": [
+            "여행 기록용 필름 작례가 풍부함"
+          ],
+          "summary": "삼촌에게 선물 받은 콘탁스 T2로 2020년 한국과 일본 여행에서 촬영한 필름 사진 10장을 선별해 공개한 캐러셀이다.",
+          "title": "콘탁스 T2로 찍은 2020 한국·일본 여행 필름 사진",
+          "url": "https://www.instagram.com/p/Dbat2MkkeVG/"
+        }
+      ]
+    },
+    "DJI_OSMO_POCKET3_CREATOR_KR": {
+      "global": [
+        {
+          "author": "Ana Mishra (@anamishraa)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 1100,
+          "posted_at": "2026-11-27",
+          "pros": [
+            "1년 반 장기 사용으로 검증된 실사용 평가"
+          ],
+          "summary": "69,000루피에 구매해 1년 반 동안 사용한 경험을 바탕으로 오즈모 포켓 3의 핵심 기능을 평가한 장기 사용 리뷰다.",
+          "title": "1년 반 사용한 오즈모 포켓 3 솔직 리뷰",
+          "url": "https://www.instagram.com/reel/DgPTuvBzvKb/"
+        },
+        {
+          "author": "ANSHIKA (@anshikapathakk)",
+          "channel": "Instagram",
+          "cons": [
+            "약 70,000루피의 높은 구매 가격"
+          ],
+          "likes": 1700,
+          "posted_at": "2026-06-19",
+          "pros": [
+            "4개월 실사용 기반의 가격 대비 평가"
+          ],
+          "summary": "델리 기반 크리에이터가 4개월간 직접 사용하며 약 70,000루피라는 가격의 타당성을 따져본 핸즈온 리뷰다.",
+          "title": "4개월 사용 후, 70,000루피 오즈모 포켓 3는 값어치를 할까",
+          "url": "https://www.instagram.com/reel/DZxQ8oeSBEe/"
+        }
+      ],
+      "kr": [
+        {
+          "author": "정혜미 (@rahee.story)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 1100,
+          "posted_at": "2026-10-14",
+          "pros": [
+            "시네마틱한 영상 표현이 가능함"
+          ],
+          "sponsored": true,
+          "summary": "석양과 인피니티 풀, 숲속 계곡 등 오즈모 포켓 3로 촬영한 시네마틱한 가족 브이로그 영상을 소개한다.",
+          "title": "가족 브이로그로 보여주는 오즈모 포켓 3",
+          "url": "https://www.instagram.com/reel/DeeLEuCyudn/"
+        },
+        {
+          "author": "워터양 (@wateryangg)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 100,
+          "posted_at": "2025-05-05",
+          "pros": [
+            "크리에이터 콤보 구성품을 한 번에 확인할 수 있음"
+          ],
+          "summary": "국내 크리에이터가 오즈모 포켓 3 크리에이터 콤보 박스를 여는 과정을 ASMR 형식으로 담은 언박싱 영상이다.",
+          "title": "오즈모 포켓 3 크리에이터 콤보 언박싱 ASMR",
+          "url": "https://www.instagram.com/reel/DJQdHxTKXNz/"
+        }
+      ]
+    },
+    "FUJIFILM_X100VI_KR": {
+      "global": [
+        {
+          "author": "@samanthacamp_ (sam)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 4300,
+          "posted_at": "2026-09-13",
+          "pros": [],
+          "summary": "해외 크리에이터가 X100VI를 들고 실내에서 진행한 리뷰 릴스다.",
+          "title": "Fujifilm X100VI review",
+          "url": "https://www.instagram.com/reel/DdMeLv9Rtyw/"
+        },
+        {
+          "author": "@gr.scha (Grischa)",
+          "channel": "Instagram",
+          "cons": [
+            "구매가 1,899유로"
+          ],
+          "likes": 9100,
+          "posted_at": "2026-08-07",
+          "pros": [
+            "장기·다회 사용 실사용 평가"
+          ],
+          "summary": "1,899유로에 구매해 셔터 카운트 37,400회까지 사용한 X100VI의 가성비를 작례로 평가한 캐러셀이다.",
+          "title": "X100VI, was it worth it?",
+          "url": "https://www.instagram.com/p/DbtF99TAhrB/"
+        }
+      ],
+      "kr": [
+        {
+          "author": "@nyxx_photo (dong sub)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 3000,
+          "posted_at": "2026-07-07",
+          "pros": [
+            "필름 레시피 기반 색감 표현"
+          ],
+          "summary": "국내 크리에이터가 X100VI와 클래식 네거티브 필름 레시피로 촬영한 작례를 공유한 게시물이다.",
+          "title": "Shots I took with X100VI",
+          "url": "https://www.instagram.com/p/DaeF-YAk-st/"
+        },
+        {
+          "author": "@dunip_ (Daehyeon)",
+          "channel": "Instagram",
+          "cons": [
+            "구하기 어렵다는 반응이 댓글에서 확인됨"
+          ],
+          "likes": 6600,
+          "posted_at": "2026-07-04",
+          "pros": [
+            "영화 같은 필름 색감"
+          ],
+          "summary": "국내 크리에이터가 X100VI 작례를 보여주며 후지필름 특유의 필름 색감을 옹호한 릴스다.",
+          "title": "후지필름 색감 이제 너무 지겹지 않아?",
+          "url": "https://www.instagram.com/reel/DaWx_wVzDKw/"
+        }
+      ]
+    },
+    "FUJIFILM_XE4_KR": {
+      "global": [
+        {
+          "author": "@hannaletter (Hanna)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 16,
+          "posted_at": "2025-09-15",
+          "pros": [
+            "컴팩트한 경량 바디",
+            "26MP 센서"
+          ],
+          "summary": "컴팩트하고 가벼운 바디와 26MP 센서 등 X-E4의 기본 사양부터 정리한 해외 개인 리뷰 캐러셀이다.",
+          "title": "Fujifilm X-E4 personal review",
+          "url": "https://www.instagram.com/p/DOl3mUzjKnZ/"
+        },
+        {
+          "author": "@iamstevenschulz (Steven Schulz)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 55,
+          "posted_at": "2026-06-01",
+          "pros": [
+            "사진 촬영 중심의 사용성"
+          ],
+          "summary": "해외 크리에이터가 X-E4를 사진 촬영에 충실한 카메라로 소개한 릴스다.",
+          "title": "Fujifilm X-E4, great pure photo camera",
+          "url": "https://www.instagram.com/reel/DZCssudxCOo/"
+        }
+      ],
+      "kr": [
+        {
+          "author": "@junhomoon (junho moon)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 100,
+          "posted_at": "2025-09-25",
+          "pros": [
+            "올드렌즈 활용 가능"
+          ],
+          "summary": "국내 크리에이터가 캐논 필름카메라 올드렌즈를 장착한 X-E4 작례를 보여준 릴스다.",
+          "title": "Fujifilm X-E4 with old lens",
+          "url": "https://www.instagram.com/reel/DPBQqYOEmm_/"
+        },
+        {
+          "author": "MJ",
+          "channel": "Facebook",
+          "cons": [],
+          "likes": null,
+          "posted_at": "2026-08-29",
+          "pros": [
+            "필름 같은 색감 표현"
+          ],
+          "summary": "X-E4로 촬영한 서울 일상 사진을 필름 감성 색감으로 보여준 국내 페이스북 릴스다.",
+          "title": "필카인듯 디카인듯, X-E4 서울 스트리트",
+          "url": "https://www.facebook.com/reel/1741598930394471/"
+        }
+      ]
+    },
+    "RICOH_GR3X_HDF_KR": {
+      "global": [
+        {
+          "author": "@withgar (Gareth Llewellyn)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 8600,
+          "posted_at": "2025-04-04",
+          "pros": [
+            "필름 감성 작례"
+          ],
+          "summary": "GR IIIx HDF로 촬영한 따뜻하고 바랜 필름 감성의 작례를 모은 해외 캐러셀이다.",
+          "title": "Ricoh GR IIIx HDF photo showcase",
+          "url": "https://www.instagram.com/p/DIBKWugMd94/"
+        },
+        {
+          "author": "@kimchunqg",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 3300,
+          "posted_at": "2025-05-08",
+          "pros": [],
+          "summary": "베트남 크리에이터가 GR IIIx HDF를 소개한 영상 리뷰다.",
+          "title": "Ricoh GR IIIx HDF review",
+          "url": "https://www.instagram.com/reel/DJZVBLozmbJ/"
+        }
+      ],
+      "kr": [
+        {
+          "author": "@taewoong_pic (태웅픽)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 190,
+          "posted_at": "2026-10-24",
+          "pros": [
+            "40mm 화각"
+          ],
+          "summary": "국내 크리에이터가 28mm GR2와 40mm GR3x HDF를 직접 들고 비교한 영상이다.",
+          "title": "리코 GR2 vs GR3x HDF 비교",
+          "url": "https://www.instagram.com/reel/De14saIJkCB/"
+        },
+        {
+          "author": "@taewoong_pic (태웅픽)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 310,
+          "posted_at": "2026-11-07",
+          "pros": [
+            "HDF 40mm 화각 비교 작례 제공"
+          ],
+          "summary": "국내 크리에이터가 GR3x HDF와 GR4의 같은 장면을 분할 화면으로 비교한 테스트 영상이다.",
+          "title": "GR3x HDF 40mm vs GR4 28mm 비교 테스트",
+          "url": "https://www.instagram.com/reel/DfbLmtrJgNR/"
+        }
+      ]
+    },
+    "SONY_A7M3_KR": {
+      "global": [
+        {
+          "author": "Jonny Greenstein (@jgrnstn)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 220,
+          "posted_at": "2026-10-31",
+          "pros": [
+            "여행 사진 작례로 확인되는 화질"
+          ],
+          "summary": "열기구와 여행지 작례를 통해 A7 III의 화질을 보여주는 해외 장단점 주제 릴스다.",
+          "title": "Sony A7iii Pro vs Cons",
+          "url": "https://www.instagram.com/reel/DfI3SEusZ4L/"
+        },
+        {
+          "author": "KLDSLR Malaysia (@kldslr_malaysia)",
+          "channel": "Instagram",
+          "cons": [
+            "영상은 4K 30p까지만 지원",
+            "A7 IV보다 약한 실시간 트래킹·동물 AF",
+            "24.2MP로 디테일이 적음"
+          ],
+          "likes": 410,
+          "posted_at": "2026-07-31",
+          "pros": [
+            "예산 친화적인 가격과 가성비",
+            "신뢰할 수 있는 아이AF",
+            "사진 중심 사용에 충분한 성능"
+          ],
+          "summary": "2026년에도 A7 III가 사진 중심·예산 제한 사용자에게 뛰어난 가치를 제공한다고 비교한 해외 구매 가이드다.",
+          "title": "Sony a7 III vs Sony a7 IV: Is the A7 III Still Worth Buying in 2026?",
+          "url": "https://www.instagram.com/p/DbcVWsej0En/"
+        }
+      ],
+      "kr": [
+        {
+          "author": "서울사진영상IT학원 (@seoulphotomedia)",
+          "channel": "Instagram",
+          "cons": [
+            "혼합광에서 자동 화이트밸런스 불안정",
+            "RAW 피부톤 보정이 추가로 필요할 수 있음"
+          ],
+          "likes": 8,
+          "posted_at": "2026-10-28",
+          "pros": [
+            "저렴하고 다양한 서드파티 렌즈군",
+            "중고 가격 대비 상업 촬영 가능한 성능",
+            "사진·영상 겸용"
+          ],
+          "summary": "국내 사진학원이 A7 III를 중고 약 100만원대의 가성비 전문 바디로 추천하며 소니 시스템의 장단점을 정리한 가이드다.",
+          "title": "Sony Camera Edition: 학생용 소니 카메라 가이드",
+          "url": "https://www.instagram.com/p/DfBVYImD0Gq/"
+        },
+        {
+          "author": "세참이 Brisa (@chakakchakak)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 91,
+          "posted_at": "2026-09-25",
+          "pros": [],
+          "summary": "세종 공원에서 A7M3로 촬영하는 과정을 1인칭 시점으로 담은 국내 실사용 쇼케이스 영상이다.",
+          "title": "SONY A7M3 in Sejong",
+          "url": "https://www.instagram.com/reel/DdtP3g0TwiA/"
+        }
+      ]
+    },
+    "SONY_A7M4_KR": {
+      "global": [
+        {
+          "author": "Zac Sopak (@zacsopak)",
+          "channel": "Instagram",
+          "cons": [
+            "4K60 촬영 시 1.5배 크롭",
+            "발열 제한",
+            "초당 10연사와 최신 AF 기능 부족"
+          ],
+          "likes": 1100,
+          "posted_at": "2026-03-17",
+          "pros": [
+            "고해상도 사진 화질",
+            "10비트 영상 화질",
+            "사진·영상 겸용 범용성"
+          ],
+          "summary": "2026년에도 A7IV를 주력 하이브리드 카메라로 쓰며 필요의 약 90%를 충족한다고 평가한 해외 리뷰다.",
+          "title": "SONY A7IV IN 2026",
+          "url": "https://www.instagram.com/reel/DV_SH2rCjTd/"
+        },
+        {
+          "author": "Chris Gressman (@chrisgressman)",
+          "channel": "Instagram",
+          "cons": [
+            "일부 서드파티 그립·플래시 호환성 경고"
+          ],
+          "likes": 260,
+          "posted_at": "2025-12-26",
+          "pros": [
+            "크롭에 유리한 33MP 센서",
+            "어려운 각도 촬영에 편한 회전형 LCD",
+            "터치스크린 메뉴와 내구성"
+          ],
+          "summary": "A7III에서 업그레이드한 뒤 1년간 사용하며 2026년에도 구매 가치가 있다고 결론낸 해외 장기 리뷰다.",
+          "title": "Sony A7IV 1 YEAR REVIEW",
+          "url": "https://www.instagram.com/reel/DSvQ70wij6R/"
+        }
+      ],
+      "kr": [
+        {
+          "author": "스탠드영 (@standyoungg)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 3,
+          "posted_at": "2026-12-09",
+          "pros": [
+            "33MP 풀프레임 센서의 낮은 노이즈",
+            "사람·동물 실시간 아이AF",
+            "658g으로 일상 휴대 부담이 적음"
+          ],
+          "summary": "여행 촬영 장면과 함께 33MP 센서, 아이AF, 4K 60p 등 A7M4의 핵심 기능을 정리한 국내 1년 사용 리뷰다.",
+          "title": "Sony A7M4 1년 리뷰",
+          "url": "https://www.instagram.com/reel/DgtVh78xe7g/"
+        },
+        {
+          "author": "ABC카메라 (@abc_camera)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 21,
+          "posted_at": "2026-12-12",
+          "pros": [
+            "759점 AF와 사람·동물 아이 트래킹",
+            "7K 오버샘플링 4K와 S-Cinetone",
+            "회전형 LCD로 브이로그 촬영 편리"
+          ],
+          "summary": "국내 중고카메라 매장이 A7M4를 사진·영상·웨딩·여행용 올라운더 바디로 소개한 홍보 영상이다.",
+          "title": "사진·영상 올라운더 A7M4 소개",
+          "url": "https://www.instagram.com/reel/Dg1_E0BBwo-/"
+        }
+      ]
+    },
+    "SONY_FE_24_70_GM2_KR": {
+      "global": [
+        {
+          "author": "Justin Ying (@itsjustinying)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 84,
+          "posted_at": "2026-12-15",
+          "pros": [
+            "사진가 필수 렌즈로 평가됨"
+          ],
+          "summary": "렌즈의 각인과 빌드를 클로즈업으로 보여주며 사진가에게 필수 렌즈로 꼽히는 이유를 설명한 상세 리뷰다.",
+          "title": "사진가에게 필수인 FE 24-70mm F2.8 GM II 상세 리뷰",
+          "url": "https://www.instagram.com/reel/Dg9-H8Gyiqx/"
+        },
+        {
+          "author": "Rachel (@sunnrayy)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 2100,
+          "posted_at": "2026-06-24",
+          "pros": [
+            "24mm 광각으로 풍경을 넓게 담을 수 있음",
+            "여행용으로 범용성이 높음"
+          ],
+          "summary": "티턴 산맥을 배경으로 24mm 광각 활용법을 보여주며 여행마다 소니 24-70mm GM II를 챙기는 이유를 설명한 영상이다.",
+          "title": "와이오밍 여행에 24-70 GM II를 꼭 챙기는 이유",
+          "url": "https://www.instagram.com/reel/DZ-X0AYRsyp/"
+        }
+      ],
+      "kr": [
+        {
+          "author": "가을눈스냅 & 카메라,렌즈 리뷰 (@seon.k.kim)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 290,
+          "posted_at": "2025-08-05",
+          "pros": [
+            "컴팩트 바디와 조합한 운용 사례를 확인할 수 있음"
+          ],
+          "sponsored": true,
+          "summary": "물가의 야외에서 삼각대에 올린 A7C II 바디와 FE 24-70mm F2.8 GM II 렌즈 조합을 소개한 홍보 캐러셀이다.",
+          "title": "A7C II에 물린 FE 24-70mm F2.8 GM II 쇼케이스",
+          "url": "https://www.instagram.com/p/DM9ppZDT8fn/"
+        },
+        {
+          "author": "가을눈스냅 & 카메라,렌즈 리뷰 (@seon.k.kim)",
+          "channel": "Instagram",
+          "cons": [],
+          "likes": 190,
+          "posted_at": "2025-08-05",
+          "pros": [
+            "미세한 디테일 묘사",
+            "얕은 심도 표현"
+          ],
+          "summary": "붉은 질감 표면의 매크로 촬영으로 GM II 렌즈의 미세 디테일 묘사와 얕은 심도 표현을 강조한 작례 캐러셀이다.",
+          "title": "FE 24-70mm F2.8 GM II의 디테일과 얕은 심도 표현",
+          "url": "https://www.instagram.com/p/DM9qOLVTgP6/"
+        }
+      ]
+    }
+  },
+  "source": "facebook_instagram_social_search"
+}
