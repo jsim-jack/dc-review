@@ -38,9 +38,10 @@
 ### Phase 1 (추가 결제 없이 바로 가동)
 1. **피클 (Pickle):** 매일 07:00 KST 최신 `main` 설정 기준으로 중고 7개·신품 4개 채널 실매물·최저/최고가·사기신고 수집 → `data/raw/YYYY-MM-DD/pickle.json`
 2. **메타 뮤즈 (Muse):** 매일 07:30 KST 최신 `main` 설정 기준으로 SNS 트렌드와 국내/해외 리뷰를 수집하고 게시물별 요약·장단점을 기록 → `data/raw/YYYY-MM-DD/muse.json`
-3. **GitHub Actions + Python (`scripts/build_rankings.py`):** `data/raw/**` Push마다 검증·집계·랭킹·로그를 자동 커밋. 당일 Pickle/Muse JSON이 모두 있을 때 최종 Telegram 알림을 날짜별 마커와 함께 1회 발송
+3. **GitHub Actions + Python (`scripts/build_rankings.py`):** `data/raw/**` Push마다 직렬 검증·집계·랭킹·중앙 일간 로그를 자동 커밋. `logs/daily/YYYY-MM-DD.md`는 이 스크립트만 수정하고 에이전트는 개별 로그를 쓴다. 당일 Pickle/Muse JSON이 모두 있을 때 최종 Telegram 알림을 날짜별 마커와 함께 1회 발송
 4. **안전 점검:** 매일 09:00 KST (`0 0 * * *` UTC) 당일 raw JSON 누락 여부 확인, 누락 파일명을 Telegram 한 줄 경고로 알림
-5. **제미나이 에이전트 (웹 Gem · 총괄 팀장):** 사용자 단일 소통, 일일 집계 결과 검수, 유튜브 리뷰 보강, `PLAN.md`·`REQ_CHANGES.md`·`SESSION_LOG.md` 관리
+5. **GitHub Pages (`.github/workflows/deploy_pages.yml`):** `docs/**` 변경, 수동 실행, 랭킹 workflow 성공 완료 시 공식 Pages Actions로 `./docs` 배포
+6. **제미나이 에이전트 (웹 Gem · 총괄 팀장):** 사용자 단일 소통, 일일 집계 결과 검수, 유튜브 리뷰 보강, `PLAN.md`·`REQ_CHANGES.md`·`SESSION_LOG.md` 관리
 
 ### Phase 2 (채널 확장)
 - **네이버 버드 (Bird):** 네이버 쇼핑/카페 및 국내 블로그 리뷰

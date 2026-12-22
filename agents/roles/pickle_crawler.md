@@ -13,4 +13,5 @@
    - 구성품/상태를 `FULL_BOX`, `CAP_NONE`, `FILTER_NONE`, `BOX_NONE`, `ETC` 코드로 태깅.
    - 모든 링크를 최단 약식 URL로 정규화.
 4. **사기피해 수집:** 중고나라·SLR클럽·번개장터 사기신고 게시판에서 모델명 언급 건수 집계.
-5. **산출물 및 로그:** `data/raw/YYYY-MM-DD/pickle.json` Push 및 `logs/daily/YYYY-MM-DD.md`에 채널별 수집·제외 건수 상세 기록.
+5. **산출물 및 로그:** `data/raw/YYYY-MM-DD/pickle.json`을 Push하고 채널별 수집·제외 건수는 `logs/daily/YYYY-MM-DD_pickle.md`에 기록한다. JSON에 자연스러운 `memo` 필드가 있으면 요약을 함께 남길 수 있다.
+6. `logs/daily/YYYY-MM-DD.md`는 `scripts/build_rankings.py` 전용 집계 로그이므로 생성하거나 수정하지 않는다.

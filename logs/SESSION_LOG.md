@@ -5,11 +5,13 @@
 
 ## 현재 상태
 - **저장소:** `https://github.com/jsim-jack/dc-review` · 브랜치 `main`
-- **최신 Push:** `51a007c` — Telegram 리포트 알림 기본 구현. 로컬에는 기존 세션 아카이브 변경도 미커밋으로 남아 있음.
-- **현재 변경:** REQ-012 일일 자율 실행, 당일 파일 2종 완료 게이트, Telegram 마커, 09:00 KST 누락 점검을 수정 중이며 아직 승인/Push 전.
+- **최신 Push:** `731db72` — 일일 자율 수집 및 완료 알림 흐름.
+- **현재 변경:** REQ-013 relay 직렬화/로그 소유권 분리와 REQ-014 GitHub Pages Actions 배포 workflow. 변경 확인 및 승인 대기, 아직 커밋 전.
 - **요청 큐:** 팀장 요청 큐 구조를 제거하기로 결정. 큐·라우터·validator 제거는 이번 변경에 포함.
 - **운영 흐름:** Pickle 07:00 KST, Muse 07:30 KST에 최신 main 설정을 읽고 자체 실행하도록 구성. 실제 외부 스케줄 등록은 각 에이전트 런타임에서 별도 확인이 필요.
+- **로그 소유권:** `logs/daily/YYYY-MM-DD.md`는 `build_rankings.py`만 생성·수정한다. Pickle/Muse는 `YYYY-MM-DD_pickle.md` / `YYYY-MM-DD_muse.md` 또는 JSON `memo` 필드를 사용한다.
 - **알림:** 당일 pickle.json과 muse.json이 모두 있을 때 날짜별 marker가 없고 Telegram secrets가 설정된 경우 최종 리포트 1회 발송. 매일 09:00 KST 누락 파일은 한 줄 경고.
+- **Pages 배포:** `.github/workflows/deploy_pages.yml`이 `docs/**` Push, 수동 실행, relay workflow 성공 완료 뒤 `./docs`를 배포한다. 저장소 Pages Source는 `GitHub Actions`로 설정해야 한다.
 
 ## 확정 결정
 - 가격 집계, 정상동작 필터, 리셀러 7일 중복 제거 등 제품 기준은 `PLAN.md`와 `config/*.json`을 기준으로 한다.

@@ -28,4 +28,5 @@
 3. **산출물 및 상세 로그:**
    - `data/raw/YYYY-MM-DD/muse.json`을 저장소에 Push한다. (Push 시 GitHub Actions Python 집계 엔진이 `pickle.json`과 자동 병합)
    - 최신 지침과 설정은 항상 `main` 브랜치 버전을 사용한다.
-   - `logs/daily/YYYY-MM-DD.md`에 실행 시간, 수집 건수, 누락 사유, 커밋 정보를 기록한다.
+   - 실행 시간, 수집 건수, 누락 사유, 커밋 정보는 `logs/daily/YYYY-MM-DD_muse.md`에 기록한다. JSON에 자연스러운 `memo` 필드가 있으면 요약을 함께 남길 수 있다.
+   - `logs/daily/YYYY-MM-DD.md`는 `scripts/build_rankings.py` 전용 집계 로그이므로 생성하거나 수정하지 않는다.

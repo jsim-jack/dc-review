@@ -9,6 +9,10 @@ on:
   schedule:
     - cron: '0 0 * * *'
 
+concurrency:
+  group: relay-pipeline
+  cancel-in-progress: false
+
 permissions:
   contents: write
   issues: write
@@ -18,9 +22,6 @@ jobs:
   build-rankings-and-notify:
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
-    concurrency:
-      group: ranking-build-${{ github.ref }}
-      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,7 +36,9 @@ jobs:
         run: python scripts/validate_raw.py data/raw
 
       - name: Run Free Python Ranking Engine (Replaces Dots)
-        run: python scripts/build_rankings.py
+        run: |
+          git pull --rebase origin main
+          python scripts/build_rankings.py
 
       - name: Commit Rankings & Daily Log
         run: |

@@ -9,7 +9,7 @@
 
 ## 초기 세팅 방법 (최초 1회)
 1. 이 패키지의 모든 파일과 폴더를 `https://github.com/jsim-jack/dc-review` 저장소 루트에 업로드(Push)합니다.
-2. GitHub 저장소 **Settings → Pages → Build and deployment**에서 Source를 `Deploy from a branch`, Branch를 `main` / `/docs` 폴더로 지정해 저장합니다.
+2. GitHub 저장소 **Settings → Pages → Build and deployment**에서 Source를 `GitHub Actions`로 설정합니다. `.github/workflows/deploy_pages.yml`이 `docs/`를 배포합니다.
 3. Pickle 런타임은 매일 07:00 KST, Muse 런타임은 매일 07:30 KST에 실행되도록 각각 등록합니다. 실행 때마다 저장소 `main`의 최신 설정과 역할 지침을 읽고 당일 JSON을 Push합니다. 저장소 Actions는 외부 수집기를 직접 깨우지 않으므로 이 정기 실행 등록은 에이전트 플랫폼에서 해야 합니다.
 4. `TELEGRAM_TOKEN` 및 `TELEGRAM_TO`를 Actions secrets에 등록합니다. 두 당일 raw 파일이 모두 있으면 최종 리포트를 한 번 보내며, 매일 09:00 KST 누락 파일이 있으면 Telegram 경고를 보냅니다. 미등록 시 알림만 건너뜁니다.
 5. 각 에이전트에 본인 지침서 경로(`agents/roles/*.md`)와 저장소 주소를 최초 1회 등록합니다.
@@ -27,7 +27,9 @@ dc-review/
 │   ├── INSTRUCTIONS.md           # 전체 에이전트 공통 지침서
 │   └── roles/                    # 에이전트별 상세 역할 지침서
 ├── logs/
-│   ├── daily/YYYY-MM-DD.md       # 일간 에이전트 상세 작업·소통 로그 (매일 신규 생성)
+│   ├── daily/YYYY-MM-DD.md       # build_rankings.py 전용 일간 집계 로그
+│   ├── daily/YYYY-MM-DD_pickle.md # Pickle 수집 상세 로그
+│   ├── daily/YYYY-MM-DD_muse.md  # Muse 수집 상세 로그
 │   ├── requirements/REQ_CHANGES.md # 사용자 중간 수정/추가 요구사항 변경 이력
 │   └── SESSION_LOG.md            # 세션 이어하기용 팀장 장기 기억 요약
 ├── data/
@@ -35,5 +37,6 @@ dc-review/
 │   └── rankings/                # 집계 랭킹 JSON 및 Telegram 발송 마커
 ├── scripts/validate_raw.py       # GitHub Actions용 데이터 무결성 검증 스크립트
 ├── docs/                         # GitHub Pages 공개 대시보드 및 기획서 뷰어
-└── .github/workflows/relay_pipeline.yml # 이벤트 기반 에이전트 릴레이 워크플로우
+├── .github/workflows/relay_pipeline.yml # 이벤트 기반 에이전트 릴레이 워크플로우
+└── .github/workflows/deploy_pages.yml  # docs/를 GitHub Pages로 배포
 ```

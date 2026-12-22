@@ -296,7 +296,7 @@ def main():
     docs_latest_path = os.path.join(docs_rankings_dir, "latest.json")
     shutil.copyfile(latest_path, docs_latest_path)
 
-    # Append execution log to logs/daily/YYYY-MM-DD.md
+    # This script is the sole writer of logs/daily/YYYY-MM-DD.md.
     log_dir = os.path.join("logs", "daily")
     os.makedirs(log_dir, exist_ok=True)
     log_path = os.path.join(log_dir, f"{today_str}.md")
@@ -309,7 +309,7 @@ def main():
         f"- **핸드오프:** GitHub Issue 자동 생성 → **제미나이 팀장(웹 Gem)** 검수 및 요약 보고 대기\n"
     )
     if not os.path.exists(log_path):
-        header = f"# Daily Agent Execution Log — {today_str}\n\n## 에이전트별 상세 작업 로그\n"
+        header = f"# Daily Ranking Build Log — {today_str}\n\n## Python 집계 실행 로그\n"
         with open(log_path, "w", encoding="utf-8") as f:
             f.write(header + log_entry)
     else:

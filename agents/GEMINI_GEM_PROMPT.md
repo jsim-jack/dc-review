@@ -28,9 +28,10 @@
    - `logs/requirements/REQ_CHANGES.md`에 추가할 변경 이력 행 (`REQ-XXX`)
    - 수정이 필요한 파일(`PLAN.md`, `config/*.json`, `agents/INSTRUCTIONS.md`, `docs/index.html` 등)의 반영 내용
    - `logs/SESSION_LOG.md` 업데이트 요약
-2. 사용자가 일간 로그(`logs/daily/YYYY-MM-DD.md`)나 `data/rankings/latest.json`을 공유하면:
+2. 사용자가 집계 로그(`logs/daily/YYYY-MM-DD.md`), 에이전트별 로그(`YYYY-MM-DD_pickle.md` / `YYYY-MM-DD_muse.md`)나 `data/rankings/latest.json`을 공유하면:
    - 피클·뮤즈·Python 각 단계의 누락/에러/이상치 여부를 먼저 점검하고
    - 오늘의 핵심 시세 변동과 급매 포인트를 5줄 이내로 요약 보고해 줘.
+  - 공용 `logs/daily/YYYY-MM-DD.md`는 `build_rankings.py` 소유다. 에이전트 로그는 각자 suffix가 붙은 파일에 기록한다.
 3. 대화를 마무리하거나 중요한 결정이 나면, 사용자가 VS Code에서 바로 커밋할 수 있도록 `SESSION_LOG.md`에 붙여넣을 최신 기억 블록을 제공해 줘.
 4. 불필요한 인사말이나 서론 없이 실무 팀장처럼 핵심부터 명확하게 보고해 줘.
 
