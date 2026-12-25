@@ -1,0 +1,1079 @@
+{
+  "generated_at": "2026-12-26T07:23:35.658039+09:00",
+  "source_date": "2026-12-26",
+  "loaded_files": [
+    "pickle.json"
+  ],
+  "summary": {
+    "raw_total": 564,
+    "broken_excluded": 4,
+    "reseller_excluded": 14,
+    "clean_total": 546,
+    "qualified_models": 9
+  },
+  "categories": {
+    "mirrorless": {
+      "hot": [
+        {
+          "model_key": "RICOH_GR3X_HDF_KR",
+          "display_name": "리코 GR IIIx HDF 정품",
+          "danawa_specs": {
+            "sensor_size": "APS-C (1:1.5 크롭) CMOS",
+            "effective_pixels": "2424만 화소",
+            "ibis": "광학식 손떨림보정 (4.0스톱, 3축)",
+            "video_resolution": "FHD 60p",
+            "weight_g": "262g",
+            "url": "https://prod.danawa.com/info/?pcode=44415002"
+          },
+          "new_price": {
+            "msrp": 1770000,
+            "min": 2196390,
+            "max": 2612500,
+            "status": "ON_SALE",
+            "url": "https://prod.danawa.com/info/?pcode=44415002"
+          },
+          "used_price": {
+            "median": 2200000,
+            "min": 1766850,
+            "max": 2350000,
+            "premium_pct": 24.3,
+            "by_platform": {
+              "번개장터": {
+                "min": 2000000,
+                "max": 2150000,
+                "median": 2075000
+              },
+              "중고나라": {
+                "min": 2050000,
+                "max": 2350000,
+                "median": 2200000
+              },
+              "당근": {
+                "min": 1950000,
+                "max": 2350000,
+                "median": 2200000
+              },
+              "다나와": {
+                "min": 2300000,
+                "max": 2300000,
+                "median": 2300000
+              },
+              "해외직구": {
+                "min": 1766850,
+                "max": 2260621,
+                "median": 2013735
+              }
+            }
+          },
+          "stats": {
+            "listed": {
+              "6m": 35,
+              "3m": 27,
+              "1m": 16,
+              "1w": 11
+            },
+            "sold": {
+              "6m": 0,
+              "3m": 0,
+              "1m": 0,
+              "1w": 0
+            }
+          },
+          "condition_dist": {
+            "FULL_BOX": 60,
+            "ETC": 40
+          },
+          "fraud_reports": 1,
+          "lowest_links": [
+            {
+              "site": "해외직구",
+              "price": 1766850,
+              "url": "https://nedan.live/product/rakuten%3Amapcamera%3A12606921"
+            },
+            {
+              "site": "당근",
+              "price": 1950000,
+              "url": "https://www.daangn.com/kr/buy-sell/%EB%A6%AC%EC%BD%94-gr3x-hdf-27%EB%85%845%EC%9B%94%EB%B3%B4%EC%A6%9D-2%EC%B2%9C%EC%BB%B7%EB%8C%80-3wfgau7xh37b/"
+            },
+            {
+              "site": "번개장터",
+              "price": 2000000,
+              "url": "https://m.bunjang.co.kr/products/463768544"
+            },
+            {
+              "site": "중고나라",
+              "price": 2050000,
+              "url": "https://web.joongna.com/product/234568948"
+            },
+            {
+              "site": "다나와",
+              "price": 2300000,
+              "url": "https://prod.danawa.com/info/?pcode=99712433"
+            }
+          ],
+          "reviews": {
+            "kr": [],
+            "global": []
+          },
+          "rank": 1
+        },
+        {
+          "model_key": "FUJIFILM_X100VI_KR",
+          "display_name": "후지필름 X100VI 정품",
+          "danawa_specs": {
+            "sensor_size": "APS-C (23.5×15.6mm) X-Trans CMOS 5 HR",
+            "effective_pixels": "4020만 화소",
+            "ibis": "5축 광학식 손떨림보정 (최대 6.0스톱)",
+            "video_resolution": "6.2K 30p (10bit 4:2:2)",
+            "weight_g": "521g",
+            "url": "https://prod.danawa.com/info/?pcode=40529123"
+          },
+          "new_price": {
+            "msrp": 2099000,
+            "min": 2399000,
+            "max": 3040000,
+            "status": "ON_SALE",
+            "url": "https://prod.danawa.com/info/?pcode=40529123"
+          },
+          "used_price": {
+            "median": 2300000,
+            "min": 1900000,
+            "max": 3000000,
+            "premium_pct": 9.6,
+            "by_platform": {
+              "번개장터": {
+                "min": 1950000,
+                "max": 2500000,
+                "median": 2300000
+              },
+              "중고나라": {
+                "min": 1900000,
+                "max": 3000000,
+                "median": 2225000
+              },
+              "당근": {
+                "min": 2000000,
+                "max": 3000000,
+                "median": 2285000
+              },
+              "다나와": {
+                "min": 2564050,
+                "max": 2564050,
+                "median": 2564050
+              },
+              "해외직구": {
+                "min": 2089519,
+                "max": 2937349,
+                "median": 2656327
+              }
+            }
+          },
+          "stats": {
+            "listed": {
+              "6m": 105,
+              "3m": 103,
+              "1m": 94,
+              "1w": 50
+            },
+            "sold": {
+              "6m": 3,
+              "3m": 3,
+              "1m": 3,
+              "1w": 0
+            }
+          },
+          "condition_dist": {
+            "FULL_BOX": 53,
+            "ETC": 46,
+            "BOX_NONE": 1
+          },
+          "fraud_reports": 1,
+          "lowest_links": [
+            {
+              "site": "중고나라",
+              "price": 1900000,
+              "url": "https://web.joongna.com/product/234889028"
+            },
+            {
+              "site": "번개장터",
+              "price": 1950000,
+              "url": "https://m.bunjang.co.kr/products/461995442"
+            },
+            {
+              "site": "당근",
+              "price": 2000000,
+              "url": "https://www.daangn.com/kr/buy-sell/%ED%92%80%EB%B0%95-%ED%9B%84%EC%A7%80%ED%95%84%EB%A6%84-x100vi-%EC%8B%A4%EB%B2%84-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B5%AC%EC%84%B1%ED%92%88-%EB%8B%A4%EC%88%98-njzkuj6otz8o/"
+            },
+            {
+              "site": "해외직구",
+              "price": 2089519,
+              "url": "https://www.ebay.com/itm/117571856267"
+            },
+            {
+              "site": "다나와",
+              "price": 2564050,
+              "url": "https://prod.danawa.com/info/?pcode=122707675"
+            }
+          ],
+          "reviews": {
+            "kr": [],
+            "global": []
+          },
+          "rank": 2
+        }
+      ],
+      "rare": [
+        {
+          "model_key": "FUJIFILM_XE4_KR",
+          "display_name": "후지필름 X-E4 정품",
+          "danawa_specs": {
+            "sensor_size": "APS-C (23.5×15.6mm) X-Trans CMOS 4",
+            "effective_pixels": "2610만 화소",
+            "ibis": "미지원 (바디 손떨림보정 없음)",
+            "video_resolution": "4K 30p (8bit 4:2:0)",
+            "weight_g": "364g",
+            "url": "https://prod.danawa.com/info/?pcode=13295573"
+          },
+          "new_price": {
+            "msrp": 1099000,
+            "min": 1099000,
+            "max": 1099000,
+            "status": "DISCONTINUED",
+            "url": "https://prod.danawa.com/info/?pcode=13295573"
+          },
+          "used_price": {
+            "median": 1100000,
+            "min": 900000,
+            "max": 1850000,
+            "premium_pct": 0.1,
+            "by_platform": {
+              "번개장터": {
+                "min": 1050000,
+                "max": 1850000,
+                "median": 1180000
+              },
+              "중고나라": {
+                "min": 900000,
+                "max": 1800000,
+                "median": 1100000
+              },
+              "당근": {
+                "min": 1100000,
+                "max": 1800000,
+                "median": 1450000
+              },
+              "해외직구": {
+                "min": 960828,
+                "max": 1491196,
+                "median": 1050487
+              }
+            }
+          },
+          "stats": {
+            "listed": {
+              "6m": 34,
+              "3m": 31,
+              "1m": 22,
+              "1w": 8
+            },
+            "sold": {
+              "6m": 1,
+              "3m": 1,
+              "1m": 1,
+              "1w": 0
+            }
+          },
+          "condition_dist": {
+            "ETC": 60,
+            "FULL_BOX": 27,
+            "BOX_NONE": 8,
+            "CAP_NONE": 4
+          },
+          "fraud_reports": 0,
+          "lowest_links": [
+            {
+              "site": "중고나라",
+              "price": 900000,
+              "url": "https://web.joongna.com/product/235110997"
+            },
+            {
+              "site": "해외직구",
+              "price": 960828,
+              "url": "https://www.ebay.com/itm/128231036137"
+            },
+            {
+              "site": "번개장터",
+              "price": 1050000,
+              "url": "https://m.bunjang.co.kr/products/459617232"
+            },
+            {
+              "site": "당근",
+              "price": 1100000,
+              "url": "https://www.daangn.com/kr/buy-sell/%ED%9B%84%EC%A7%80%ED%95%84%EB%A6%84-x-e4-%EB%B8%94%EB%9E%99-xf-27mm-f2-8-ibz8i8ax1jhi/"
+            }
+          ],
+          "reviews": {
+            "kr": [],
+            "global": []
+          },
+          "rank": 1
+        }
+      ],
+      "popular": [
+        {
+          "model_key": "SONY_A7M4_KR",
+          "display_name": "소니 알파 A7M4 정품",
+          "danawa_specs": {
+            "sensor_size": "풀프레임 (35.9 x 23.9mm) Exmor R CMOS (이면조사)",
+            "effective_pixels": "약 3,300만 화소",
+            "ibis": "5축 광학식 손떨림 보정 (5.5스톱)",
+            "video_resolution": "4K (UHD) 60p, 10bit 4:2:2, S-Log3/HLG",
+            "weight_g": "658g (배터리·메모리카드 포함)",
+            "mount": "SONY E (FE)",
+            "processor": "BIONZ XR",
+            "autofocus": "759개 위상차 검출 AF + AF 트래킹",
+            "display": "3.0인치 회전형 터치 103만화소, EVF 368만화소",
+            "storage": "SD UHS-II / CFexpress Type A 듀얼슬롯",
+            "continuous": "초당 10매(기계식)",
+            "release": "2021년 11월",
+            "msrp_krw": 3090000,
+            "url": "https://prod.danawa.com/info/?pcode=15522023"
+          },
+          "new_price": {
+            "msrp": 3090000,
+            "min": 2163040,
+            "max": 4090100,
+            "status": "ON_SALE",
+            "url": "https://prod.danawa.com/info/?pcode=15522023"
+          },
+          "used_price": {
+            "median": 1720000,
+            "min": 1450000,
+            "max": 2268960,
+            "premium_pct": -44.3,
+            "by_platform": {
+              "당근": {
+                "min": 1500000,
+                "max": 1850000,
+                "median": 1650000
+              },
+              "중고나라": {
+                "min": 1450000,
+                "max": 1950000,
+                "median": 1650000
+              },
+              "번개장터": {
+                "min": 1640000,
+                "max": 2050000,
+                "median": 1750000
+              },
+              "다나와": {
+                "min": 1867200,
+                "max": 1867200,
+                "median": 1867200
+              },
+              "해외직구": {
+                "min": 1868566,
+                "max": 2268960,
+                "median": 2081856
+              }
+            }
+          },
+          "stats": {
+            "listed": {
+              "6m": 96,
+              "3m": 89,
+              "1m": 81,
+              "1w": 55
+            },
+            "sold": {
+              "6m": 0,
+              "3m": 0,
+              "1m": 0,
+              "1w": 0
+            }
+          },
+          "condition_dist": {
+            "FULL_BOX": 49,
+            "ETC": 46,
+            "BOX_NONE": 5
+          },
+          "fraud_reports": 1,
+          "lowest_links": [
+            {
+              "site": "중고나라",
+              "price": 1450000,
+              "url": "https://web.joongna.com/product/234566748"
+            },
+            {
+              "site": "당근",
+              "price": 1500000,
+              "url": "https://www.daangn.com/kr/buy-sell/%EC%86%8C%EB%8B%88-a7m4-dq5c5tzobdki"
+            },
+            {
+              "site": "번개장터",
+              "price": 1640000,
+              "url": "https://m.bunjang.co.kr/products/463686635"
+            },
+            {
+              "site": "다나와",
+              "price": 1867200,
+              "url": "https://prod.danawa.com/info/?pcode=16209251"
+            },
+            {
+              "site": "해외직구",
+              "price": 1868566,
+              "url": "https://www.ebay.com/itm/366821975079"
+            }
+          ],
+          "reviews": {
+            "kr": [],
+            "global": []
+          },
+          "rank": 1
+        },
+        {
+          "model_key": "SONY_A7M3_KR",
+          "display_name": "소니 알파 A7M3 정품",
+          "danawa_specs": {
+            "sensor_size": "풀프레임 (35.6 x 23.8mm) Exmor R CMOS",
+            "effective_pixels": "약 2,420만 화소",
+            "ibis": "5축 광학식 손떨림 보정 (5.0스톱)",
+            "video_resolution": "4K 30p, 8bit 4:2:2",
+            "weight_g": "650g (배터리·메모리카드 포함)",
+            "mount": "SONY E (FE)",
+            "processor": "BIONZ X",
+            "autofocus": "693개 위상차 검출 AF (Eye-AF)",
+            "display": "3.0인치 틸트 터치 92만화소, EVF 235만화소",
+            "storage": "메모리스틱 Duo / SD UHS-II 듀얼슬롯",
+            "continuous": "초당 10매(기계식)",
+            "release": "2018년 3월",
+            "msrp_krw": 2499000,
+            "url": "https://prod.danawa.com/info/?pcode=5922525"
+          },
+          "new_price": {
+            "msrp": 2499000,
+            "min": 1288000,
+            "max": 2335770,
+            "status": "ON_SALE",
+            "url": "https://prod.danawa.com/info/?pcode=5922525"
+          },
+          "used_price": {
+            "median": 970000,
+            "min": 650000,
+            "max": 1500000,
+            "premium_pct": -61.2,
+            "by_platform": {
+              "당근": {
+                "min": 700000,
+                "max": 1150000,
+                "median": 880000
+              },
+              "중고나라": {
+                "min": 800000,
+                "max": 1500000,
+                "median": 950000
+              },
+              "번개장터": {
+                "min": 650000,
+                "max": 1500000,
+                "median": 995000
+              },
+              "다나와": {
+                "min": 1050000,
+                "max": 1050000,
+                "median": 1050000
+              },
+              "해외직구": {
+                "min": 928277,
+                "max": 1267942,
+                "median": 1067712
+              }
+            }
+          },
+          "stats": {
+            "listed": {
+              "6m": 65,
+              "3m": 62,
+              "1m": 57,
+              "1w": 35
+            },
+            "sold": {
+              "6m": 0,
+              "3m": 0,
+              "1m": 0,
+              "1w": 0
+            }
+          },
+          "condition_dist": {
+            "ETC": 66,
+            "FULL_BOX": 27,
+            "BOX_NONE": 8
+          },
+          "fraud_reports": 1,
+          "lowest_links": [
+            {
+              "site": "번개장터",
+              "price": 650000,
+              "url": "https://m.bunjang.co.kr/products/458036336"
+            },
+            {
+              "site": "당근",
+              "price": 700000,
+              "url": "https://www.daangn.com/kr/buy-sell/%EC%86%8C%EB%8B%88-a7m3-%EB%B8%94%EB%9E%99-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EB%B0%94%EB%94%94-tyaqa18cezr6"
+            },
+            {
+              "site": "중고나라",
+              "price": 800000,
+              "url": "https://web.joongna.com/product/234758262"
+            },
+            {
+              "site": "해외직구",
+              "price": 928277,
+              "url": "https://www.ebay.com/itm/960280832511"
+            },
+            {
+              "site": "다나와",
+              "price": 1050000,
+              "url": "https://prod.danawa.com/info/?pcode=6362697"
+            }
+          ],
+          "reviews": {
+            "kr": [],
+            "global": []
+          },
+          "rank": 2
+        }
+      ],
+      "classic": []
+    },
+    "dslr": {
+      "hot": [],
+      "rare": [],
+      "popular": [
+        {
+          "model_key": "CANON_5D_MK4_KR",
+          "display_name": "캐논 EOS 5D Mark IV 정품",
+          "danawa_specs": {
+            "sensor_size": "풀프레임 (약 36 x 24mm) CMOS",
+            "effective_pixels": "약 3,040만 화소",
+            "ibis": "없음 (렌즈 손떨림 보정 별매)",
+            "video_resolution": "4K (DCI) 30p, 8bit 4:2:2",
+            "weight_g": "890g (배터리·메모리카드 포함)",
+            "mount": "Canon EF",
+            "processor": "DIGIC 6+",
+            "autofocus": "61개 AF 포인트 (듀얼픽셀 CMOS AF)",
+            "display": "3.2인치 고정형 터치 162만화소, 광학식 뷰파인더(시야율 약 100%)",
+            "storage": "CF / SDXC 듀얼슬롯",
+            "continuous": "초당 7매",
+            "release": "2016년 9월",
+            "msrp_krw": 3499000,
+            "url": "https://prod.danawa.com/info/?pcode=3815381"
+          },
+          "new_price": {
+            "msrp": 3499000,
+            "min": 1595000,
+            "max": 4450000,
+            "status": "ON_SALE",
+            "url": "https://prod.danawa.com/info/?pcode=3815381"
+          },
+          "used_price": {
+            "median": 1160000,
+            "min": 689000,
+            "max": 1800000,
+            "premium_pct": -66.8,
+            "by_platform": {
+              "중고나라": {
+                "min": 700000,
+                "max": 1800000,
+                "median": 1100000
+              },
+              "번개장터": {
+                "min": 1000000,
+                "max": 1500000,
+                "median": 1190000
+              },
+              "당근": {
+                "min": 713000,
+                "max": 1500000,
+                "median": 1375000
+              },
+              "다나와": {
+                "min": 689000,
+                "max": 689000,
+                "median": 689000
+              },
+              "해외직구": {
+                "min": 887569,
+                "max": 1521547,
+                "median": 1234588
+              }
+            }
+          },
+          "stats": {
+            "listed": {
+              "6m": 51,
+              "3m": 45,
+              "1m": 42,
+              "1w": 27
+            },
+            "sold": {
+              "6m": 0,
+              "3m": 0,
+              "1m": 0,
+              "1w": 0
+            }
+          },
+          "condition_dist": {
+            "ETC": 58,
+            "FULL_BOX": 37,
+            "BOX_NONE": 5
+          },
+          "fraud_reports": 0,
+          "lowest_links": [
+            {
+              "site": "다나와",
+              "price": 689000,
+              "url": "https://prod.danawa.com/info/?pcode=4769193"
+            },
+            {
+              "site": "중고나라",
+              "price": 700000,
+              "url": "https://web.joongna.com/product/234876209"
+            },
+            {
+              "site": "당근",
+              "price": 713000,
+              "url": "https://www.daangn.com/kr/buy-sell/%EC%BA%90%EB%85%BC-eos-5d-mark-iv-mrgwod4gppwq"
+            },
+            {
+              "site": "해외직구",
+              "price": 887569,
+              "url": "https://www.ebay.com/itm/128230407742"
+            },
+            {
+              "site": "번개장터",
+              "price": 1000000,
+              "url": "https://m.bunjang.co.kr/products/461805380"
+            }
+          ],
+          "reviews": {
+            "kr": [],
+            "global": []
+          },
+          "rank": 1
+        }
+      ],
+      "classic": []
+    },
+    "film": {
+      "hot": [],
+      "rare": [],
+      "popular": [
+        {
+          "model_key": "CONTAX_T2",
+          "display_name": "콘탁스 T2 (티타늄 실버)",
+          "danawa_specs": {
+            "sensor_size": "35mm 필름 (135 포맷, 해당 없음)",
+            "effective_pixels": "해당 없음 (필름 카메라)",
+            "ibis": "해당 없음",
+            "video_resolution": "해당 없음 (필름 카메라)",
+            "weight_g": "295",
+            "lens": "Carl Zeiss Sonnar 38mm F2.8 (일체형)",
+            "shutter": "1~1/500초, 조리개 우선식 자동노출",
+            "battery": "CR123A 1개",
+            "size_mm": "119 x 66.7 x 33.3"
+          },
+          "new_price": {
+            "msrp": 0,
+            "min": 0,
+            "max": 0,
+            "status": "DISCONTINUED",
+            "url": "https://prod.danawa.com/info/?pcode=2727639"
+          },
+          "used_price": {
+            "median": 1582400,
+            "min": 1300000,
+            "max": 3588697,
+            "premium_pct": 0.0,
+            "by_platform": {
+              "당근": {
+                "min": 1300000,
+                "max": 1400000,
+                "median": 1300000
+              },
+              "번개장터": {
+                "min": 1300000,
+                "max": 1319000,
+                "median": 1309500
+              },
+              "해외직구": {
+                "min": 1456750,
+                "max": 3588697,
+                "median": 1945875
+              }
+            }
+          },
+          "stats": {
+            "listed": {
+              "6m": 20,
+              "3m": 17,
+              "1m": 12,
+              "1w": 4
+            },
+            "sold": {
+              "6m": 0,
+              "3m": 0,
+              "1m": 0,
+              "1w": 0
+            }
+          },
+          "condition_dist": {
+            "ETC": 62,
+            "BOX_NONE": 38
+          },
+          "fraud_reports": 0,
+          "lowest_links": [
+            {
+              "site": "당근",
+              "price": 1300000,
+              "url": "https://www.daangn.com/kr/buy-sell/%EC%BD%98%ED%83%81%EC%8A%A4-t2-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-kpje9uaxvvvs"
+            },
+            {
+              "site": "번개장터",
+              "price": 1300000,
+              "url": "https://m.bunjang.co.kr/products/460617013"
+            },
+            {
+              "site": "해외직구",
+              "price": 1456750,
+              "url": "https://www.ebay.com/itm/920220574749"
+            }
+          ],
+          "reviews": {
+            "kr": [],
+            "global": []
+          },
+          "rank": 1
+        }
+      ],
+      "classic": [
+        {
+          "model_key": "CONTAX_T2",
+          "display_name": "콘탁스 T2 (티타늄 실버)",
+          "danawa_specs": {
+            "sensor_size": "35mm 필름 (135 포맷, 해당 없음)",
+            "effective_pixels": "해당 없음 (필름 카메라)",
+            "ibis": "해당 없음",
+            "video_resolution": "해당 없음 (필름 카메라)",
+            "weight_g": "295",
+            "lens": "Carl Zeiss Sonnar 38mm F2.8 (일체형)",
+            "shutter": "1~1/500초, 조리개 우선식 자동노출",
+            "battery": "CR123A 1개",
+            "size_mm": "119 x 66.7 x 33.3"
+          },
+          "new_price": {
+            "msrp": 0,
+            "min": 0,
+            "max": 0,
+            "status": "DISCONTINUED",
+            "url": "https://prod.danawa.com/info/?pcode=2727639"
+          },
+          "used_price": {
+            "median": 1582400,
+            "min": 1300000,
+            "max": 3588697,
+            "premium_pct": 0.0,
+            "by_platform": {
+              "당근": {
+                "min": 1300000,
+                "max": 1400000,
+                "median": 1300000
+              },
+              "번개장터": {
+                "min": 1300000,
+                "max": 1319000,
+                "median": 1309500
+              },
+              "해외직구": {
+                "min": 1456750,
+                "max": 3588697,
+                "median": 1945875
+              }
+            }
+          },
+          "stats": {
+            "listed": {
+              "6m": 20,
+              "3m": 17,
+              "1m": 12,
+              "1w": 4
+            },
+            "sold": {
+              "6m": 0,
+              "3m": 0,
+              "1m": 0,
+              "1w": 0
+            }
+          },
+          "condition_dist": {
+            "ETC": 62,
+            "BOX_NONE": 38
+          },
+          "fraud_reports": 0,
+          "lowest_links": [
+            {
+              "site": "당근",
+              "price": 1300000,
+              "url": "https://www.daangn.com/kr/buy-sell/%EC%BD%98%ED%83%81%EC%8A%A4-t2-%ED%8C%90%EB%A7%A4%ED%95%A9%EB%8B%88%EB%8B%A4-kpje9uaxvvvs"
+            },
+            {
+              "site": "번개장터",
+              "price": 1300000,
+              "url": "https://m.bunjang.co.kr/products/460617013"
+            },
+            {
+              "site": "해외직구",
+              "price": 1456750,
+              "url": "https://www.ebay.com/itm/920220574749"
+            }
+          ],
+          "reviews": {
+            "kr": [],
+            "global": []
+          },
+          "rank": 1
+        }
+      ]
+    },
+    "action": {
+      "hot": [],
+      "rare": [],
+      "popular": [
+        {
+          "model_key": "DJI_OSMO_POCKET3_CREATOR_KR",
+          "display_name": "DJI 오즈모 포켓 3 크리에이터 콤보 정품",
+          "danawa_specs": {
+            "sensor_size": "1인치 CMOS",
+            "effective_pixels": "940만 화소",
+            "ibis": "3축 짐벌 손떨림보정",
+            "video_resolution": "4K 60fps (최대 4K 120fps 슬로우모션)",
+            "weight_g": "179",
+            "lens": "F2.0, 35mm 환산 20mm, 2배 디지털 줌",
+            "display": "2인치 회전형 터치스크린",
+            "battery_life": "최대 166분 (1080p 24fps)",
+            "size_mm": "139.7 x 42.2 x 33.5"
+          },
+          "new_price": {
+            "msrp": 834000,
+            "min": 576240,
+            "max": 703000,
+            "status": "ON_SALE",
+            "url": "https://prod.danawa.com/info/?pcode=29404334"
+          },
+          "used_price": {
+            "median": 509898,
+            "min": 380000,
+            "max": 849000,
+            "premium_pct": -38.9,
+            "by_platform": {
+              "중고나라": {
+                "min": 380000,
+                "max": 735000,
+                "median": 520000
+              },
+              "번개장터": {
+                "min": 430000,
+                "max": 849000,
+                "median": 512500
+              },
+              "당근": {
+                "min": 430000,
+                "max": 570000,
+                "median": 475000
+              },
+              "다나와": {
+                "min": 689000,
+                "max": 689000,
+                "median": 689000
+              },
+              "해외직구": {
+                "min": 399840,
+                "max": 665067,
+                "median": 521451
+              }
+            }
+          },
+          "stats": {
+            "listed": {
+              "6m": 74,
+              "3m": 74,
+              "1m": 72,
+              "1w": 31
+            },
+            "sold": {
+              "6m": 0,
+              "3m": 0,
+              "1m": 0,
+              "1w": 0
+            }
+          },
+          "condition_dist": {
+            "ETC": 61,
+            "FULL_BOX": 31,
+            "BOX_NONE": 8
+          },
+          "fraud_reports": 3,
+          "lowest_links": [
+            {
+              "site": "중고나라",
+              "price": 380000,
+              "url": "https://web.joongna.com/product/234728981"
+            },
+            {
+              "site": "해외직구",
+              "price": 399840,
+              "url": "https://www.ebay.com/itm/820491130864"
+            },
+            {
+              "site": "번개장터",
+              "price": 430000,
+              "url": "https://m.bunjang.co.kr/products/459908928"
+            },
+            {
+              "site": "당근",
+              "price": 430000,
+              "url": "https://www.daangn.com/kr/buy-sell/%EC%98%A4%EC%A6%88%EB%AA%A8%ED%8F%AC%EC%BC%933-%ED%81%AC%EB%A6%AC%EC%97%90%EC%9D%B4%ED%84%B0-%EC%BD%A4%EB%B3%B4-mgke667cpsok"
+            },
+            {
+              "site": "다나와",
+              "price": 689000,
+              "url": "https://prod.danawa.com/info/?pcode=77705543"
+            }
+          ],
+          "reviews": {
+            "kr": [],
+            "global": []
+          },
+          "rank": 1
+        }
+      ],
+      "classic": []
+    },
+    "lens": {
+      "hot": [],
+      "rare": [],
+      "popular": [
+        {
+          "model_key": "SONY_FE_24_70_GM2_KR",
+          "display_name": "SONY 알파 FE 24-70mm F2.8 GM II 정품",
+          "danawa_specs": {
+            "mount": "소니 FE 마운트 (풀프레임 미러리스용)",
+            "focal_length": "24-70mm",
+            "aperture": "F2.8 (고정 조리개)",
+            "filter_size": "82mm",
+            "weight_g": "695",
+            "lens_elements": "15군 20매",
+            "min_focus_distance": "21cm",
+            "features": "비구면·저분산 렌즈, 방진방적, 이너포커스, 리니어모터, 원형 조리개, 조리개링, 나노AR코팅 II, 불소코팅",
+            "model_name": "SEL2470GM2"
+          },
+          "new_price": {
+            "msrp": 2890000,
+            "min": 2447840,
+            "max": 2890000,
+            "status": "ON_SALE",
+            "url": "https://prod.danawa.com/info/?pcode=16933598"
+          },
+          "used_price": {
+            "median": 2000000,
+            "min": 1750000,
+            "max": 3717046,
+            "premium_pct": -30.8,
+            "by_platform": {
+              "중고나라": {
+                "min": 1800000,
+                "max": 2250000,
+                "median": 1975000
+              },
+              "번개장터": {
+                "min": 1950000,
+                "max": 2250000,
+                "median": 2050000
+              },
+              "당근": {
+                "min": 1750000,
+                "max": 2050000,
+                "median": 1900000
+              },
+              "다나와": {
+                "min": 1970200,
+                "max": 1970200,
+                "median": 1970200
+              },
+              "해외직구": {
+                "min": 1997867,
+                "max": 3717046,
+                "median": 2702798
+              }
+            }
+          },
+          "stats": {
+            "listed": {
+              "6m": 52,
+              "3m": 52,
+              "1m": 51,
+              "1w": 28
+            },
+            "sold": {
+              "6m": 0,
+              "3m": 0,
+              "1m": 0,
+              "1w": 0
+            }
+          },
+          "condition_dist": {
+            "ETC": 54,
+            "FULL_BOX": 43,
+            "BOX_NONE": 1,
+            "FILTER_NONE": 1
+          },
+          "fraud_reports": 0,
+          "lowest_links": [
+            {
+              "site": "당근",
+              "price": 1750000,
+              "url": "https://www.daangn.com/kr/buy-sell/%EC%8B%A0%EB%8F%99%ED%92%88-%EC%86%8C%EB%8B%88-fe-24-70mm-f2-8-gm-ii-%EB%A0%8C%EC%A6%88-ufy9ewc12rn8"
+            },
+            {
+              "site": "중고나라",
+              "price": 1800000,
+              "url": "https://web.joongna.com/product/234740353"
+            },
+            {
+              "site": "번개장터",
+              "price": 1950000,
+              "url": "https://m.bunjang.co.kr/products/450531286"
+            },
+            {
+              "site": "다나와",
+              "price": 1970200,
+              "url": "https://prod.danawa.com/info/?pcode=18071372"
+            },
+            {
+              "site": "해외직구",
+              "price": 1997867,
+              "url": "https://www.ebay.com/itm/801058869690"
+            }
+          ],
+          "reviews": {
+            "kr": [],
+            "global": []
+          },
+          "rank": 1
+        }
+      ],
+      "classic": []
+    }
+  }
+}
