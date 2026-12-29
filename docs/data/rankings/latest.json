@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-12-30T07:36:02.475971+09:00",
+  "generated_at": "2026-12-30T07:41:13.659835+09:00",
   "source_date": "2026-12-30",
   "loaded_files": [
+    "muse.json",
     "pickle.json"
   ],
   "summary": {
@@ -102,8 +103,61 @@
             }
           ],
           "reviews": {
-            "kr": [],
-            "global": []
+            "kr": [
+              {
+                "author": "지진커플 | 커플여행, 커플사진, 핫플소개 @quake_couple",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 3900,
+                "posted_at": "2026-11-01",
+                "pros": [],
+                "summary": "같은 장면을 GR IIIx HDF와 후지필름 X-S10으로 찍어 일본 여행 사진의 색감 차이를 나란히 비교했다.",
+                "title": "리코 GR IIIx HDF vs 후지 X-S10 일본 여행 색감 비교",
+                "url": "https://www.instagram.com/reel/DfMlsWeRPat/"
+              },
+              {
+                "author": "이카 / 두 개의 카메라 @ica_j_kim",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 550,
+                "posted_at": "2026-09-14",
+                "pros": [
+                  "필름 레시피를 추천할 만큼 색감에 만족"
+                ],
+                "summary": "서울 강변 작례와 함께 GR3X HDF용 'Positive Film' 레시피 설정값을 추천·공개했다.",
+                "title": "GR3X HDF 필름 레시피 추천",
+                "url": "https://www.instagram.com/reel/DdQw9KNReu9/"
+              }
+            ],
+            "global": [
+              {
+                "author": "Steph Verschuren @stephverschuren",
+                "channel": "Instagram",
+                "cons": [
+                  "GR II 대비 다운그레이드처럼 느껴짐"
+                ],
+                "likes": 71,
+                "posted_at": "2026-10-28",
+                "pros": [],
+                "summary": "'Camera Talk: Newcomers'에서 GR IIIx HDF가 본인의 GR II보다 다운그레이드처럼 느껴진다고 말했다.",
+                "title": "GR IIIx HDF, GR II보다 다운그레이드 느낌",
+                "url": "https://www.instagram.com/reel/DfDZfUqPSDW/"
+              },
+              {
+                "author": "InstaxShop @instaxshop",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 7,
+                "posted_at": "2025-02-11",
+                "pros": [
+                  "HDF로 부드럽게 번지는 하이라이트 표현",
+                  "인물·스트리트·여행 촬영에 적합하다고 소개"
+                ],
+                "summary": "인도네시아어 홍보 리뷰로 HDF를 켜고 끄며 밝은 광원 주변의 부드러운 글로우 효과 차이를 비교했다.",
+                "title": "GR IIIx HDF 하이라이트 디퓨전 효과 시연",
+                "url": "https://www.instagram.com/reel/DF7hjh2zb9H/"
+              }
+            ]
           },
           "rank": 1
         },
@@ -206,8 +260,64 @@
             }
           ],
           "reviews": {
-            "kr": [],
-            "global": []
+            "kr": [
+              {
+                "author": "사람은 생각하는대로 된다. @newtype_chan",
+                "channel": "Instagram",
+                "cons": [
+                  "처음에는 조작이 익숙하지 않음"
+                ],
+                "likes": 260,
+                "posted_at": "2026-07-12",
+                "pros": [
+                  "가볍고 들고 다니기 쉬움"
+                ],
+                "summary": "새 X100VI를 처음 들고 서울 송리단길을 밤에 걸으며 찍은 스트리트 사진 8장을 공유했다.",
+                "title": "X100VI 첫 사용, 송리단길 야간 산책",
+                "url": "https://www.instagram.com/p/DasV3q4GqHL/"
+              },
+              {
+                "author": "yongmin @choe_yongmin",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 2100,
+                "posted_at": "2026-07-02",
+                "pros": [],
+                "summary": "CLASSIC CHROME 필름시뮬레이션 레시피 설정값과 후암동에서 해방촌까지 걸으며 찍은 작례를 공개했다.",
+                "title": "X100VI 클래식크롬 레시피로 후암동 산책",
+                "url": "https://www.instagram.com/p/DaSKEkhCb-Z/"
+              }
+            ],
+            "global": [
+              {
+                "author": "Jeff Johns | Photojournalist @jeffjohnsmedia",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 71,
+                "posted_at": "2026-12-26",
+                "pros": [
+                  "6주 사용 후에도 만족스러운 작은 카메라"
+                ],
+                "summary": "6주간 X100VI를 사용한 뒤 여행·인물 작례와 함께 'kickass little camera'라고 호평했다.",
+                "title": "X100VI 6주 사용 후기",
+                "url": "https://www.instagram.com/reel/DhbD_ExoIU5/"
+              },
+              {
+                "author": "FUJIFILM X Serie l GFX DE @fujifilmx.de",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 390,
+                "posted_at": "2025-09-01",
+                "pros": [
+                  "가볍고 컴팩트하며 디자인이 아름다움",
+                  "IBIS가 훌륭함",
+                  "REALA ACE 필름시뮬레이션에 대한 기대"
+                ],
+                "summary": "필름 사진가가 X100VI의 REALA ACE 필름시뮬레이션과 IBIS, 4천만 화소 업그레이드를 소개하는 첫인상 리뷰다.",
+                "title": "X100VI 첫인상 리뷰 (Volandes)",
+                "url": "https://www.instagram.com/reel/DODcc74CGUI/"
+              }
+            ]
           },
           "rank": 2
         }
@@ -303,8 +413,60 @@
             }
           ],
           "reviews": {
-            "kr": [],
-            "global": []
+            "kr": [
+              {
+                "author": "미확인",
+                "channel": "Facebook",
+                "cons": [],
+                "likes": null,
+                "posted_at": "2026-08-25",
+                "pros": [],
+                "summary": "클래식 네거티브 기반 X-E4 필름 레시피 설정값과 한국 일상 장면 작례를 소개했다.",
+                "title": "X-E4 필름 레시피 소개 릴스",
+                "url": "https://www.facebook.com/reel/1054329667458392/"
+              },
+              {
+                "author": "김성종",
+                "channel": "Facebook",
+                "cons": [],
+                "likes": 7,
+                "posted_at": "2026-09-20",
+                "pros": [],
+                "summary": "18mm F2.8 렌즈를 장착한 실버 X-E4 상단 다이얼과 렌즈를 가까이 찍은 사진 게시물이다.",
+                "title": "실버 X-E4와 18mm 렌즈 클로즈업",
+                "url": "https://www.facebook.com/gimseongjong.722143/posts/pfbid02qa5QkZZggrcMYrqaxE5XSNHb2zVYJEvYbP9gwhUTrsBgYjJWpaMne1xh21C23uCul"
+              }
+            ],
+            "global": [
+              {
+                "author": "Fernando Pedro Salgado @fernando_pedro_salgado",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 660,
+                "posted_at": "2026-10-01",
+                "pros": [
+                  "컴팩트하고 렌즈 교환 가능",
+                  "어디든 들고 다닐 수 있는 휴대성",
+                  "여전히 가장 좋아하는 카메라"
+                ],
+                "summary": "X-E4와 27mm F2.8 조합을 스트리트 사진용으로 소개하며 여전히 가장 좋아하는 카메라라고 말했다.",
+                "title": "X-E4는 내 스트리트 사진의 비밀 무기",
+                "url": "https://www.instagram.com/reel/Dd87_cztE_3/"
+              },
+              {
+                "author": "Edward Pacil | Photographer @edwardpacil",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 120,
+                "posted_at": "2026-12-25",
+                "pros": [
+                  "살 만한 가치가 있다는 긍정 평가"
+                ],
+                "summary": "'후지필름 살 만한가'라는 질문에 X-E4로 찍은 도시·여행 사진마다 'YES'를 붙여 긍정적으로 답했다.",
+                "title": "후지필름 살 만한가? X-E4 작례로 답하다",
+                "url": "https://www.instagram.com/reel/DhYto1ttFYc/"
+              }
+            ]
           },
           "rank": 1
         }
@@ -417,8 +579,51 @@
             }
           ],
           "reviews": {
-            "kr": [],
-            "global": []
+            "kr": [
+              {
+                "author": "OHUMOON @ohumoon",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 39,
+                "posted_at": "2025-12-12",
+                "pros": [
+                  "거리 촬영과 사찰 풍경 등 다양한 장면에서 활용도가 좋다고 평가",
+                  "전반적으로 아주 좋다는 긍정 평가"
+                ],
+                "summary": "캡션에 'A7M4도 아주 좋아요'라고 적고 일본 거리와 나라 사찰을 촬영하며 동적인 거리 장면과 차분한 사찰 풍경 모두 잘 담아낸다고 평가한 영상이다.",
+                "title": "일본 거리·사찰에서 A7M4로 찍은 영상 에세이",
+                "url": "https://www.instagram.com/reel/DSINVUokm0z/"
+              }
+            ],
+            "global": [
+              {
+                "author": "4EyesProdFilmsLLC @4eyesproduction",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 46,
+                "posted_at": "2026-11-13",
+                "pros": [
+                  "4K 60fps 영상과 3300만 화소 사진을 모두 지원하는 점",
+                  "사진·영상 겸용으로 좋다는 평가"
+                ],
+                "summary": "4K 60fps 영상, 1080p 120fps, 3300만 화소 사진을 내세우며 사진과 영상 모두에 쓰는 메인·서브 바디로 좋다고 평가한 영상이다.",
+                "title": "2026년에도 A7 IV를 살 가치가 있는가",
+                "url": "https://www.instagram.com/reel/DfqfddUOvpC/"
+              },
+              {
+                "author": "Roldan Gilbuena @roldangilbuena",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 1200,
+                "posted_at": "2025-07-08",
+                "pros": [
+                  "다양한 피사체를 소화하는 올라운더 셋업이라는 평가"
+                ],
+                "summary": "A7 IV와 24-70 GM II 조합을 믿을 수 있는 올라운더 영상 셋업으로 소개하며 인물·음식·카페 등 다양한 피사체의 촬영 설정을 공개한 캐러셀이다.",
+                "title": "A7 IV 영상 셋업과 촬영 설정 공개",
+                "url": "https://www.instagram.com/p/DL0_w94hOaT/"
+              }
+            ]
           },
           "rank": 1
         },
@@ -529,8 +734,69 @@
             }
           ],
           "reviews": {
-            "kr": [],
-            "global": []
+            "kr": [
+              {
+                "author": "위너디지털 @winner_digital_22",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 81,
+                "posted_at": "2026-10-28",
+                "pros": [
+                  "15스톱 다이내믹레인지와 초당 10연사 등 스펙이 좋다는 평가",
+                  "693개 위상차 AF로 사람·동물 인식이 된다는 점",
+                  "5축 손떨림보정 지원"
+                ],
+                "summary": "2420만 화소 풀프레임, 15스톱 다이내믹레인지, 초당 10연사, 693개 위상차 AF와 5축 손떨림보정을 내세우며 중급 가격에 고급 스펙을 담았다고 홍보한 한국어 영상이다.",
+                "title": "A7M3를 '괴물 바디'로 소개하는 판매 영상",
+                "url": "https://www.instagram.com/reel/DfCCLfhh_lK/"
+              },
+              {
+                "author": "pic_min630 | 사진 찍는 택민이 @pic_min630",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 26,
+                "posted_at": "2026-09-29",
+                "pros": [],
+                "summary": "SONY A7M3와 촬영 설정(75mm f/2 1/8000s ISO100)을 표기한 조형물 사진으로, 카메라 성능을 보여주는 차분한 톤의 게시물이다.",
+                "title": "A7M3로 촬영한 공공조형물 사진",
+                "url": "https://www.instagram.com/p/Dd2lyKVzdVL/"
+              }
+            ],
+            "global": [
+              {
+                "author": "Tony Schiavone @tonyjschiavone",
+                "channel": "Instagram",
+                "cons": [
+                  "최신 모델 대비 손떨림보정과 AF가 아쉽다는 언급"
+                ],
+                "likes": 92,
+                "posted_at": "2026-09-23",
+                "pros": [
+                  "중고 가격이 저렴해 가성비가 좋다는 평가",
+                  "다이내믹레인지가 강하다는 평가",
+                  "사진·영상 겸용 하이브리드로 추천"
+                ],
+                "summary": "FX3를 보유하고도 사진용으로 A7 III를 유지한다며 4K 30fps, 2400만 화소, 강한 다이내믹레인지와 중고 1000달러 이하 가격을 이유로 예산형 크리에이터에게 추천한 영상이다.",
+                "title": "2026년에도 A7 III를 사야 하는 이유",
+                "url": "https://www.instagram.com/reel/DdoOcBcOgLJ/"
+              },
+              {
+                "author": "Hybrid Calisthenics",
+                "channel": "Facebook",
+                "cons": [
+                  "오디오 잭 파손과 HDMI 핀 휨으로 별도 녹음이 필요해진 점",
+                  "수리에 2주가 걸린다는 안내가 일상 촬영 일정과 맞지 않았다는 점"
+                ],
+                "likes": 640,
+                "posted_at": "2026-01-17",
+                "pros": [
+                  "5년간 꾸준히 좋은 성능으로 콘텐츠 제작을 책임졌다는 평가"
+                ],
+                "summary": "5년간 피트니스 콘텐츠를 촬영하며 성능이 꾸준히 좋았지만 오디오 잭 파손과 HDMI 핀 휨으로 별도 녹음이 필요해져 A7 V로 기변했다는 영상이다.",
+                "title": "5년간 콘텐츠를 책임진 A7 III, 고장으로 기변",
+                "url": "https://www.facebook.com/reel/1604695327200995/"
+              }
+            ]
           },
           "rank": 2
         }
@@ -648,8 +914,58 @@
             }
           ],
           "reviews": {
-            "kr": [],
-            "global": []
+            "kr": [
+              {
+                "author": "박호영 @phy1022",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 3,
+                "posted_at": "2026-08-03",
+                "pros": [],
+                "summary": "검은 의상의 인물이 Canon EOS 5D Mark IV를 카메라 쪽으로 내밀고 있는 스튜디오 사진으로, 장비 중심의 연출 게시물이다.",
+                "title": "5D Mark IV를 든 스튜디오 인물 사진",
+                "url": "https://www.instagram.com/p/DbkK0s-v7qn/"
+              },
+              {
+                "author": "FADER TV @kuma_fader",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 47,
+                "posted_at": "2026-04-10",
+                "pros": [],
+                "summary": "한국영상대학교 워크숍에서 강사가 Canon EOS 5D Mark IV를 들고 실습을 진행하는 장면 등을 담은 캐러셀로, 교육 장비로 활용되는 모습이다.",
+                "title": "한국영상대학교 촬영 워크숍 기록",
+                "url": "https://www.instagram.com/p/DW7jnmqAdIk/"
+              }
+            ],
+            "global": [
+              {
+                "author": "Seth Stern @sethmichaelstern",
+                "channel": "Instagram",
+                "cons": [
+                  "저조도 오토포커스가 아쉽다는 언급"
+                ],
+                "likes": 950,
+                "posted_at": "2024-12-28",
+                "pros": [
+                  "오래 써온 만큼 애착이 크고 만족한다는 평가"
+                ],
+                "summary": "저조도 AF의 아쉬움을 인정하면서도 자신의 삶 이야기를 담아온 가장 소중한 카메라라며 최신 장비보다 빛 이해와 스토리텔링이 중요하다고 말한 영상이다.",
+                "title": "최신 미러리스 대신 2016년 5D Mark IV를 고집하는 이유",
+                "url": "https://www.instagram.com/reel/DEGQ2KnP-e7/"
+              },
+              {
+                "author": "Mika Mäkinen @mygearphoto",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": null,
+                "posted_at": "2025-06-14",
+                "pros": [],
+                "summary": "EF 50mm f/1.8 STM과 배터리 그립을 장착한 5D Mark IV를 야외에서 촬영한 사진으로, 댓글에서는 Mark III 대비 녹색 색조 문제를 묻는 의견도 있었다.",
+                "title": "50mm f/1.8과 배터리 그립을 장착한 5D Mark IV",
+                "url": "https://www.instagram.com/p/DK4up7pNJIp/"
+              }
+            ]
           },
           "rank": 1
         }
@@ -752,8 +1068,67 @@
             }
           ],
           "reviews": {
-            "kr": [],
-            "global": []
+            "kr": [
+              {
+                "author": "XMSTYLE @xmstyle",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 970,
+                "posted_at": "2026-06-04",
+                "pros": [
+                  "촉각적인 조작부와 빌드 퀄리티 강조"
+                ],
+                "summary": "콘탁스 T2의 조작감과 빌드 퀄리티를 강조하며 서울 거리·한옥 등 촬영 결과물을 보여주는 게시물이다.",
+                "title": "콘탁스 T2로 담은 서울 거리 사진",
+                "url": "https://www.instagram.com/p/DZKo6QNmWAi/"
+              },
+              {
+                "author": "yoshiekiki @yoshiekiki",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 490,
+                "posted_at": "2025-03-20",
+                "pros": [
+                  "자동카메라라 편하게 들고 다니며 촬영",
+                  "흑백 사진의 레트로한 느낌 선호"
+                ],
+                "summary": "수동카메라를 쓰다 자동카메라에 관심이 생겨 콘탁스 T2에 코닥 T-Max 100 흑백필름을 넣어 촬영장에 들고 다닌다고 소개한다.",
+                "title": "자동 필름카메라 콘탁스 T2 소개",
+                "url": "https://www.instagram.com/reel/DHaIavZJ6gC/"
+              }
+            ],
+            "global": [
+              {
+                "author": "bossFoto | Camera & Lens Value @bossfoto.app",
+                "channel": "Instagram",
+                "cons": [
+                  "완전 전자식이라 수리 어려움",
+                  "f/2.8 조리개 고정 불가",
+                  "295g으로 다소 무겁고 큼"
+                ],
+                "likes": null,
+                "posted_at": "2026-12-28",
+                "pros": [
+                  "선명한 자이스 Sonnar 렌즈",
+                  "실제 수동 조작 가능",
+                  "티타늄 바디"
+                ],
+                "summary": "중고가 약 1,170달러인 콘탁스 T2의 장단점을 3개씩 정리하고 매주 필름을 찍는 사람에게 맞는다고 평가한다.",
+                "title": "콘탁스 T2 장점 3·단점 3 요약",
+                "url": "https://www.instagram.com/reel/DheODdRRUhg/"
+              },
+              {
+                "author": "John Vladimir Manalo @manalojohn",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 2800,
+                "posted_at": "2025-01-05",
+                "pros": [],
+                "summary": "검은색 콘탁스 T2에 필름을 장전한 뒤 후지산·도쿄 등 일본 여행에서 찍은 필름 사진들을 슬라이드쇼로 보여준다.",
+                "title": "콘탁스 T2로 찍은 일본 여행 필름 사진",
+                "url": "https://www.instagram.com/reel/DEbvu3FSFNg/"
+              }
+            ]
           },
           "rank": 1
         }
@@ -851,8 +1226,67 @@
             }
           ],
           "reviews": {
-            "kr": [],
-            "global": []
+            "kr": [
+              {
+                "author": "XMSTYLE @xmstyle",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 970,
+                "posted_at": "2026-06-04",
+                "pros": [
+                  "촉각적인 조작부와 빌드 퀄리티 강조"
+                ],
+                "summary": "콘탁스 T2의 조작감과 빌드 퀄리티를 강조하며 서울 거리·한옥 등 촬영 결과물을 보여주는 게시물이다.",
+                "title": "콘탁스 T2로 담은 서울 거리 사진",
+                "url": "https://www.instagram.com/p/DZKo6QNmWAi/"
+              },
+              {
+                "author": "yoshiekiki @yoshiekiki",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 490,
+                "posted_at": "2025-03-20",
+                "pros": [
+                  "자동카메라라 편하게 들고 다니며 촬영",
+                  "흑백 사진의 레트로한 느낌 선호"
+                ],
+                "summary": "수동카메라를 쓰다 자동카메라에 관심이 생겨 콘탁스 T2에 코닥 T-Max 100 흑백필름을 넣어 촬영장에 들고 다닌다고 소개한다.",
+                "title": "자동 필름카메라 콘탁스 T2 소개",
+                "url": "https://www.instagram.com/reel/DHaIavZJ6gC/"
+              }
+            ],
+            "global": [
+              {
+                "author": "bossFoto | Camera & Lens Value @bossfoto.app",
+                "channel": "Instagram",
+                "cons": [
+                  "완전 전자식이라 수리 어려움",
+                  "f/2.8 조리개 고정 불가",
+                  "295g으로 다소 무겁고 큼"
+                ],
+                "likes": null,
+                "posted_at": "2026-12-28",
+                "pros": [
+                  "선명한 자이스 Sonnar 렌즈",
+                  "실제 수동 조작 가능",
+                  "티타늄 바디"
+                ],
+                "summary": "중고가 약 1,170달러인 콘탁스 T2의 장단점을 3개씩 정리하고 매주 필름을 찍는 사람에게 맞는다고 평가한다.",
+                "title": "콘탁스 T2 장점 3·단점 3 요약",
+                "url": "https://www.instagram.com/reel/DheODdRRUhg/"
+              },
+              {
+                "author": "John Vladimir Manalo @manalojohn",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 2800,
+                "posted_at": "2025-01-05",
+                "pros": [],
+                "summary": "검은색 콘탁스 T2에 필름을 장전한 뒤 후지산·도쿄 등 일본 여행에서 찍은 필름 사진들을 슬라이드쇼로 보여준다.",
+                "title": "콘탁스 T2로 찍은 일본 여행 필름 사진",
+                "url": "https://www.instagram.com/reel/DEbvu3FSFNg/"
+              }
+            ]
           },
           "rank": 1
         }
@@ -964,8 +1398,70 @@
             }
           ],
           "reviews": {
-            "kr": [],
-            "global": []
+            "kr": [
+              {
+                "author": "다은 | 여행, 숙소, 촌캉스 @_danie_e",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 140,
+                "posted_at": "2025-12-11",
+                "pros": [
+                  "피사체 추적 자동 팔로우 편리",
+                  "4K 120fps 슬로모션 가능",
+                  "광각 렌즈 부착으로 화각 확장"
+                ],
+                "summary": "브랜드 지원을 받았으나 6개월 실사용 경험을 바탕으로 회전 스크린·4K 120fps·광각 렌즈·피사체 추적을 소개하는 한국어 리뷰다.",
+                "title": "오즈모 포켓3 크리에이터 콤보 6개월 사용 후기",
+                "url": "https://www.instagram.com/reel/DSHol-2EaAZ/"
+              },
+              {
+                "author": "동그리 | 이색여행 크리에이터 @travel_dongri",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 35,
+                "posted_at": "2026-10-13",
+                "pros": [
+                  "휴대성과 화질 강조",
+                  "3축 안정화로 부드러운 워킹샷",
+                  "1인치 CMOS 센서"
+                ],
+                "summary": "선전의 야경과 낮 풍경을 오즈모 포켓3로 촬영하며 1인치 센서·4K/120fps·3축 안정화를 강조하는 한국어 홍보 영상이다.",
+                "title": "오즈모 포켓3로 담은 미래도시 풍경",
+                "url": "https://www.instagram.com/reel/DebbC3tvDSc/"
+              }
+            ],
+            "global": [
+              {
+                "author": "Azra Özdil @azraoezz",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 1500,
+                "posted_at": "2026-12-24",
+                "pros": [
+                  "화면 회전으로 바로 촬영 시작",
+                  "ActiveTrack 6.0 피사체 추적",
+                  "스마트폰으로 모니터링 가능"
+                ],
+                "summary": "크리스마스 선물로 구매한 오즈모 포켓3를 언박싱하고 회전 촬영 스크린·ActiveTrack 6.0·스마트폰 모니터링을 시연한다.",
+                "title": "크리스마스 선물로 산 오즈모 포켓3 언박싱·리뷰",
+                "url": "https://www.instagram.com/reel/DhTItOXK5cf/"
+              },
+              {
+                "author": "Fatih Kilic @fatihlyfe",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 13000,
+                "posted_at": "2026-06-25",
+                "pros": [
+                  "깨끗하고 선명한 화질, 적은 편집 필요",
+                  "손떨림 보정으로 부드러운 촬영",
+                  "컴팩트해 휴대 편리"
+                ],
+                "summary": "깨끗하고 선명한 화질로 편집이 적게 필요하고 안정화가 좋아 브이로그·여행·시네마틱 촬영용 컴팩트 카메라로 추천한다.",
+                "title": "오즈모 포켓3 리뷰, 브이로그용으로 추천",
+                "url": "https://www.instagram.com/reel/DZ-WiT5Opmz/"
+              }
+            ]
           },
           "rank": 1
         }
@@ -1080,8 +1576,67 @@
             }
           ],
           "reviews": {
-            "kr": [],
-            "global": []
+            "kr": [
+              {
+                "author": "민방테크 / IT·카메라·스마트폰 @minbang_tech",
+                "channel": "Instagram",
+                "cons": [
+                  "24mm 왜곡과 비네팅 지적",
+                  "289만원 가격 부담"
+                ],
+                "likes": 4,
+                "posted_at": "2026-12-26",
+                "pros": [
+                  "상시 F2.8로 어두운 실내·움직이는 피사체에 유리"
+                ],
+                "summary": "289만원 가격이 합당한지 묻고 어두운 실내·움직이는 피사체에는 F2.8이 유리하지만 24mm 왜곡·비네팅은 주의하라고 정리한 구매 가이드다.",
+                "title": "소니 24-70 GM II 289만원, 살 가치가 있을까",
+                "url": "https://www.instagram.com/p/DhZ-_NShrUU/"
+              },
+              {
+                "author": "데이라이트 | 여행사진 • 호텔 • 카페 @daylight__kr",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 540,
+                "posted_at": "2025-12-05",
+                "pros": [
+                  "렌즈 성능을 강조하는 촬영 결과물"
+                ],
+                "summary": "해운대에서 24-70 GM II를 포함한 소니 GM2 트리니티 렌즈로 촬영한 결과물을 보여주며 렌즈 성능을 강조한다.",
+                "title": "부산 해운대에서 GM2 삼총사 렌즈 시연",
+                "url": "https://www.instagram.com/p/DR4ZS3NEagV/"
+              }
+            ],
+            "global": [
+              {
+                "author": "Aman Seth @amanseth_",
+                "channel": "Instagram",
+                "cons": [],
+                "likes": 390,
+                "posted_at": "2026-09-18",
+                "pros": [
+                  "기존 GM 대비 가벼워짐",
+                  "AF와 근접초점 개선"
+                ],
+                "summary": "24-70 GM II를 언박싱하며 조리개 링·AF/MF 스위치 등 조작부를 보여주고 기존 GM 대비 무게·AF·근접초점 개선을 언급한다.",
+                "title": "소니 24-70 GM II 언박싱",
+                "url": "https://www.instagram.com/reel/DdZGw5uymel/"
+              },
+              {
+                "author": "TWNZ",
+                "channel": "Facebook",
+                "cons": [
+                  "시그마 대비 약 4배인 높은 가격",
+                  "가성비에 대한 의문 제기"
+                ],
+                "likes": 650,
+                "posted_at": "2026-04-21",
+                "pros": [],
+                "summary": "2,500달러인 소니 GM II가 700달러 미만인 시그마 24-70 Art보다 4배 가격을 지불할 가치가 있는지 의문을 제기하며 비교 테스트를 예고한다.",
+                "title": "소니 24-70 GM II vs 시그마 24-70 가격 비교",
+                "url": "https://www.facebook.com/reel/1669927844201827/"
+              }
+            ]
           },
           "rank": 1
         }
