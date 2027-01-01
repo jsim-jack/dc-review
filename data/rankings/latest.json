@@ -1,15 +1,14 @@
 {
-  "generated_at": "2027-01-01T10:10:41.675337+09:00",
-  "source_date": "2027-01-01",
+  "generated_at": "2027-01-02T07:30:55.599092+09:00",
+  "source_date": "2027-01-02",
   "loaded_files": [
-    "muse.json",
     "pickle.json"
   ],
   "summary": {
-    "raw_total": 786,
+    "raw_total": 799,
     "broken_excluded": 13,
-    "reseller_excluded": 33,
-    "clean_total": 740,
+    "reseller_excluded": 39,
+    "clean_total": 747,
     "qualified_models": 9
   },
   "categories": {
@@ -28,16 +27,16 @@
           },
           "new_price": {
             "msrp": 1770000,
-            "min": 2327990,
+            "min": 2328000,
             "max": 3990000,
             "status": "ON_SALE",
             "url": "https://prod.danawa.com/info/?pcode=44415002"
           },
           "used_price": {
-            "median": 2100000,
+            "median": 2150000,
             "min": 1500000,
             "max": 2350000,
-            "premium_pct": 18.6,
+            "premium_pct": 21.5,
             "by_platform": {
               "당근": {
                 "min": 1900000,
@@ -46,13 +45,13 @@
               },
               "해외직구": {
                 "min": 1756336,
-                "max": 2247576,
-                "median": 2001956
+                "max": 2243745,
+                "median": 2000040
               },
               "중고나라": {
                 "min": 1500000,
-                "max": 1550000,
-                "median": 1525000
+                "max": 1500000,
+                "median": 1500000
               },
               "번개장터": {
                 "min": 2350000,
@@ -63,10 +62,10 @@
           },
           "stats": {
             "listed": {
-              "6m": 32,
-              "3m": 23,
-              "1m": 11,
-              "1w": 4
+              "6m": 31,
+              "3m": 22,
+              "1m": 10,
+              "1w": 3
             },
             "sold": {
               "6m": 0,
@@ -76,8 +75,8 @@
             }
           },
           "condition_dist": {
-            "FULL_BOX": 57,
-            "ETC": 43
+            "FULL_BOX": 58,
+            "ETC": 42
           },
           "fraud_reports": 1,
           "lowest_links": [
@@ -103,64 +102,8 @@
             }
           ],
           "reviews": {
-            "kr": [
-              {
-                "author": "yongmin @choe_yongmin",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 5900,
-                "posted_at": "2026-08-20",
-                "pros": [],
-                "summary": "서울 카페와 야경 장면에서 GR IV HDF와 GR III X의 색·대비·HDF 글로우 차이를 나란히 비교했다.",
-                "title": "RICOH GR IV HDF vs GR III X 비교",
-                "url": "https://www.instagram.com/p/DcQLjMWCRN3"
-              },
-              {
-                "author": "나노의 집 ナノの家 @haus.of.nano",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 150,
-                "posted_at": "2026-10-11",
-                "pros": [],
-                "summary": "GR IIIx HDF로 촬영한 신혼집 투어 영상으로 일상 기록용 결과물을 보여준다.",
-                "title": "신혼집 기록하기 (RICOH GR IIIx HDF 촬영)",
-                "url": "https://www.instagram.com/reel/DeW2roBSwlV"
-              }
-            ],
-            "global": [
-              {
-                "author": "Tayllor Lloyd @tayllorlloyd",
-                "channel": "Instagram",
-                "cons": [
-                  "플립업 스크린 없음",
-                  "내장 플래시 없음"
-                ],
-                "likes": 20000,
-                "posted_at": "2026-05-16",
-                "pros": [
-                  "아름다운 사진과 필름 시뮬레이션",
-                  "최애 카메라로 평가"
-                ],
-                "summary": "인기 디카 3종 중 GR IIIx HDF를 최애로 꼽으며 9/10의 가성비 점수를 줬다.",
-                "title": "Digital Camera Debrief pt.2",
-                "url": "https://www.instagram.com/reel/DYX2qPrxU_S"
-              },
-              {
-                "author": "Nick Lowry",
-                "channel": "Facebook",
-                "cons": [],
-                "likes": 2700,
-                "posted_at": "2026-02-07",
-                "pros": [
-                  "주머니에 들어가는 휴대성",
-                  "다이얼로 필름 시뮬레이션 전환",
-                  "원클릭 폰 전송"
-                ],
-                "summary": "GR IIIx를 여행에 완벽하게 주머니에 들어가는 카메라로 평가한 개인 리뷰다(HDF 아닌 기본형).",
-                "title": "Ricoh GR IIIx personal review",
-                "url": "https://www.facebook.com/reel/920724480391734"
-              }
-            ]
+            "kr": [],
+            "global": []
           },
           "rank": 1
         },
@@ -184,7 +127,7 @@
           },
           "used_price": {
             "median": 2300000,
-            "min": 1800000,
+            "min": 1900000,
             "max": 3000000,
             "premium_pct": 9.6,
             "by_platform": {
@@ -194,14 +137,14 @@
                 "median": 2250000
               },
               "중고나라": {
-                "min": 1800000,
+                "min": 1900000,
                 "max": 3000000,
-                "median": 2300000
+                "median": 2274500
               },
               "당근": {
                 "min": 2000000,
-                "max": 2900000,
-                "median": 2325000
+                "max": 2850000,
+                "median": 2350000
               },
               "다나와": {
                 "min": 2499000,
@@ -217,10 +160,10 @@
           },
           "stats": {
             "listed": {
-              "6m": 109,
-              "3m": 107,
-              "1m": 95,
-              "1w": 20
+              "6m": 103,
+              "3m": 102,
+              "1m": 89,
+              "1w": 16
             },
             "sold": {
               "6m": 3,
@@ -230,25 +173,26 @@
             }
           },
           "condition_dist": {
-            "FULL_BOX": 54,
-            "ETC": 46
+            "FULL_BOX": 52,
+            "ETC": 47,
+            "BOX_NONE": 1
           },
           "fraud_reports": 1,
           "lowest_links": [
-            {
-              "site": "중고나라",
-              "price": 1800000,
-              "url": "https://web.joongna.com/product/235252899"
-            },
             {
               "site": "번개장터",
               "price": 1900000,
               "url": "https://m.bunjang.co.kr/products/461995442"
             },
             {
+              "site": "중고나라",
+              "price": 1900000,
+              "url": "https://web.joongna.com/product/234942586"
+            },
+            {
               "site": "당근",
               "price": 2000000,
-              "url": "https://www.daangn.com/kr/buy-sell/%ED%92%80%EB%B0%95-%ED%9B%84%EC%A7%80%ED%95%84%EB%A6%84-x100vi-%EC%8B%A4%EB%B2%84-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B5%AC%EC%84%B1%ED%92%88-%EB%8B%A4%EC%88%98-njzkuj6otz8o/"
+              "url": "https://www.daangn.com/kr/buy-sell/%ED%9B%84%EC%A7%80%ED%95%84%EB%A6%84-x100vi-%EC%8B%A4%EB%B2%84-%ED%92%80%EC%84%B8%ED%8A%B8-o85o13dpeqms/"
             },
             {
               "site": "해외직구",
@@ -262,74 +206,8 @@
             }
           ],
           "reviews": {
-            "kr": [
-              {
-                "author": "모모바타 | 빈티지 디카 입문자 필수코스 @momobata.jp",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 1900,
-                "posted_at": "2025-12-02",
-                "pros": [
-                  "폰으로 즉시 전송해 바로 게시 가능"
-                ],
-                "summary": "배우 고민시가 X100VI로 찍어 폰으로 바로 전송해 게시하는 편리함을 애정하는 인터뷰 클립이다.",
-                "title": "고민시가 부계정까지 판 그 이유",
-                "url": "https://www.instagram.com/reel/DRug1i3kyw3"
-              },
-              {
-                "author": "Arena Homme+ Korea @arenakorea",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 450,
-                "posted_at": "2026-12-04",
-                "pros": [
-                  "올해의 소비 결산 아이템으로 선정"
-                ],
-                "summary": "올해의 소비 결산 6개 아이템 중 하나로 X100VI가 리코 GR3X와 함께 소개됐다.",
-                "title": "올해의 소비 결산",
-                "url": "https://www.instagram.com/p/DghcJwSEylT"
-              }
-            ],
-            "global": [
-              {
-                "author": "Rivaldo Fernandes @snapsbyrivaldo",
-                "channel": "Instagram",
-                "cons": [
-                  "단일 SD 슬롯",
-                  "제한적인 방진방적",
-                  "높은 가격"
-                ],
-                "likes": 880,
-                "posted_at": "2025-11-21",
-                "pros": [
-                  "40MP 고정렌즈와 내장 ND 필터",
-                  "리프셔터와 듀얼 뷰파인더",
-                  "필름 시뮬레이션"
-                ],
-                "summary": "여행 사진가가 X100VI의 강점과 단점을 정리하며 자신의 촬영에는 살 가치가 있다고 평가했다.",
-                "title": "Stop. Before you spend $1600 on the X100VI... watch this.",
-                "url": "https://www.instagram.com/reel/DRSSKOSiO8V"
-              },
-              {
-                "author": "Daniel Rotar @zoneoftech",
-                "channel": "Instagram",
-                "cons": [
-                  "고정 화각",
-                  "짧은 배터리",
-                  "틸트되지 않는 화면"
-                ],
-                "likes": 400,
-                "posted_at": "2025-02-24",
-                "pros": [
-                  "프리미엄 레트로 디자인과 휴대성",
-                  "하이브리드 뷰파인더",
-                  "필름 시뮬레이션 레시피"
-                ],
-                "summary": "수요가 높아 구하기 어려운 X100VI의 디자인·뷰파인더·필름 시뮬레이션과 단점을 리뷰했다.",
-                "title": "Fujifilm X100VI review",
-                "url": "https://www.instagram.com/reel/DGbUbhVM7VC"
-              }
-            ]
+            "kr": [],
+            "global": []
           },
           "rank": 2
         }
@@ -354,18 +232,18 @@
             "url": "https://prod.danawa.com/info/?pcode=13295573"
           },
           "used_price": {
-            "median": 1100000,
-            "min": 958386,
+            "median": 1164234,
+            "min": 850000,
             "max": 1850000,
-            "premium_pct": 0.1,
+            "premium_pct": 5.9,
             "by_platform": {
               "번개장터": {
                 "min": 1050000,
                 "max": 1850000,
-                "median": 1175000
+                "median": 1242000
               },
               "중고나라": {
-                "min": 1000000,
+                "min": 850000,
                 "max": 1400000,
                 "median": 1100000
               },
@@ -375,18 +253,18 @@
                 "median": 1450000
               },
               "해외직구": {
-                "min": 958386,
+                "min": 1164234,
                 "max": 1476115,
-                "median": 1164234
+                "median": 1320174
               }
             }
           },
           "stats": {
             "listed": {
-              "6m": 32,
-              "3m": 29,
-              "1m": 19,
-              "1w": 4
+              "6m": 31,
+              "3m": 28,
+              "1m": 17,
+              "1w": 3
             },
             "sold": {
               "6m": 1,
@@ -396,22 +274,17 @@
             }
           },
           "condition_dist": {
-            "ETC": 62,
-            "FULL_BOX": 27,
-            "BOX_NONE": 7,
-            "CAP_NONE": 4
+            "ETC": 65,
+            "FULL_BOX": 23,
+            "BOX_NONE": 9,
+            "CAP_NONE": 2
           },
           "fraud_reports": 0,
           "lowest_links": [
             {
-              "site": "해외직구",
-              "price": 958386,
-              "url": "https://www.ebay.com/itm/128231036137"
-            },
-            {
               "site": "중고나라",
-              "price": 1000000,
-              "url": "https://web.joongna.com/product/234629355"
+              "price": 850000,
+              "url": "https://web.joongna.com/product/235301500"
             },
             {
               "site": "번개장터",
@@ -422,67 +295,16 @@
               "site": "당근",
               "price": 1100000,
               "url": "https://www.daangn.com/kr/buy-sell/%ED%9B%84%EC%A7%80%ED%95%84%EB%A6%84-x-e4-%EB%B8%94%EB%9E%99-xf-27mm-f2-8-ibz8i8ax1jhi/"
+            },
+            {
+              "site": "해외직구",
+              "price": 1164234,
+              "url": "https://www.ebay.com/itm/147717049809"
             }
           ],
           "reviews": {
-            "kr": [
-              {
-                "author": "yeseopak @yeseopak",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 22,
-                "posted_at": "2025-06-16",
-                "pros": [],
-                "summary": "일상 캐러셀에 가죽 케이스와 28mm 렌즈를 장착한 검정 X-E4 사진이 함께 담겼다.",
-                "title": "일상 기록과 X-E4",
-                "url": "https://www.instagram.com/p/DK8k3CsToYS"
-              },
-              {
-                "author": "James Hyeong Soo Jang @brisnaptv",
-                "channel": "Instagram",
-                "cons": [
-                  "광학 뷰파인더 없음"
-                ],
-                "likes": 410,
-                "posted_at": "2025-01-29",
-                "pros": [
-                  "분위기(감성)가 좋음"
-                ],
-                "summary": "개인 후지필름 랭킹에서 X-E4가 광학 뷰파인더가 없어도 분위기가 좋아 3위에 올랐다.",
-                "title": "후지필름 카메라 나만의 랭킹",
-                "url": "https://www.instagram.com/p/DFaAJ95Ttjq"
-              }
-            ],
-            "global": [
-              {
-                "author": "Nikolas Deco @thecriticalpoint_",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 82,
-                "posted_at": "2026-02-27",
-                "pros": [
-                  "가성비가 좋음",
-                  "고가 X100VI의 대안"
-                ],
-                "summary": "바르셀로나 스트릿 사진가가 X-E4를 자신의 스트릿 촬영에 가성비 최고의 선택으로 주장했다.",
-                "title": "STREET FRAMES with 'the cheap' FUJIFILM X100VI (X-E4)",
-                "url": "https://www.instagram.com/reel/DVOIISzCMph"
-              },
-              {
-                "author": "KEH Camera @kehcamera",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 130,
-                "posted_at": "2025-04-29",
-                "pros": [
-                  "렌즈 교환의 유연성",
-                  "휴대성"
-                ],
-                "summary": "X-E4의 렌즈 교환 유연성과 휴대성을 X100V의 고정렌즈 단순함과 비교했다.",
-                "title": "Fujifilm X-E4 vs X100V comparison",
-                "url": "https://www.instagram.com/reel/DJALbgwNjK-"
-              }
-            ]
+            "kr": [],
+            "global": []
           },
           "rank": 1
         }
@@ -515,25 +337,25 @@
             "url": "https://prod.danawa.com/info/?pcode=15522023"
           },
           "used_price": {
-            "median": 1788673,
+            "median": 1810822,
             "min": 1450000,
-            "max": 2267591,
-            "premium_pct": -42.1,
+            "max": 2260421,
+            "premium_pct": -41.4,
             "by_platform": {
               "당근": {
                 "min": 1500000,
-                "max": 1900000,
-                "median": 1730000
+                "max": 2000000,
+                "median": 1780000
               },
               "중고나라": {
                 "min": 1450000,
-                "max": 1900000,
+                "max": 2000000,
                 "median": 1700000
               },
               "번개장터": {
                 "min": 1550000,
                 "max": 2000000,
-                "median": 1750000
+                "median": 1760000
               },
               "다나와": {
                 "min": 1834540,
@@ -541,18 +363,18 @@
                 "median": 1834540
               },
               "해외직구": {
-                "min": 1742040,
-                "max": 2267591,
-                "median": 2026577
+                "min": 1799240,
+                "max": 2260421,
+                "median": 2020257
               }
             }
           },
           "stats": {
             "listed": {
-              "6m": 129,
-              "3m": 121,
-              "1m": 109,
-              "1w": 73
+              "6m": 136,
+              "3m": 127,
+              "1m": 116,
+              "1w": 77
             },
             "sold": {
               "6m": 0,
@@ -562,8 +384,8 @@
             }
           },
           "condition_dist": {
-            "ETC": 52,
-            "FULL_BOX": 44,
+            "ETC": 53,
+            "FULL_BOX": 43,
             "BOX_NONE": 4
           },
           "fraud_reports": 1,
@@ -585,8 +407,8 @@
             },
             {
               "site": "해외직구",
-              "price": 1742040,
-              "url": "https://www.ebay.com/itm/307278481282"
+              "price": 1799240,
+              "url": "https://www.ebay.com/itm/237241363674"
             },
             {
               "site": "다나와",
@@ -595,61 +417,8 @@
             }
           ],
           "reviews": {
-            "kr": [
-              {
-                "author": "행복한 우주먼지 @startographer",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 230,
-                "posted_at": "2026-09-11",
-                "pros": [],
-                "summary": "소니 A7M4로 촬영한 서울의 야경·황혼 사진을 모아 보여주는 게시물이다.",
-                "title": "SHOT ON SONY A7M4 서울 야경",
-                "url": "https://www.instagram.com/p/DdIRRPvnRf6/"
-              },
-              {
-                "author": "[여일작가] 웨딩스냅 @ur.day_film",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 32,
-                "posted_at": "2026-09-28",
-                "pros": [],
-                "summary": "소니 A7M4를 들고 개인스냅 촬영을 진행하는 비하인드 영상이다.",
-                "title": "낙산성곽길 개인스냅 촬영 비하인드",
-                "url": "https://www.instagram.com/reel/Dd0SrU4Bf_r/"
-              }
-            ],
-            "global": [
-              {
-                "author": "MJ Media | Austin Video Strategist",
-                "channel": "Instagram",
-                "cons": [
-                  "바디 내 손떨림 보정은 쓸 만한 수준이라 핸드헬드 작업에는 짐벌이나 리그를 권함"
-                ],
-                "likes": 320,
-                "posted_at": "2026-06-18",
-                "pros": [
-                  "웨딩부터 12시간 촬영까지 버티는 작업용 바디로 신뢰감이 높음"
-                ],
-                "summary": "웨딩·상업 촬영과 콘텐츠 제작에 써 온 작성자가 A7 IV를 오래 함께 성장할 수 있는 든든한 작업용 바디로 평가한 리뷰다.",
-                "title": "Sony a7IV review: absolute workhorse",
-                "url": "https://www.instagram.com/reel/DZtAoEZBrOm"
-              },
-              {
-                "author": "Derek Sturman Photography",
-                "channel": "Facebook",
-                "cons": [],
-                "likes": 110,
-                "posted_at": "2026-06-28",
-                "pros": [
-                  "33MP 스틸·다이내믹 레인지·AF·4K 영상의 균형이 좋음",
-                  "콤팩트한 크기와 가격대에서 고사양 하이브리드 성능을 갖춤"
-                ],
-                "summary": "사진과 영상을 모두 노리는 진정한 하이브리드로 A7 IV의 균형을 강조한 기어 리뷰다.",
-                "title": "Sony A7IV gear review: true hybrid",
-                "url": "https://www.facebook.com/reel/1322139600108788"
-              }
-            ]
+            "kr": [],
+            "global": []
           },
           "rank": 1
         },
@@ -680,10 +449,10 @@
             "url": "https://prod.danawa.com/info/?pcode=5922525"
           },
           "used_price": {
-            "median": 1087783,
+            "median": 1080000,
             "min": 700000,
             "max": 1500000,
-            "premium_pct": -56.5,
+            "premium_pct": -56.8,
             "by_platform": {
               "당근": {
                 "min": 700000,
@@ -692,7 +461,7 @@
               },
               "중고나라": {
                 "min": 780000,
-                "max": 1500000,
+                "max": 1200000,
                 "median": 950000
               },
               "번개장터": {
@@ -706,18 +475,18 @@
                 "median": 974450
               },
               "해외직구": {
-                "min": 850458,
-                "max": 1333871,
-                "median": 1120450
+                "min": 847769,
+                "max": 1329654,
+                "median": 1110272
               }
             }
           },
           "stats": {
             "listed": {
-              "6m": 119,
-              "3m": 115,
-              "1m": 110,
-              "1w": 74
+              "6m": 123,
+              "3m": 119,
+              "1m": 113,
+              "1w": 76
             },
             "sold": {
               "6m": 0,
@@ -728,8 +497,8 @@
           },
           "condition_dist": {
             "ETC": 75,
-            "FULL_BOX": 19,
-            "BOX_NONE": 6
+            "FULL_BOX": 18,
+            "BOX_NONE": 7
           },
           "fraud_reports": 1,
           "lowest_links": [
@@ -750,7 +519,7 @@
             },
             {
               "site": "해외직구",
-              "price": 850458,
+              "price": 847769,
               "url": "https://www.ebay.com/itm/960280832511"
             },
             {
@@ -760,62 +529,8 @@
             }
           ],
           "reviews": {
-            "kr": [
-              {
-                "author": "박지원 @photo_pjw12",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 47,
-                "posted_at": "2026-09-12",
-                "pros": [],
-                "summary": "소니 A7M3로 촬영한 전주 인후동 거리사진 여덟 장을 모은 게시물이다.",
-                "title": "전주 인후동 거리사진 A7M3 촬영",
-                "url": "https://www.instagram.com/p/DdMDxsIE_rX/"
-              },
-              {
-                "author": "용산카메라샵(전자랜드) @yangkun100",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 2,
-                "posted_at": "2025-07-28",
-                "pros": [
-                  "프리미엄·프로급으로 소개"
-                ],
-                "summary": "국내 카메라 매장이 소니 A7M3를 프리미엄·프로급 미러리스로 소개하는 영상이다.",
-                "title": "소니 A7M3 프리미엄 미러리스 소개",
-                "url": "https://www.instagram.com/reel/DMovKJTBOft/"
-              }
-            ],
-            "global": [
-              {
-                "author": "🇯🇲🇬🇧Chris | Fashion & Videography",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 230,
-                "posted_at": "2026-01-12",
-                "pros": [
-                  "오래된 세대임에도 패션 영상에 충분한 품질을 냄",
-                  "이동하며 찍는 제작 환경에서 믿고 쓸 수 있는 바디로 평가함"
-                ],
-                "summary": "몇 세대 지난 A7 III도 하이엔드 패션 콘텐츠에 필요한 품질을 여전히 낸다고 보여주는 영상이다.",
-                "title": "Sony A7 III still valid",
-                "url": "https://www.instagram.com/reel/DTYTtNxiEDA"
-              },
-              {
-                "author": "Mood | LA UGC Creator + DP",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 65,
-                "posted_at": "2025-01-11",
-                "pros": [
-                  "사진·영상 겸용 런앤건 카메라로 추천함",
-                  "듀얼 SD 슬롯으로 장시간 촬영에 유리함"
-                ],
-                "summary": "작성자가 A7 III를 사진과 영상 모두에 맞는 런앤건 카메라로 추천하며 주요 사양을 소개한 영상이다.",
-                "title": "Why I recommend the Sony A7III",
-                "url": "https://www.instagram.com/reel/DEooEqjRVdQ"
-              }
-            ]
+            "kr": [],
+            "global": []
           },
           "rank": 2
         }
@@ -853,10 +568,10 @@
             "url": "https://prod.danawa.com/info/?pcode=3815381"
           },
           "used_price": {
-            "median": 1120225,
-            "min": 689000,
+            "median": 1101473,
+            "min": 680000,
             "max": 1900000,
-            "premium_pct": -68.0,
+            "premium_pct": -68.5,
             "by_platform": {
               "당근": {
                 "min": 713000,
@@ -864,9 +579,9 @@
                 "median": 1475000
               },
               "중고나라": {
-                "min": 700000,
+                "min": 680000,
                 "max": 1800000,
-                "median": 1100000
+                "median": 1050000
               },
               "번개장터": {
                 "min": 950000,
@@ -879,18 +594,18 @@
                 "median": 689000
               },
               "해외직구": {
-                "min": 784684,
-                "max": 1867425,
-                "median": 1106444
+                "min": 782203,
+                "max": 1861521,
+                "median": 1088998
               }
             }
           },
           "stats": {
             "listed": {
-              "6m": 96,
-              "3m": 90,
-              "1m": 84,
-              "1w": 61
+              "6m": 98,
+              "3m": 92,
+              "1m": 86,
+              "1w": 65
             },
             "sold": {
               "6m": 0,
@@ -907,14 +622,14 @@
           "fraud_reports": 0,
           "lowest_links": [
             {
+              "site": "중고나라",
+              "price": 680000,
+              "url": "https://web.joongna.com/product/235301227"
+            },
+            {
               "site": "다나와",
               "price": 689000,
               "url": "https://prod.danawa.com/info/?pcode=4769193"
-            },
-            {
-              "site": "중고나라",
-              "price": 700000,
-              "url": "https://web.joongna.com/product/234876209"
             },
             {
               "site": "당근",
@@ -923,7 +638,7 @@
             },
             {
               "site": "해외직구",
-              "price": 784684,
+              "price": 782203,
               "url": "https://www.ebay.com/itm/366913041790"
             },
             {
@@ -933,61 +648,8 @@
             }
           ],
           "reviews": {
-            "kr": [
-              {
-                "author": "취미작가 쎄니 @seni_26.raw",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 83,
-                "posted_at": "2026-08-07",
-                "pros": [],
-                "summary": "캐논 EOS 5D Mark IV 바디를 정면에서 가까이 보여주는 게시물이다.",
-                "title": "캐논 EOS 5D Mark IV 바디 클로즈업",
-                "url": "https://www.instagram.com/p/DbvPZ5rA4yE/"
-              },
-              {
-                "author": "충북콘텐츠코리아랩 @cbcon.lab",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 21,
-                "posted_at": "2025-04-02",
-                "pros": [],
-                "summary": "국내 콘텐츠 랩에서 캐논 EOS 5D Mark IV를 들고 촬영 장비를 시연하는 영상이다.",
-                "title": "캐논 EOS 5D Mark IV 장비 시연",
-                "url": "https://www.instagram.com/reel/DH7yDSoTGlx/"
-              }
-            ],
-            "global": [
-              {
-                "author": "Kitamura Camera/forvisitors",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 65,
-                "posted_at": "2025-12-23",
-                "pros": [
-                  "고해상도와 우수한 저조도 성능을 갖춤",
-                  "중고로 구하면 가격 부담이 낮아짐",
-                  "마그네슘 합금 바디의 방진·방적 설계가 든든함"
-                ],
-                "summary": "고해상도와 저조도 성능을 갖춘 전설적인 카메라로 5D Mark IV를 소개하며 중고 가격의 매력도 언급한 홍보 리뷰다.",
-                "title": "Canon EOS 5D Mark IV promotional review",
-                "url": "https://www.instagram.com/reel/DSlxJq8ggMq"
-              },
-              {
-                "author": "Manny Garcia",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 48,
-                "posted_at": "2025-10-29",
-                "pros": [
-                  "오래된 바디임에도 여전히 좋은 사진을 찍음",
-                  "광학식 뷰파인더와 셔터 소리의 아날로그 감성을 좋아함"
-                ],
-                "summary": "2016년 출시된 5D Mark IV가 나이에도 불구하고 여전히 좋은 사진을 찍는다고 평가한 영상이다.",
-                "title": "Canon 5D Mark IV still performs well",
-                "url": "https://www.instagram.com/reel/DQXptNuDbUA"
-              }
-            ]
+            "kr": [],
+            "global": []
           },
           "rank": 1
         }
@@ -1020,9 +682,9 @@
             "url": "https://prod.danawa.com/info/?pcode=2727639"
           },
           "used_price": {
-            "median": 1479238,
+            "median": 1565422,
             "min": 1180000,
-            "max": 3758025,
+            "max": 3570118,
             "premium_pct": 0.0,
             "by_platform": {
               "당근": {
@@ -1037,8 +699,8 @@
               },
               "해외직구": {
                 "min": 1193297,
-                "max": 3758025,
-                "median": 1663991
+                "max": 3570118,
+                "median": 1705273
               },
               "중고나라": {
                 "min": 1180000,
@@ -1049,10 +711,10 @@
           },
           "stats": {
             "listed": {
-              "6m": 39,
-              "3m": 36,
-              "1m": 30,
-              "1w": 19
+              "6m": 41,
+              "3m": 38,
+              "1m": 32,
+              "1w": 21
             },
             "sold": {
               "6m": 0,
@@ -1062,9 +724,9 @@
             }
           },
           "condition_dist": {
-            "ETC": 73,
-            "BOX_NONE": 21,
-            "FULL_BOX": 6
+            "ETC": 71,
+            "BOX_NONE": 20,
+            "FULL_BOX": 9
           },
           "fraud_reports": 0,
           "lowest_links": [
@@ -1076,7 +738,7 @@
             {
               "site": "해외직구",
               "price": 1193297,
-              "url": "https://www.ebay.com/itm/920312606321"
+              "url": "https://www.ebay.com/itm/366914391886"
             },
             {
               "site": "당근",
@@ -1090,60 +752,8 @@
             }
           ],
           "reviews": {
-            "kr": [
-              {
-                "author": "김작가의 오중생활",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 3,
-                "posted_at": "2025-03-19",
-                "pros": [
-                  "애장품으로 여길 만큼 소장 가치가 높게 평가됨"
-                ],
-                "summary": "서울 프리랜서 사진가가 맞춤 폼 케이스 속 은색 콘탁스 T2를 애장 아날로그 장비로 소개한 게시물이다.",
-                "title": "콘탁스 T2 애장 장비 플랫레이",
-                "url": "https://www.instagram.com/p/DHX3u_IRjR4"
-              },
-              {
-                "author": "김작가의 오중생활",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 2,
-                "posted_at": "2025-03-19",
-                "pros": [
-                  "아날로그 사진 장비로서 애착이 드러남"
-                ],
-                "summary": "콘탁스 T2와 교환렌즈 등을 배치해 아날로그 사진에 대한 애정을 드러낸 게시물이다.",
-                "title": "콘탁스 T2와 아날로그 장비 컬렉션",
-                "url": "https://www.instagram.com/p/DHX3yxqxBfD"
-              }
-            ],
-            "global": [
-              {
-                "author": "bossFoto",
-                "channel": "Facebook",
-                "cons": [],
-                "likes": null,
-                "posted_at": "2026-12-23",
-                "pros": [],
-                "summary": "2026년 구매 가이드 형식으로 콘탁스 T2의 중고 시세와 구매 가치를 검토한 영상이다.",
-                "title": "Contax T2 Buyer's Guide 2026",
-                "url": "https://www.facebook.com/reel/1552816350236032"
-              },
-              {
-                "author": "Guzel Khos",
-                "channel": "Instagram",
-                "cons": [
-                  "가격이 1600달러 수준으로 높게 표시됨"
-                ],
-                "likes": 230,
-                "posted_at": "2025-07-19",
-                "pros": [],
-                "summary": "1600달러로 표시된 콘탁스 T2와 올림푸스 포인트앤슛 카메라를 나란히 비교한 영상이다.",
-                "title": "Contax T2 vs Olympus point-and-shoot comparison",
-                "url": "https://www.instagram.com/reel/DMS_WVWx3U2"
-              }
-            ]
+            "kr": [],
+            "global": []
           },
           "rank": 1
         }
@@ -1171,9 +781,9 @@
             "url": "https://prod.danawa.com/info/?pcode=2727639"
           },
           "used_price": {
-            "median": 1479238,
+            "median": 1565422,
             "min": 1180000,
-            "max": 3758025,
+            "max": 3570118,
             "premium_pct": 0.0,
             "by_platform": {
               "당근": {
@@ -1188,8 +798,8 @@
               },
               "해외직구": {
                 "min": 1193297,
-                "max": 3758025,
-                "median": 1663991
+                "max": 3570118,
+                "median": 1705273
               },
               "중고나라": {
                 "min": 1180000,
@@ -1200,10 +810,10 @@
           },
           "stats": {
             "listed": {
-              "6m": 39,
-              "3m": 36,
-              "1m": 30,
-              "1w": 19
+              "6m": 41,
+              "3m": 38,
+              "1m": 32,
+              "1w": 21
             },
             "sold": {
               "6m": 0,
@@ -1213,9 +823,9 @@
             }
           },
           "condition_dist": {
-            "ETC": 73,
-            "BOX_NONE": 21,
-            "FULL_BOX": 6
+            "ETC": 71,
+            "BOX_NONE": 20,
+            "FULL_BOX": 9
           },
           "fraud_reports": 0,
           "lowest_links": [
@@ -1227,7 +837,7 @@
             {
               "site": "해외직구",
               "price": 1193297,
-              "url": "https://www.ebay.com/itm/920312606321"
+              "url": "https://www.ebay.com/itm/366914391886"
             },
             {
               "site": "당근",
@@ -1241,60 +851,8 @@
             }
           ],
           "reviews": {
-            "kr": [
-              {
-                "author": "김작가의 오중생활",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 3,
-                "posted_at": "2025-03-19",
-                "pros": [
-                  "애장품으로 여길 만큼 소장 가치가 높게 평가됨"
-                ],
-                "summary": "서울 프리랜서 사진가가 맞춤 폼 케이스 속 은색 콘탁스 T2를 애장 아날로그 장비로 소개한 게시물이다.",
-                "title": "콘탁스 T2 애장 장비 플랫레이",
-                "url": "https://www.instagram.com/p/DHX3u_IRjR4"
-              },
-              {
-                "author": "김작가의 오중생활",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 2,
-                "posted_at": "2025-03-19",
-                "pros": [
-                  "아날로그 사진 장비로서 애착이 드러남"
-                ],
-                "summary": "콘탁스 T2와 교환렌즈 등을 배치해 아날로그 사진에 대한 애정을 드러낸 게시물이다.",
-                "title": "콘탁스 T2와 아날로그 장비 컬렉션",
-                "url": "https://www.instagram.com/p/DHX3yxqxBfD"
-              }
-            ],
-            "global": [
-              {
-                "author": "bossFoto",
-                "channel": "Facebook",
-                "cons": [],
-                "likes": null,
-                "posted_at": "2026-12-23",
-                "pros": [],
-                "summary": "2026년 구매 가이드 형식으로 콘탁스 T2의 중고 시세와 구매 가치를 검토한 영상이다.",
-                "title": "Contax T2 Buyer's Guide 2026",
-                "url": "https://www.facebook.com/reel/1552816350236032"
-              },
-              {
-                "author": "Guzel Khos",
-                "channel": "Instagram",
-                "cons": [
-                  "가격이 1600달러 수준으로 높게 표시됨"
-                ],
-                "likes": 230,
-                "posted_at": "2025-07-19",
-                "pros": [],
-                "summary": "1600달러로 표시된 콘탁스 T2와 올림푸스 포인트앤슛 카메라를 나란히 비교한 영상이다.",
-                "title": "Contax T2 vs Olympus point-and-shoot comparison",
-                "url": "https://www.instagram.com/reel/DMS_WVWx3U2"
-              }
-            ]
+            "kr": [],
+            "global": []
           },
           "rank": 1
         }
@@ -1326,10 +884,10 @@
             "url": "https://prod.danawa.com/info/?pcode=29404334"
           },
           "used_price": {
-            "median": 515762,
+            "median": 520000,
             "min": 390000,
             "max": 849000,
-            "premium_pct": -38.2,
+            "premium_pct": -37.6,
             "by_platform": {
               "중고나라": {
                 "min": 390000,
@@ -1342,9 +900,9 @@
                 "median": 520000
               },
               "당근": {
-                "min": 410000,
+                "min": 430000,
                 "max": 849000,
-                "median": 475000
+                "median": 490000
               },
               "다나와": {
                 "min": 689000,
@@ -1360,10 +918,10 @@
           },
           "stats": {
             "listed": {
-              "6m": 95,
-              "3m": 95,
-              "1m": 89,
-              "1w": 41
+              "6m": 94,
+              "3m": 94,
+              "1m": 87,
+              "1w": 35
             },
             "sold": {
               "6m": 0,
@@ -1373,9 +931,9 @@
             }
           },
           "condition_dist": {
-            "ETC": 65,
-            "FULL_BOX": 30,
-            "BOX_NONE": 5
+            "ETC": 68,
+            "FULL_BOX": 28,
+            "BOX_NONE": 4
           },
           "fraud_reports": 3,
           "lowest_links": [
@@ -1385,14 +943,14 @@
               "url": "https://web.joongna.com/product/235260940"
             },
             {
-              "site": "당근",
-              "price": 410000,
-              "url": "https://www.daangn.com/kr/buy-sell/781ibg1bee9x"
-            },
-            {
               "site": "번개장터",
               "price": 430000,
               "url": "https://m.bunjang.co.kr/products/459908928"
+            },
+            {
+              "site": "당근",
+              "price": 430000,
+              "url": "https://www.daangn.com/kr/buy-sell/fpumbqt3gnmk"
             },
             {
               "site": "해외직구",
@@ -1406,58 +964,8 @@
             }
           ],
           "reviews": {
-            "kr": [
-              {
-                "author": "여행 포토 크리에이터 윤찬영 | 인생샷달인",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 500,
-                "posted_at": "2026-02-28",
-                "pros": [],
-                "summary": "여행 포토 크리에이터가 DJI 오즈모 포켓3의 성능 한계를 직접 테스트하는 취지로 소개한 릴스다.",
-                "title": "DJI 오즈모 포켓3 한계 테스트",
-                "url": "https://www.instagram.com/reel/DVTCtN3Cd7b"
-              },
-              {
-                "author": "한지우 | AI · 1인 창업",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 1400,
-                "posted_at": "2026-10-01",
-                "pros": [
-                  "필수 브이로그 장비로 추천됨"
-                ],
-                "summary": "1인 창업 크리에이터가 DJI 오즈모 포켓3 두 대를 필수 브이로그 장비로 소개한 영상이다.",
-                "title": "필수 브이로그 장비로 소개한 오즈모 포켓3",
-                "url": "https://www.instagram.com/reel/Dd8tjUSygfg"
-              }
-            ],
-            "global": [
-              {
-                "author": "Tarini Thakur",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 30000,
-                "posted_at": "2025-12-20",
-                "pros": [
-                  "꿈의 카메라로 표현될 만큼 기대감이 큼"
-                ],
-                "summary": "크리에이터가 꿈의 카메라라고 표현한 DJI 오즈모 포켓3 크리에이터 콤보를 언박싱한 영상이다.",
-                "title": "DJI Osmo Pocket 3 Creator Combo unboxing",
-                "url": "https://www.instagram.com/reel/DSfK0kWk5Of"
-              },
-              {
-                "author": "Katie Steckly",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 14000,
-                "posted_at": "2026-12-11",
-                "pros": [],
-                "summary": "잘못된 카메라에 돈을 낭비하지 말라는 주제로 소형 짐벌 카메라 다섯 대를 비교한 영상이다.",
-                "title": "Small gimbal camera comparison including Osmo Pocket 3",
-                "url": "https://www.instagram.com/reel/Dgz55krh3LP"
-              }
-            ]
+            "kr": [],
+            "global": []
           },
           "rank": 1
         }
@@ -1484,7 +992,7 @@
           },
           "new_price": {
             "msrp": 2890000,
-            "min": 2409790,
+            "min": 2398980,
             "max": 2890000,
             "status": "ON_SALE",
             "url": "https://prod.danawa.com/info/?pcode=16933598"
@@ -1503,11 +1011,11 @@
               "번개장터": {
                 "min": 1900000,
                 "max": 2400000,
-                "median": 2045000
+                "median": 2100000
               },
               "당근": {
                 "min": 1700000,
-                "max": 2320000,
+                "max": 2300000,
                 "median": 2025000
               },
               "다나와": {
@@ -1516,18 +1024,18 @@
                 "median": 1907990
               },
               "해외직구": {
-                "min": 1866854,
+                "min": 1884091,
                 "max": 3929464,
-                "median": 2253433
+                "median": 2320259
               }
             }
           },
           "stats": {
             "listed": {
-              "6m": 74,
-              "3m": 74,
+              "6m": 75,
+              "3m": 75,
               "1m": 73,
-              "1w": 41
+              "1w": 44
             },
             "sold": {
               "6m": 0,
@@ -1557,7 +1065,7 @@
             },
             {
               "site": "해외직구",
-              "price": 1866854,
+              "price": 1884091,
               "url": "https://www.ebay.com/itm/307286770906"
             },
             {
@@ -1572,54 +1080,8 @@
             }
           ],
           "reviews": {
-            "kr": [
-              {
-                "author": "시나포토 | 풍경•인물•여행 사진 크리에이터",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 120,
-                "posted_at": "2026-12-21",
-                "pros": [],
-                "summary": "국내 사진 크리에이터가 소니 G Master II 시리즈 렌즈들을 깔끔하게 소개한 캐러셀이다.",
-                "title": "소니 G Master II 렌즈 쇼케이스",
-                "url": "https://www.instagram.com/p/DhMwNQLFLEC"
-              },
-              {
-                "author": "CAMERAjOINT @camerajoint",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 56,
-                "posted_at": "2025-08-23",
-                "pros": [],
-                "summary": "소니 FE 24-70mm F2.8 GM II 렌즈 박스 두 개를 매장에 진열해 보여주는 게시물이다.",
-                "title": "소니 FE 24-70mm F2.8 GM II 박스 쇼케이스",
-                "url": "https://www.instagram.com/p/DNsXYq72NLP/"
-              }
-            ],
-            "global": [
-              {
-                "author": "Owner Verdict",
-                "channel": "Facebook",
-                "cons": [],
-                "likes": null,
-                "posted_at": "2026-12-08",
-                "pros": [],
-                "summary": "소니 FE 24-70mm F2.8 GM II와 시그마·탐론 24-70mm급 렌즈 세 종을 비교한 영상이다.",
-                "title": "Sony 24-70mm GM II vs Sigma vs Tamron",
-                "url": "https://www.facebook.com/reel/1473266287628939"
-              },
-              {
-                "author": "Aman Seth",
-                "channel": "Instagram",
-                "cons": [],
-                "likes": 41,
-                "posted_at": "2026-09-19",
-                "pros": [],
-                "summary": "소니 FE 24-70mm F2.8 GM II를 중심으로 한 짧은 제품 비교 영상이다.",
-                "title": "Sony FE 24-70mm F2.8 GM II comparison",
-                "url": "https://www.instagram.com/reel/DddYW5USQ3g"
-              }
-            ]
+            "kr": [],
+            "global": []
           },
           "rank": 1
         }
